@@ -43,6 +43,8 @@ td.date{white-space:nowrap;font-variant-numeric:tabular-nums}
 .empty{padding:40px 0;color:var(--mute)}
 .manual{background:var(--chip)}
 #emp .allemp{border-style:dashed}
+#emp a.ext{border:1px dashed var(--line);background:transparent;text-decoration:none;color:inherit;min-height:44px;display:flex;gap:8px;align-items:center;padding:0 14px;font:inherit}
+#emp a.ext b{font-weight:500;opacity:.7}
 .mgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:0 24px;margin-top:18px}
 .mgrid a{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:600}
 .mgrid a span{color:var(--mute);font-weight:400;font-size:14px}
@@ -100,7 +102,7 @@ td.date{white-space:nowrap;font-variant-numeric:tabular-nums}
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const PAGE = 60;
-let all = [], view = [], shown = PAGE, picked = new Set(), allEmp = false;
+let all = [], view = [], shown = PAGE, picked = new Set(), allEmp = false, manual = [];
 
 const today = new Date(); today.setHours(0,0,0,0);
 const ymd = s => { const m = /^(\d{4})-(\d\d)-(\d\d)/.exec(s || ''); return m ? new Date(+m[1], m[2]-1, +m[3]) : null; };
@@ -139,9 +141,11 @@ function chips() {
   all.forEach(j => { if ((!city || (j.city || '').includes(city)) && (!cat || j.category === cat) && words.every(w => j._t.includes(w))) n[j.company] = (n[j.company] || 0) + 1; });
   // only employers with open jobs under the current search, city and industry (plus any already picked)
   const names = [...new Set(all.map(j => j.company))].filter(c => n[c] || picked.has(c)).sort((a,b) => (n[b]||0) - (n[a]||0) || a.localeCompare(b));
-  const cap = allEmp ? names.length : 40;
+  const cap = (allEmp || cat || words.length) ? names.length : 40;  // an industry or search shows every employer
   $('emp').innerHTML = names.slice(0, cap).map(c => `<button type="button" data-c="${esc(c)}" aria-pressed="${picked.has(c)}">${esc(c)} <b>${n[c] || 0}</b></button>`).join('')
-    + (names.length > 40 ? `<button type="button" class="allemp" data-all="1">${allEmp ? 'Show fewer employers' : `Show all ${names.length} employers`}</button>` : '');
+    + (names.length > 40 && !cat && !words.length ? `<button type="button" class="allemp" data-all="1">${allEmp ? 'Show fewer employers' : `Show all ${names.length} employers`}</button>` : '')
+    // employers in this industry whose jobs we can't read: link straight to their careers page
+    + (cat ? manual.filter(m => m.category === cat && m.url).map(m => `<a class="ext" href="${esc(m.url)}" target="_blank" rel="noopener" title="${esc(m.reason || '')}">${esc(m.company)} <b>apply on their site ↗</b></a>`).join('') : '');
 }
 
 $('emp').addEventListener('click', e => {
@@ -168,6 +172,7 @@ function load(d) {
   const cats = [...new Set(all.map(j => j.category))].sort(), curCat = $('cat').value;
   $('cat').innerHTML = '<option value="">All industries</option>' + cats.map(c => `<option>${esc(c)}</option>`).join('');
   const bad = d.sources.filter(s => s.error && !s.count), none = d.sources.filter(s => !s.error && !s.count);
+  manual = d.manual;
   const blocked = [...d.manual, ...bad.map(s => ({company: s.company, category: 'Not reached this time', reason: 'Site did not answer on the last check', url: ''}))];
   $('mcount').textContent = '(' + blocked.length + ')';
   $('manual').innerHTML = blocked.map(m => `<a href="${esc(m.url || '#')}" target="_blank" rel="noopener">${esc(m.company)}<span>${esc(m.reason || m.category)}</span></a>`).join('');

@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Winnipeg and Brandon jobs</title>
+<meta name="claude:search" content="A job board that gathers open positions from major Winnipeg and Brandon employers' own career sites into one searchable list. Search by title, filter by city, employer or industry, sort by newest, and open each posting on the employer's site. Black and white timetable style with red accents, like a departures board for jobs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,800;100,400;100,600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e0e0e);--ink:light-dark(#111,#f2f2f2);--mute:light-dark(#5c5c5c,#a8a8a8);--line:light-dark(#d9d9d9,#2c2c2c);--red:#e4002b;--chip:light-dark(#f1f1f1,#1c1c1c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header{border-top:10px solid var(--ink)}
+h1{font-stretch:112%;font-weight:800;font-size:clamp(34px,6vw,52px);line-height:1.05;margin:0 0 8px}
+h2{font-stretch:112%;font-weight:800;font-size:clamp(24px,3.4vw,32px);line-height:1.1;margin:0 0 6px}
+.lede{color:var(--mute);margin:0;max-width:62ch}
+.top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end}
+.big{font-stretch:112%;font-weight:800;font-size:clamp(56px,11vw,120px);line-height:.9;color:var(--red);text-align:right}
+.big small{display:block;font:600 15px/1.3 Archivo,sans-serif;color:var(--mute);margin-top:8px}
+.tools{display:grid;grid-template-columns:minmax(0,2fr) repeat(3,minmax(0,1fr));gap:10px;margin-top:28px}
+input,select,button{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:2px solid var(--ink);border-radius:0;min-height:48px;padding:8px 12px}
+input:focus-visible,select:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+button{cursor:pointer;font-weight:600}
+.emp{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.emp button{border-width:1px;border-color:var(--line);background:var(--chip);min-height:44px;display:flex;gap:8px;align-items:center}
+.emp button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.emp b{font-weight:800}
+.status{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;margin:22px 0 0;padding-top:10px;border-top:3px solid var(--ink);color:var(--mute);font-size:15px}
+table{width:100%;border-collapse:collapse}
+th{text-align:left;font-size:14px;font-weight:600;color:var(--mute);padding:8px 10px 8px 0;border-bottom:1px solid var(--ink)}
+td{padding:12px 10px 12px 0;border-bottom:1px solid var(--line);vertical-align:top}
+td a{color:var(--ink);font-weight:600;text-decoration:none}
+td a:hover{color:var(--red);text-decoration:underline}
+td .sub{display:block;color:var(--mute);font-size:14px}
+td.date{white-space:nowrap;font-variant-numeric:tabular-nums}
+.new{color:var(--red);font-weight:800;font-size:13px;margin-left:6px}
+.more{display:flex;justify-content:center;margin-top:20px}
+.empty{padding:40px 0;color:var(--mute)}
+.manual{background:var(--chip)}
+.mgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:0 24px;margin-top:18px}
+.mgrid a{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:600}
+.mgrid a span{color:var(--mute);font-weight:400;font-size:14px}
+.mgrid a:hover{color:var(--red)}
+.note{color:var(--mute);font-size:14px;margin-top:20px;max-width:75ch}
+@media(max-width:760px){.top{grid-template-columns:1fr}.big{text-align:left}.tools{grid-template-columns:repeat(3,minmax(0,1fr))}.tools #q{grid-column:1/-1}}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;color:var(--mute);font-size:13px}.stack td:first-child{padding-inline-start:0}.stack td:first-child::before{display:none}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="band">
+ <div class="wrap">
+  <div class="top">
+   <div>
+    <h1>Winnipeg and Brandon jobs</h1>
+    <p class="lede">Open positions in Winnipeg and Brandon, pulled straight from major employers' own career pages. Every link goes to the posting on the employer's site, where you apply.</p>
+   </div>
+   <div class="big" id="total">…<small id="updated">Loading jobs</small></div>
+  </div>
+  <div class="tools">
+   <input id="q" type="search" placeholder="Search job title, department, place" aria-label="Search jobs" autocomplete="off">
+   <select id="city" aria-label="City"><option value="">Both cities</option><option>Winnipeg</option><option>Brandon</option></select>
+   <select id="cat" aria-label="Industry"><option value="">All industries</option></select>
+   <select id="sort" aria-label="Sort">
+    <option value="new">Newest first</option>
+    <option value="title">Title A–Z</option>
+    <option value="company">Employer A–Z</option>
+   </select>
+  </div>
+  <div class="emp" id="emp" role="group" aria-label="Filter by employer"></div>
+  <div class="status"><span id="shown"></span><button id="reset" type="button" style="min-height:36px;padding:4px 12px;border-width:1px">Clear filters</button></div>
+  <div class="scroll">
+   <table class="stack" id="list">
+    <thead><tr><th>Position</th><th>Employer</th><th>Location</th><th>Posted</th></tr></thead>
+    <tbody id="rows"></tbody>
+   </table>
+  </div>
+  <div class="empty" id="empty" hidden>No jobs match. Try a shorter search or clear the filters.</div>
+  <div class="more"><button id="more" type="button" hidden>Show more</button></div>
+ </div>
+</header>
+
+<section class="band manual">
+ <div class="wrap">
+  <h2>Couldn't access <span id="mcount"></span>: check these by hand</h2>
+  <p class="lede">These employers' jobs aren't in the list above. Each one shows why: most block automated visitors with a "verify you are human" check or a hard block, and one forbids copying in its terms. Open their career sites directly.</p>
+  <div class="mgrid" id="manual"></div>
+  <p class="note" id="srcnote"></p>
+ </div>
+</section>
+
+<script>
+{
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const PAGE = 60;
+let all = [], view = [], shown = PAGE, picked = new Set();
+
+const today = new Date(); today.setHours(0,0,0,0);
+const ymd = s => { const m = /^(\d{4})-(\d\d)-(\d\d)/.exec(s || ''); return m ? new Date(+m[1], m[2]-1, +m[3]) : null; };
+const fmt = d => d ? d.toLocaleDateString('en-CA', {month:'short', day:'numeric', year: d.getFullYear() === today.getFullYear() ? undefined : 'numeric'}) : '';
+
+let saved = {};
+try { saved = JSON.parse(localStorage.getItem('wpgjobs') || '{}'); } catch {}
+const save = () => { try { localStorage.setItem('wpgjobs', JSON.stringify({q: $('q').value, city: $('city').value, cat: $('cat').value, sort: $('sort').value, picked: [...picked]})); } catch {} };
+
+function apply() {
+  const words = $('q').value.toLowerCase().split(/\s+/).filter(Boolean);
+  const cat = $('cat').value, sort = $('sort').value, city = $('city').value;
+  view = all.filter(j => (!city || (j.city || '').includes(city)) && (!cat || j.category === cat) && (!picked.size || picked.has(j.company)) && words.every(w => j._t.includes(w)));
+  const by = {new: (a,b) => (b.posted||'').localeCompare(a.posted||'') || a.title.localeCompare(b.title),
+              title: (a,b) => a.title.localeCompare(b.title),
+              company: (a,b) => a.company.localeCompare(b.company) || (b.posted||'').localeCompare(a.posted||'')}[sort];
+  view.sort(by);
+  shown = PAGE; draw(); chips(); save();
+}
+
+function draw() {
+  $('rows').innerHTML = view.slice(0, shown).map(j => {
+    const d = ymd(j.posted), fresh = d && (today - d) / 864e5 <= 3;
+    const sub = [j.department, j.type, j.salary].filter(Boolean).join(' · ');
+    return `<tr><td><a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a>${fresh ? '<span class="new">New</span>' : ''}${sub ? `<span class="sub">${esc(sub)}</span>` : ''}${j.closing ? `<span class="sub">Closes ${esc(fmt(ymd(j.closing)))}</span>` : ''}</td><td>${esc(j.company)}</td><td>${esc(j.location)}</td><td class="date">${esc(fmt(d))}</td></tr>`;
+  }).join('');
+  $('shown').textContent = `Showing ${Math.min(shown, view.length).toLocaleString()} of ${view.length.toLocaleString()} jobs`;
+  $('more').hidden = shown >= view.length;
+  $('more').textContent = `Show ${Math.min(PAGE, view.length - shown)} more`;
+  $('empty').hidden = view.length > 0;
+}
+
+function chips() {
+  const words = $('q').value.toLowerCase().split(/\s+/).filter(Boolean), cat = $('cat').value, city = $('city').value;
+  const n = {};
+  all.forEach(j => { if ((!city || (j.city || '').includes(city)) && (!cat || j.category === cat) && words.every(w => j._t.includes(w))) n[j.company] = (n[j.company] || 0) + 1; });
+  const names = [...new Set(all.map(j => j.company))].sort((a,b) => (n[b]||0) - (n[a]||0));
+  $('emp').innerHTML = names.map(c => `<button type="button" data-c="${esc(c)}" aria-pressed="${picked.has(c)}">${esc(c)} <b>${n[c] || 0}</b></button>`).join('');
+}
+
+$('emp').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  const c = b.dataset.c; picked.has(c) ? picked.delete(c) : picked.add(c); apply();
+});
+let t; $('q').addEventListener('input', () => { clearTimeout(t); t = setTimeout(apply, 120); });
+$('cat').addEventListener('change', apply);
+$('city').addEventListener('change', apply);
+$('sort').addEventListener('change', apply);
+$('more').addEventListener('click', () => { shown += PAGE; draw(); });
+$('reset').addEventListener('click', () => { $('q').value = ''; $('cat').value = ''; $('city').value = ''; picked.clear(); apply(); });
+
+addEventListener('claude:export', e => e.detail.setRows('#list', view.map(j => ({Position: j.title, Employer: j.company, City: j.city || '', Location: j.location, Department: j.department || '', Type: j.type || '', Posted: j.posted || '', Closes: j.closing || '', Link: j.url}))));
+
+let last = '', first = true;
+function load(d) {
+  last = d.updated;
+  all = d.jobs.map(j => ({...j, _t: [j.title, j.company, j.department, j.location, j.type, j.category].join(' ').toLowerCase()}));
+  const up = new Date(d.updated);
+  $('total').firstChild.textContent = all.length.toLocaleString();
+  $('updated').textContent = `open positions · checked ${up.toLocaleDateString('en-CA', {month:'short', day:'numeric'})}, ${up.toLocaleTimeString('en-CA', {hour:'numeric', minute:'2-digit'})} · updates on its own`;
+  const cats = [...new Set(all.map(j => j.category))].sort(), curCat = $('cat').value;
+  $('cat').innerHTML = '<option value="">All industries</option>' + cats.map(c => `<option>${esc(c)}</option>`).join('');
+  const bad = d.sources.filter(s => s.error && !s.count), none = d.sources.filter(s => !s.error && !s.count);
+  const blocked = [...d.manual, ...bad.map(s => ({company: s.company, category: 'Not reached this time', reason: 'Site did not answer on the last check', url: ''}))];
+  $('mcount').textContent = '(' + blocked.length + ')';
+  $('manual').innerHTML = blocked.map(m => `<a href="${esc(m.url || '#')}" target="_blank" rel="noopener">${esc(m.company)}<span>${esc(m.reason || m.category)}</span></a>`).join('');
+  $('srcnote').textContent = `Pulled automatically from ${d.sources.length} employers' career sites.` + (none.length ? ` Checked, no Winnipeg or Brandon openings right now: ${none.map(s => s.company).join(', ')}.` : '') + ' Postings with several cities are included when Winnipeg or Brandon is one of them.';
+  if (first) {
+    first = false;
+    $('q').value = saved.q || ''; if (cats.includes(saved.cat)) $('cat').value = saved.cat; if (saved.sort) $('sort').value = saved.sort; if (['Winnipeg','Brandon'].includes(saved.city)) $('city').value = saved.city;
+    (saved.picked || []).forEach(c => picked.add(c));
+  } else if (cats.includes(curCat)) $('cat').value = curCat;
+  const keep = shown; apply(); if (keep > shown) { shown = keep; draw(); }
+}
+const get = () => fetch('jobs.json?t=' + Date.now(), {cache: 'no-store'}).then(r => r.json());
+get().then(load).catch(() => { $('updated').textContent = 'Could not load jobs.json'; });
+// check for fresh data every minute; redraw only when the list has changed
+setInterval(() => { if (!document.hidden) get().then(d => { if (d.updated !== last) load(d); }).catch(() => {}); }, 60000);
+}
+</script>
+</body>
+</html>

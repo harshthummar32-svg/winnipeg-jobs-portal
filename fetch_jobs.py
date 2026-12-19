@@ -489,7 +489,46 @@ def parse_date(s):
 
 # ---------------------------------------------------------------- sources
 
+JOBBANK_CAT = "More employers (Job Bank)"
+
+
+def jobbank():
+    """Canada's Job Bank: every Manitoba posting, kept when it is in Winnipeg or Brandon.
+    Its robots.txt asks for 5 seconds between requests, so ~90 pages take ~8 minutes."""
+    base = "https://www.jobbank.gc.ca/jobsearch/jobsearch?fprov=MB&sort=D&page="
+    jobs, seen = [], set()
+    for page in range(1, 200):
+        for attempt in range(3):  # the site is sometimes slow; wait and try again
+            try:
+                body = get(base + str(page), timeout=90)
+                break
+            except Exception:
+                if attempt == 2:
+                    raise
+                time.sleep(20)
+        arts = re.findall(r'<article id="article-(\d+)"(.*?)</article>', body, re.S)
+        new = [a for a in arts if a[0] not in seen]
+        if not new:
+            break
+        for jid, a in new:
+            seen.add(jid)
+            f = lambda cls, tag="li": clean(re.sub(r'<span class="wb-inv">.*?</span>', ' ', (re.search(rf'<{tag} class="{cls}">(.*?)</{tag}>', a, re.S) or [None, ''])[1]))
+            loc = f("location")
+            if not is_wpg(loc):
+                continue
+            try:
+                posted = datetime.strptime(f("date"), "%B %d, %Y").strftime("%Y-%m-%d")
+            except ValueError:
+                posted = ""
+            jobs.append({"title": f("noctitle", "span")[:1].upper() + f("noctitle", "span")[1:], "company": f("business") or "Employer on Job Bank",
+                         "location": loc, "posted": posted, "salary": f("salary").replace("Salary ", ""),
+                         "category": JOBBANK_CAT, "url": f"https://www.jobbank.gc.ca/jobsearch/jobposting/{jid}"})
+        time.sleep(5)
+    return jobs
+
+
 SOURCES = [
+    ("Canada Job Bank", jobbank),
     # Winnipeg
     ("Province of Manitoba", lambda: manitoba_gov("Province of Manitoba", "Government")),
     ("Shared Health / WRHA / Prairie Mountain Health", lambda: sap_rmk("Shared Health / WRHA / Prairie Mountain Health", "https://careers.wrha.mb.ca", "Health care")),
@@ -565,7 +604,7 @@ def main():
     if OUT.exists():  # reuse last good results for a site that fails this time
         try:
             for j in json.loads(OUT.read_text()).get("jobs", []):
-                previous.setdefault(j["company"], []).append(j)
+                previous.setdefault(j.get("source", j["company"]), []).append(j)
         except ValueError:
             pass
     jobs, status = [], []
@@ -580,6 +619,7 @@ def main():
                 continue
             seen.add(key)
             j["city"] = city_of(j["location"])
+            j["source"] = name
             jobs.append(j)
         status.append({"company": name, "count": len(seen), "error": err})
     out = {

@@ -42,6 +42,7 @@ td.date{white-space:nowrap;font-variant-numeric:tabular-nums}
 .more{display:flex;justify-content:center;margin-top:20px}
 .empty{padding:40px 0;color:var(--mute)}
 .manual{background:var(--chip)}
+#emp .allemp{border-style:dashed}
 .mgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:0 24px;margin-top:18px}
 .mgrid a{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:600}
 .mgrid a span{color:var(--mute);font-weight:400;font-size:14px}
@@ -99,7 +100,7 @@ td.date{white-space:nowrap;font-variant-numeric:tabular-nums}
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const PAGE = 60;
-let all = [], view = [], shown = PAGE, picked = new Set();
+let all = [], view = [], shown = PAGE, picked = new Set(), allEmp = false;
 
 const today = new Date(); today.setHours(0,0,0,0);
 const ymd = s => { const m = /^(\d{4})-(\d\d)-(\d\d)/.exec(s || ''); return m ? new Date(+m[1], m[2]-1, +m[3]) : null; };
@@ -136,12 +137,16 @@ function chips() {
   const words = $('q').value.toLowerCase().split(/\s+/).filter(Boolean), cat = $('cat').value, city = $('city').value;
   const n = {};
   all.forEach(j => { if ((!city || (j.city || '').includes(city)) && (!cat || j.category === cat) && words.every(w => j._t.includes(w))) n[j.company] = (n[j.company] || 0) + 1; });
-  const names = [...new Set(all.map(j => j.company))].sort((a,b) => (n[b]||0) - (n[a]||0));
-  $('emp').innerHTML = names.map(c => `<button type="button" data-c="${esc(c)}" aria-pressed="${picked.has(c)}">${esc(c)} <b>${n[c] || 0}</b></button>`).join('');
+  // only employers with open jobs under the current search, city and industry (plus any already picked)
+  const names = [...new Set(all.map(j => j.company))].filter(c => n[c] || picked.has(c)).sort((a,b) => (n[b]||0) - (n[a]||0) || a.localeCompare(b));
+  const cap = allEmp ? names.length : 40;
+  $('emp').innerHTML = names.slice(0, cap).map(c => `<button type="button" data-c="${esc(c)}" aria-pressed="${picked.has(c)}">${esc(c)} <b>${n[c] || 0}</b></button>`).join('')
+    + (names.length > 40 ? `<button type="button" class="allemp" data-all="1">${allEmp ? 'Show fewer employers' : `Show all ${names.length} employers`}</button>` : '');
 }
 
 $('emp').addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return;
+  if (b.dataset.all) { allEmp = !allEmp; chips(); return; }
   const c = b.dataset.c; picked.has(c) ? picked.delete(c) : picked.add(c); apply();
 });
 let t; $('q').addEventListener('input', () => { clearTimeout(t); t = setTimeout(apply, 120); });

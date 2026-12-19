@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-19T17:50:46+00:00",
+ "updated": "2026-12-19T21:33:10+00:00",
  "jobs": [
+  {
+   "title": "Eyelash technician",
+   "company": "Leelashes Ltd.",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-19",
+   "salary": "$22.00 hourly",
+   "category": "Trades & construction",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50963777",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Head chef",
+   "company": "Glendale Golf and Country Club",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-19",
+   "salary": "$80,000.00 to $90,000.00 annually",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50963445",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
   {
    "title": "Carpenter",
    "company": "Ajji Construction Ltd.",
@@ -394,6 +416,17 @@
    "salary": "$18.00 hourly",
    "category": "Education",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50949968",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Warehouse worker - material handling",
+   "company": "UAP Inc.",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-18",
+   "salary": "$20.65 to $23.25 hourly",
+   "category": "Transportation",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50964044",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
   },
@@ -1300,6 +1333,17 @@
    "source": "Canada Job Bank"
   },
   {
+   "title": "Nail care technician",
+   "company": "Nail House - Bridgwater",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-16",
+   "salary": "$18.00 to $20.00 hourly (to be negotiated)",
+   "category": "Trades & construction",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50936113",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
    "title": "Landscaping supervisor",
    "company": "Vermette Contracting Ltd",
    "location": "Winnipeg (MB)",
@@ -2158,6 +2202,17 @@
    "source": "Canada Job Bank"
   },
   {
+   "title": "Nurse",
+   "company": "Prosperity Workforce Solutions",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-13",
+   "salary": "$83,000.00 to $88,750.00 annually",
+   "category": "Health care",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918211",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
    "title": "Advanced care paramedic",
    "company": "Backline Outsourcing",
    "location": "Winnipeg (MB)",
@@ -2176,17 +2231,6 @@
    "salary": "$98,000.00 to $123,500.00 annually",
    "category": "Health care",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918089",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Nurse",
-   "company": "Prosperity Workforce Solutions",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-13",
-   "salary": "$83,000.00 to $88,750.00 annually",
-   "category": "Health care",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918211",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
   },
@@ -2466,17 +2510,6 @@
    "source": "Canada Job Bank"
   },
   {
-   "title": "Assembly line general labourer",
-   "company": "R-Co Inc.",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-11",
-   "salary": "$19.10 hourly",
-   "category": "Trades & construction",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50902460",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
    "title": "Line installer - telecommunications",
    "company": "J-Man Electric",
    "location": "Winnipeg (MB)",
@@ -2484,6 +2517,17 @@
    "salary": "$31.35 hourly",
    "category": "Trades & construction",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50902461",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Assembly line general labourer",
+   "company": "R-Co Inc.",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-11",
+   "salary": "$19.10 hourly",
+   "category": "Trades & construction",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50902460",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
   },
@@ -2499,17 +2543,6 @@
    "source": "Canada Job Bank"
   },
   {
-   "title": "Cook",
-   "company": "The Farmer's Cuisine Ltd",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-11",
-   "salary": "$16.40 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50902453",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
    "title": "Tractor-excavator operator",
    "company": "SKI Construction Ltd",
    "location": "Winnipeg (MB)",
@@ -2517,6 +2550,17 @@
    "salary": "$23.00 hourly",
    "category": "Trades & construction",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50902450",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Cook",
+   "company": "The Farmer's Cuisine Ltd",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-11",
+   "salary": "$16.40 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50902453",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
   },
@@ -3181,17 +3225,6 @@
    "source": "Canada Job Bank"
   },
   {
-   "title": "Aircraft mechanic",
-   "company": "Brandon Flight Centre",
-   "location": "Brandon (MB)",
-   "posted": "2026-12-09",
-   "salary": "$46.00 to $53.00 hourly (to be negotiated)",
-   "category": "Trades & construction",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50891724",
-   "city": "Brandon",
-   "source": "Canada Job Bank"
-  },
-  {
    "title": "Food service supervisor",
    "company": "Shake n Rolls INC.",
    "location": "Winnipeg (MB)",
@@ -3200,6 +3233,17 @@
    "category": "Hospitality",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50891723",
    "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Aircraft mechanic",
+   "company": "Brandon Flight Centre",
+   "location": "Brandon (MB)",
+   "posted": "2026-12-09",
+   "salary": "$46.00 to $53.00 hourly (to be negotiated)",
+   "category": "Trades & construction",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50891724",
+   "city": "Brandon",
    "source": "Canada Job Bank"
   },
   {
@@ -4171,28 +4215,6 @@
    "source": "Canada Job Bank"
   },
   {
-   "title": "Customer service clerk",
-   "company": "Dollar Tree",
-   "location": "Brandon (MB)",
-   "posted": "2026-12-06",
-   "salary": "$16.40 to $31.00 hourly",
-   "category": "Retail & services",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50878139",
-   "city": "Brandon",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Customer service clerk",
-   "company": "Dollar Tree",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-06",
-   "salary": "$16.40 to $31.00 hourly",
-   "category": "Retail & services",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50878192",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
    "title": "Installer, gas meters",
    "company": "LeafHome",
    "location": "Winnipeg (MB)",
@@ -4288,6 +4310,28 @@
    "salary": "$16.40 to $20.00 hourly",
    "category": "Hospitality",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50875490",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Customer service clerk",
+   "company": "Dollar Tree",
+   "location": "Brandon (MB)",
+   "posted": "2026-12-06",
+   "salary": "$16.40 to $31.00 hourly",
+   "category": "Retail & services",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50878139",
+   "city": "Brandon",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Customer service clerk",
+   "company": "Dollar Tree",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-06",
+   "salary": "$16.40 to $31.00 hourly",
+   "category": "Retail & services",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50878192",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
   },
@@ -4409,17 +4453,6 @@
    "salary": "$31.50 hourly",
    "category": "Insurance & finance",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50869246",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Retail sales associate",
-   "company": "Canadian Tire Polo Park",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-05",
-   "salary": "$16.55 hourly",
-   "category": "Retail & services",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50900664",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
   },
@@ -5073,112 +5106,90 @@
    "source": "Canada Job Bank"
   },
   {
-   "title": "Cook",
-   "company": "Boston Pizza Winnipeg",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$16.40 to $25.00 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940264",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Cook",
-   "company": "Boston Pizza Winnipeg",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$16.40 to $25.00 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940586",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Cook",
-   "company": "Boston Pizza Winnipeg",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$16.40 to $25.00 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940610",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Delivery driver",
-   "company": "Boston Pizza Winnipeg",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$16.40 to $31.25 hourly",
-   "category": "Transportation",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940633",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Manager, restaurant",
-   "company": "Canad Inns",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$16.50 to $29.00 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940261",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Server - food and beverage services",
-   "company": "Canad Inns",
+   "title": "Bartender",
+   "company": "Moxies",
    "location": "Winnipeg (MB)",
    "posted": "2026-12-03",
    "salary": "$16.40 to $30.00 hourly",
    "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940262",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940260",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
   },
   {
-   "title": "Night auditor - hotel",
-   "company": "Canad Inns",
+   "title": "Line cook",
+   "company": "Moxies",
    "location": "Winnipeg (MB)",
    "posted": "2026-12-03",
-   "salary": "$16.40 to $28.50 hourly",
+   "salary": "$16.40 to $25.00 hourly",
    "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940266",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940351",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
   },
   {
-   "title": "Liquor store sales clerk",
-   "company": "Canad Inns",
+   "title": "Dishwasher",
+   "company": "Moxies",
    "location": "Winnipeg (MB)",
    "posted": "2026-12-03",
-   "salary": "$16.40 to $29.00 hourly",
-   "category": "Retail & services",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940268",
+   "salary": "$16.40 to $22.00 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940403",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
   },
   {
-   "title": "Housekeeping manager",
-   "company": "Canad Inns",
+   "title": "Kitchen supervisor",
+   "company": "Moxies",
    "location": "Winnipeg (MB)",
    "posted": "2026-12-03",
-   "salary": "$17.63 to $29.00 hourly",
+   "salary": "$16.50 to $29.00 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940490",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Sous-chef",
+   "company": "Moxies",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$16.55 to $34.62 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940495",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Bartender",
+   "company": "Moxies",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$16.40 to $30.00 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940551",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Assistant manager, restaurant",
+   "company": "Moxies",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$18.50 to $45.67 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940573",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Dining establishment managing supervisor",
+   "company": "Moxies",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$18.50 to $45.67 hourly",
    "category": "Office & professional",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940392",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Guest services agent - hotel",
-   "company": "Canad Inns",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$16.40 to $28.50 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940400",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940608",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
   },
@@ -5190,50 +5201,6 @@
    "salary": "$16.40 to $30.00 hourly",
    "category": "Hospitality",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940410",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Dishwasher",
-   "company": "Moxies",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$16.40 to $22.00 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940625",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Supervisor, food services",
-   "company": "Moxies",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$16.50 to $29.00 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940626",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Sous-chef",
-   "company": "Moxies",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$16.55 to $34.62 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940635",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Line cook",
-   "company": "Moxies",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$16.40 to $25.00 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940641",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
   },
@@ -5349,6 +5316,193 @@
   },
   {
    "title": "Restaurant manager",
+   "company": "Canad Inns",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$16.50 to $29.00 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940592",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Cook",
+   "company": "Canad Inns",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$16.40 to $25.00 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940603",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Bartender",
+   "company": "Canad Inns",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$16.40 to $30.00 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940604",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Cashier",
+   "company": "Canad Inns",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$16.40 to $20.00 hourly",
+   "category": "Retail & services",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940607",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Cook",
+   "company": "Canad Inns",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$16.40 to $25.00 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940609",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Cook",
+   "company": "Canad Inns",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$16.40 to $25.00 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940613",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Security guard - explosives",
+   "company": "Canad Inns",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$17.20 to $32.00 hourly",
+   "category": "Retail & services",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940616",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Maintenance worker, building",
+   "company": "Canad Inns",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$17.72 to $40.00 hourly",
+   "category": "Other employers",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940619",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Housekeeping attendant",
+   "company": "Canad Inns",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$16.40 to $26.00 hourly",
+   "category": "Other employers",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940620",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Manager, food and beverage service",
+   "company": "Canad Inns",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$18.50 to $45.67 hourly",
+   "category": "Office & professional",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940621",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Guest services agent - hotel",
+   "company": "Canad Inns",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$16.40 to $28.50 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940627",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Executive chef",
+   "company": "Canad Inns",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$16.55 to $34.62 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940628",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Guest services agent - hotel",
+   "company": "Canad Inns",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$16.40 to $28.50 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940630",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Banquet server",
+   "company": "Canad Inns",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$16.40 to $30.00 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940638",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Banquet manager",
+   "company": "Canad Inns",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$18.50 to $45.67 hourly",
+   "category": "Office & professional",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940639",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Guest services agent - hotel",
+   "company": "Canad Inns",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$16.40 to $28.50 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940642",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Banquet manager",
+   "company": "Canad Inns",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$18.50 to $45.67 hourly",
+   "category": "Office & professional",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940643",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Restaurant manager",
    "company": "Chop - Winnipeg",
    "location": "Winnipeg (MB)",
    "posted": "2026-12-03",
@@ -5414,94 +5568,6 @@
    "source": "Canada Job Bank"
   },
   {
-   "title": "Bartender",
-   "company": "Moxies",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$16.40 to $30.00 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940260",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Line cook",
-   "company": "Moxies",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$16.40 to $25.00 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940351",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Dishwasher",
-   "company": "Moxies",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$16.40 to $22.00 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940403",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Kitchen supervisor",
-   "company": "Moxies",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$16.50 to $29.00 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940490",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Sous-chef",
-   "company": "Moxies",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$16.55 to $34.62 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940495",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Bartender",
-   "company": "Moxies",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$16.40 to $30.00 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940551",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Assistant manager, restaurant",
-   "company": "Moxies",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$18.50 to $45.67 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940573",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Dining establishment managing supervisor",
-   "company": "Moxies",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$18.50 to $45.67 hourly",
-   "category": "Office & professional",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940608",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
    "title": "Assistant manager, restaurant",
    "company": "Moxies",
    "location": "Winnipeg (MB)",
@@ -5531,6 +5597,50 @@
    "salary": "$16.50 to $29.00 hourly",
    "category": "Hospitality",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940617",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Dishwasher",
+   "company": "Moxies",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$16.40 to $22.00 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940625",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Supervisor, food services",
+   "company": "Moxies",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$16.50 to $29.00 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940626",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Sous-chef",
+   "company": "Moxies",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$16.55 to $34.62 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940635",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Line cook",
+   "company": "Moxies",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$16.40 to $25.00 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940641",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
   },
@@ -7548,17 +7658,6 @@
    "source": "Canada Job Bank"
   },
   {
-   "title": "Food service counter attendant",
-   "company": "Popeyes",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-11-25",
-   "salary": "$16.40 to $20.00 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50805317",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
    "title": "Therapist, massage",
    "company": "Benefit Rehabilitation and Strength Training Inc",
    "location": "Winnipeg (MB)",
@@ -8534,28 +8633,6 @@
    "salary": "$22.50 hourly",
    "category": "Transportation",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50765891",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Sheet metal worker",
-   "company": "Basar Heating",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-11-19",
-   "salary": "$19.00 hourly",
-   "category": "Aerospace & manufacturing",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50765800",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Sous-chef",
-   "company": "Browns Socialhouse Winnipeg",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-11-19",
-   "salary": "$45,000.00 to $48,000.00 annually",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50765837",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
   },
@@ -12245,6 +12322,17 @@
    "source": "Canada Job Bank"
   },
   {
+   "title": "Lather",
+   "company": "MTK Exterior Ltd.",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-09-28",
+   "salary": "$31.50 hourly",
+   "category": "Other employers",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50382747",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
    "title": "Drywall installer",
    "company": "Gahir Homes & Construction Ltd.",
    "location": "Winnipeg (MB)",
@@ -12597,17 +12685,6 @@
    "source": "Canada Job Bank"
   },
   {
-   "title": "Optical technician",
-   "company": "Prairie Eye Care",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-09-22",
-   "salary": "$20.50 to $30.00 hourly (to be negotiated)",
-   "category": "Trades & construction",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50341809",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
    "title": "Optician",
    "company": "Prairie Eye Care",
    "location": "Winnipeg (MB)",
@@ -12615,6 +12692,17 @@
    "salary": "$20.50 to $34.00 hourly (to be negotiated)",
    "category": "Other employers",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50341766",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Optical technician",
+   "company": "Prairie Eye Care",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-09-22",
+   "salary": "$20.50 to $30.00 hourly (to be negotiated)",
+   "category": "Trades & construction",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50341809",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
   },
@@ -22076,18 +22164,6 @@
   {
    "company": "Shared Health / WRHA / Prairie Mountain Health",
    "category": "Health care",
-   "title": "Undergraduate Nurse Employee (UNE)",
-   "location": "Winnipeg, MB, CA",
-   "department": "Grace Hospital",
-   "type": "Casual",
-   "posted": "2026-12-17",
-   "url": "https://careers.wrha.mb.ca/job/Winnipeg-Undergraduate-Nurse-Employee-%28UNE%29-MB/609097217/",
-   "city": "Winnipeg",
-   "source": "Shared Health / WRHA / Prairie Mountain Health"
-  },
-  {
-   "company": "Shared Health / WRHA / Prairie Mountain Health",
-   "category": "Health care",
    "title": "General Duty Nurse (N2) - PACU",
    "location": "Winnipeg, MB, CA",
    "department": "Health Sciences Centre",
@@ -22334,6 +22410,18 @@
    "type": "Temporary",
    "posted": "2026-12-17",
    "url": "https://careers.wrha.mb.ca/job/Winnipeg-Health-Care-Aide-Home-Care-Program-Transcona-Access-MB/609090717/",
+   "city": "Winnipeg",
+   "source": "Shared Health / WRHA / Prairie Mountain Health"
+  },
+  {
+   "company": "Shared Health / WRHA / Prairie Mountain Health",
+   "category": "Health care",
+   "title": "Undergraduate Nurse Employee (UNE)",
+   "location": "Winnipeg, MB, CA",
+   "department": "Grace Hospital",
+   "type": "Casual",
+   "posted": "2026-12-17",
+   "url": "https://careers.wrha.mb.ca/job/Winnipeg-Undergraduate-Nurse-Employee-%28UNE%29-MB/609097217/",
    "city": "Winnipeg",
    "source": "Shared Health / WRHA / Prairie Mountain Health"
   },
@@ -31841,7 +31929,7 @@
  "sources": [
   {
    "company": "Canada Job Bank",
-   "count": 1308,
+   "count": 1316,
    "error": null
   },
   {
@@ -31857,7 +31945,7 @@
   {
    "company": "Canada Life",
    "count": 40,
-   "error": "<urlopen error timed out> — showing jobs from the last successful check"
+   "error": null
   },
   {
    "company": "Wawanesa Insurance",

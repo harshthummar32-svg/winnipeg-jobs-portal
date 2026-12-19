@@ -494,14 +494,13 @@ JOBBANK_CAT = "Other employers"
 # Job Bank doesn't give an industry, so guess it from the job title and employer name.
 # First match wins; the order puts specific trades ahead of broad words.
 INDUSTRY_WORDS = [
-    ("Tech", r"software|developer|programmer|web\\b|data\\b|network|it support|help desk|information technology|\\(it\\)|computer|cyber|tech\\b|digital"),
+    ("Tech", r"software|developer|programmer|web\b|data\b|network|it support|help desk|information technology|\(it\)|computer|cyber|tech\b|digital"),
     ("Transportation", r"truck|driver|transport|freight|logistic|courier|dispatch|cargo|shipping|warehous|forklift|bus\b|delivery|carrier|express|haul|moving|aviation|airline"),
     ("Health care", r"nurs|dieti|dietary|health|clinic|dental|denti|pharmac|therap|physio|medical|home care|care aide|caregiver|personal support|seniors|chiropract|optom|massage|counsell|psycholog|veterinar|animal"),
     ("Hospitality", r"cook|chef|restaurant|kitchen|food service|food counter|server|baker|bakery|hotel|\binn\b|motel|\bbar\b|grill|pizza|caf[eé]|catering|dishwasher|bartender|lounge|pub\b|sushi|shawarma|wok|tandoor|curry|diner|bistro|chutney|hut\b"),
     ("Trades & construction", r"construct|carpent|electric|plumb|roof|renovat|weld|mechanic|technician|contractor|painter|hvac|millwright|mason|drywall|concrete|landscap|machinist|heavy equipment|operator|labourer|installer|repair|auto|lube|glass|flooring|framing"),
     ("Education", r"teacher|nanny|early childhood|educator|tutor|daycare|child care|childcare|school|instructor|learning"),
     ("Insurance & finance", r"account|bookkeep|financ|bank|insurance|payroll|audit|tax\b|mortgage|invest|credit"),
-    ("Tech", r"software|developer|programmer|web\b|data\b|network|it support|computer|cyber|tech\b|digital"),
     ("Agriculture & food", r"farm|agricultur|food process|meat|butcher|grain|greenhouse|dairy|poultry|crop|livestock"),
     ("Aerospace & manufacturing", r"manufactur|machine operator|assembl|production|fabricat|plant\b|industr|packag|metal|plastic"),
     ("Retail & services", r"retail|sales|groom|cashier|store|shop|nail|salon|spa\b|barber|hair|esthetic|clean|janitor|dry clean|security|customer service|real estate|realty|property|household|laundry"),

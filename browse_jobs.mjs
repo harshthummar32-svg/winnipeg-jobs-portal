@@ -13,6 +13,7 @@ const SITES = [
   { name: 'bsd', url: 'https://mb34.atrieveerp.com/postings-brandon/', pages: 5, next: 'a[title="Go to the next page"]:not(.k-state-disabled), a[aria-label="Go to the next page"]:not(.k-state-disabled)' },
   { name: 'df_price', url: 'https://jobs.dayforcehcm.com/en-US/price/CANDIDATEPORTAL', dayforce: true },
   { name: 'df_bluecross', url: 'https://jobs.dayforcehcm.com/en-US/bluerewards/CANDIDATEPORTAL', dayforce: true },
+  { name: 'df_calmair', url: 'https://jobs.dayforcehcm.com/en-US/calmair/CANDIDATEPORTAL', dayforce: true },
   { name: 'df_westman', url: 'https://jobs.dayforcehcm.com/en-US/Westmancom/CANDIDATEPORTAL', dayforce: true },
   { name: 'df_citybrandon', url: 'https://jobs.dayforcehcm.com/en-US/brandon/COB', dayforce: true },
 ];

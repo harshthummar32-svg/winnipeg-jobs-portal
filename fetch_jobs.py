@@ -290,6 +290,29 @@ def smartrecruiters(company, cid, category):
     return jobs
 
 
+def ultipro(company, tenant, board, category):
+    """UKG / UltiPro job board (recruiting.ultipro.ca)."""
+    base = f"https://recruiting.ultipro.ca/{tenant}/JobBoard/{board}"
+    jobs, skip = [], 0
+    while True:
+        body = json.dumps({"opportunitySearch": {"Top": 100, "Skip": skip, "QueryString": "", "Filters": [],
+                           "OrderBy": [{"Value": "postedDateDesc", "PropertyName": "PostedDate", "Ascending": False}]},
+                           "matchCriteria": {"PreferredJobs": [], "Educations": [], "LicenseAndCertifications": [],
+                                             "Skills": [], "hasNoLicenses": False, "SkippedSkills": []}}).encode()
+        d = json.loads(get(base + "/JobBoardView/LoadSearchResults", data=body, headers={"Content-Type": "application/json"}))
+        for o in d.get("opportunities", []):
+            cities = [((l.get("Address") or {}).get("City") or "") for l in o.get("Locations") or []]
+            city = next((c for c in cities if is_wpg(c)), "")
+            if city:
+                jobs.append({"company": company, "category": category, "title": clean(o.get("Title")),
+                             "location": f"{city}, MB", "department": "", "type": "",
+                             "posted": (o.get("PostedDate") or "")[:10],
+                             "url": f"{base}/OpportunityDetail?opportunityId={o['Id']}"})
+        skip += 100
+        if skip >= (d.get("totalCount") or 0):
+            return jobs
+
+
 def adp(company, cid, ccid, category):
     """ADP Workforce Now public career centre."""
     url = ("https://workforcenow.adp.com/mascsr/default/careercenter/public/events/staffing/v1/job-requisitions?"
@@ -580,6 +603,9 @@ SOURCES = [
     ("Brandon University", lambda: brandon_u("Brandon University", "Education")),
     ("Assiniboine College", lambda: b_assiniboine("Assiniboine College", "Education")),
     ("Brandon School Division", lambda: b_bsd("Brandon School Division", "Education")),
+    ("TransX", lambda: adp("TransX", "0fde836a-d336-4a11-856a-246a4dd1964b", "19000101_000001", "Transportation")),
+    ("Cargojet", lambda: ultipro("Cargojet", "CAR5000CJT", "3bdb0a52-04dc-4fa4-91cd-d80afd88843d", "Transportation")),
+    ("Calm Air", lambda: b_dayforce("df_calmair", "Calm Air", "Transportation")),
     ("Behlen Industries", lambda: adp("Behlen Industries", "56385b92-402c-477a-89b4-4599bbee0c03", "9200100492459_2", "Aerospace & manufacturing")),
 ]
 
@@ -595,6 +621,11 @@ MANUAL = [
     {"company": "Palliser Furniture", "reason": "No openings listed when checked", "category": "Aerospace & manufacturing", "url": "https://www.palliser.com/careers"},
     {"company": "Pollard Banknote", "reason": "\"Verify you are human\" check", "category": "Aerospace & manufacturing", "url": "https://www.pollardbanknote.com/careers/"},
     {"company": "Winnipeg Airports Authority", "reason": "\"Verify you are human\" check", "category": "Transportation", "url": "https://www.ywg.ca/careers"},
+    {"company": "Gardewine", "reason": "No job list on site; drivers apply by form", "category": "Transportation", "url": "https://gardewine.com/careers/"},
+    {"company": "Arnold Bros. Transport", "reason": "No job list on site; drivers apply by form", "category": "Transportation", "url": "https://arnoldbros.com/careers/"},
+    {"company": "Trimac Transportation", "reason": "Job site returns an error to automated visits", "category": "Transportation", "url": "https://careers-trimac.icims.com/"},
+    {"company": "Purolator", "reason": "Job site did not respond to automated visits", "category": "Transportation", "url": "https://jobs.purolator.com/"},
+    {"company": "Perimeter Aviation", "reason": "Site blocks automated visits", "category": "Transportation", "url": "https://www.perimeter.ca/careers"},
     {"company": "CPKC", "reason": "Bot-protection page blocks automated visits", "category": "Transportation", "url": "https://www.cpkcr.com/en/careers"},
     {"company": "SkipTheDishes", "reason": "\"Verify you are human\" check", "category": "Tech", "url": "https://www.skipthedishes.com/careers"},
     {"company": "Koch Fertilizer (Brandon)", "reason": "Job site blocks automated searches", "category": "Agriculture & food", "url": "https://www.kochcareers.com/"},

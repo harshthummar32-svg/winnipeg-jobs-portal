@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-21T01:20:40+00:00",
+ "updated": "2026-12-21T09:14:21+00:00",
  "jobs": [
+  {
+   "title": "Marketing coordinator",
+   "company": "TTN Immigration Consulting Inc.",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-20",
+   "salary": "$31.40 hourly",
+   "category": "Office & professional",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50968280",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
   {
    "title": "Cook",
    "company": "East India Company",
@@ -746,17 +757,6 @@
    "salary": "$30.00 hourly",
    "category": "Trades & construction",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50943657",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Administrative assistant",
-   "company": "ENG-TECH Consulting Limited",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-17",
-   "salary": "$22.00 to $25.00 hourly",
-   "category": "Office & professional",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50943190",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
   },
@@ -2587,17 +2587,6 @@
    "source": "Canada Job Bank"
   },
   {
-   "title": "Assembly line general labourer",
-   "company": "R-Co Inc.",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-11",
-   "salary": "$19.10 hourly",
-   "category": "Trades & construction",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50902460",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
    "title": "Line installer - telecommunications",
    "company": "J-Man Electric",
    "location": "Winnipeg (MB)",
@@ -2605,6 +2594,17 @@
    "salary": "$31.35 hourly",
    "category": "Trades & construction",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50902461",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Assembly line general labourer",
+   "company": "R-Co Inc.",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-11",
+   "salary": "$19.10 hourly",
+   "category": "Trades & construction",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50902460",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
   },
@@ -2620,17 +2620,6 @@
    "source": "Canada Job Bank"
   },
   {
-   "title": "Cook",
-   "company": "The Farmer's Cuisine Ltd",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-11",
-   "salary": "$16.40 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50902453",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
    "title": "Tractor-excavator operator",
    "company": "SKI Construction Ltd",
    "location": "Winnipeg (MB)",
@@ -2638,6 +2627,17 @@
    "salary": "$23.00 hourly",
    "category": "Trades & construction",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50902450",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Cook",
+   "company": "The Farmer's Cuisine Ltd",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-11",
+   "salary": "$16.40 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50902453",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
   },
@@ -3291,17 +3291,6 @@
    "source": "Canada Job Bank"
   },
   {
-   "title": "Food service supervisor",
-   "company": "Shake n Rolls INC.",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-09",
-   "salary": "$18.00 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50891723",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
    "title": "Aircraft mechanic",
    "company": "Brandon Flight Centre",
    "location": "Brandon (MB)",
@@ -3310,6 +3299,17 @@
    "category": "Trades & construction",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50891724",
    "city": "Brandon",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Food service supervisor",
+   "company": "Shake n Rolls INC.",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-09",
+   "salary": "$18.00 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50891723",
+   "city": "Winnipeg",
    "source": "Canada Job Bank"
   },
   {
@@ -4226,6 +4226,17 @@
    "source": "Canada Job Bank"
   },
   {
+   "title": "Personal assistant - office",
+   "company": "ACCURATE INDIGENOUS MANAGERS & ADVISORS",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-07",
+   "salary": "$20.00 to $38.46 hourly",
+   "category": "Office & professional",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50968379",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
    "title": "Dishwasher",
    "company": "Sigri Indian Bistro",
    "location": "Winnipeg (MB)",
@@ -4303,6 +4314,28 @@
    "source": "Canada Job Bank"
   },
   {
+   "title": "Food service counter attendant",
+   "company": "Wendy's",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-06",
+   "salary": "$16.40 to $20.00 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50876605",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Installer, gas meters",
+   "company": "LeafHome",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-06",
+   "salary": "$22.00 to $45.00 hourly",
+   "category": "Trades & construction",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50919668",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
    "title": "Cook",
    "company": "Popeyes",
    "location": "Winnipeg (MB)",
@@ -4376,28 +4409,6 @@
    "salary": "$16.40 to $20.00 hourly",
    "category": "Hospitality",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50875490",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Food service counter attendant",
-   "company": "Wendy's",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-06",
-   "salary": "$16.40 to $20.00 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50876605",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Installer, gas meters",
-   "company": "LeafHome",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-06",
-   "salary": "$22.00 to $45.00 hourly",
-   "category": "Trades & construction",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50919668",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
   },
@@ -5172,6 +5183,171 @@
    "source": "Canada Job Bank"
   },
   {
+   "title": "Bartender",
+   "company": "Moxies",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$16.40 to $30.00 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940260",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Line cook",
+   "company": "Moxies",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$16.40 to $25.00 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940351",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Dishwasher",
+   "company": "Moxies",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$16.40 to $22.00 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940403",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Kitchen supervisor",
+   "company": "Moxies",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$16.50 to $29.00 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940490",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Sous-chef",
+   "company": "Moxies",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$16.55 to $34.62 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940495",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Bartender",
+   "company": "Moxies",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$16.40 to $30.00 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940551",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Assistant manager, restaurant",
+   "company": "Moxies",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$18.50 to $45.67 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940573",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Dining establishment managing supervisor",
+   "company": "Moxies",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$18.50 to $45.67 hourly",
+   "category": "Office & professional",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940608",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Assistant manager, restaurant",
+   "company": "Moxies",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$18.50 to $45.67 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940612",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Line cook",
+   "company": "Moxies",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$16.40 to $25.00 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940614",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Kitchen supervisor",
+   "company": "Moxies",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$16.50 to $29.00 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940617",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Dishwasher",
+   "company": "Moxies",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$16.40 to $22.00 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940625",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Supervisor, food services",
+   "company": "Moxies",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$16.50 to $29.00 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940626",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Sous-chef",
+   "company": "Moxies",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$16.55 to $34.62 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940635",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Line cook",
+   "company": "Moxies",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$16.40 to $25.00 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940641",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
    "title": "Cook",
    "company": "Boston Pizza Winnipeg",
    "location": "Winnipeg (MB)",
@@ -5260,178 +5436,13 @@
    "source": "Canada Job Bank"
   },
   {
-   "title": "Bartender",
+   "title": "Security guard - explosives",
    "company": "Canad Inns",
    "location": "Winnipeg (MB)",
    "posted": "2026-12-03",
-   "salary": "$16.40 to $30.00 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940410",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Clerk, reservations - hotel",
-   "company": "Canad Inns",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$16.40 to $28.50 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940478",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Guest services agent - hotel",
-   "company": "Canad Inns",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$16.40 to $28.50 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940482",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Housekeeping room attendant",
-   "company": "Canad Inns",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$16.40 to $26.00 hourly",
-   "category": "Other employers",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940496",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Special project manager, construction",
-   "company": "Canad Inns",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$31.25 to $86.54 hourly",
-   "category": "Trades & construction",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940511",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Supervisor, food services",
-   "company": "Canad Inns",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$16.50 to $29.00 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940518",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Human resources coordinator",
-   "company": "Canad Inns",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$27.40 to $62.50 hourly",
-   "category": "Office & professional",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940525",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Supervisor, food services",
-   "company": "Canad Inns",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$16.50 to $29.00 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940559",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Room attendant",
-   "company": "Canad Inns",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$16.40 to $26.00 hourly",
-   "category": "Other employers",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940584",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Sous-chef",
-   "company": "Canad Inns",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$16.55 to $34.62 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940590",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Server - food and beverage services",
-   "company": "Canad Inns",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$16.40 to $30.00 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940591",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Restaurant manager",
-   "company": "Canad Inns",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$16.50 to $29.00 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940592",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Cook",
-   "company": "Canad Inns",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$16.40 to $25.00 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940603",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Bartender",
-   "company": "Canad Inns",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$16.40 to $30.00 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940604",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Cashier",
-   "company": "Canad Inns",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$16.40 to $20.00 hourly",
+   "salary": "$17.20 to $32.00 hourly",
    "category": "Retail & services",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940607",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Cook",
-   "company": "Canad Inns",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$16.40 to $25.00 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940609",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940616",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
   },
@@ -5630,149 +5641,6 @@
    "salary": "$18.53 to $46.15 hourly",
    "category": "Office & professional",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940596",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Bartender",
-   "company": "Moxies",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$16.40 to $30.00 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940260",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Line cook",
-   "company": "Moxies",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$16.40 to $25.00 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940351",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Dishwasher",
-   "company": "Moxies",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$16.40 to $22.00 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940403",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Kitchen supervisor",
-   "company": "Moxies",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$16.50 to $29.00 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940490",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Sous-chef",
-   "company": "Moxies",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$16.55 to $34.62 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940495",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Bartender",
-   "company": "Moxies",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$16.40 to $30.00 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940551",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Assistant manager, restaurant",
-   "company": "Moxies",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$18.50 to $45.67 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940573",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Line cook",
-   "company": "Moxies",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$16.40 to $25.00 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940614",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Kitchen supervisor",
-   "company": "Moxies",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$16.50 to $29.00 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940617",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Dishwasher",
-   "company": "Moxies",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$16.40 to $22.00 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940625",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Supervisor, food services",
-   "company": "Moxies",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$16.50 to $29.00 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940626",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Sous-chef",
-   "company": "Moxies",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$16.55 to $34.62 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940635",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Line cook",
-   "company": "Moxies",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$16.40 to $25.00 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940641",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
   },
@@ -6525,17 +6393,6 @@
    "source": "Canada Job Bank"
   },
   {
-   "title": "Cook",
-   "company": "A&W Canada",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-01",
-   "salary": "$16.40 to $23.00 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50948843",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
    "title": "Cashier",
    "company": "A&W Canada",
    "location": "Winnipeg (MB)",
@@ -6587,6 +6444,17 @@
    "salary": "$16.40 to $34.00 hourly",
    "category": "Retail & services",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50949026",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Cook",
+   "company": "A&W Canada",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-01",
+   "salary": "$16.40 to $23.00 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50948843",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
   },
@@ -6928,39 +6796,6 @@
    "salary": "$35.67 hourly",
    "category": "Other employers",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50835352",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Food service supervisor",
-   "company": "THE CHILLI CHUTNEY",
-   "location": "Brandon (MB)",
-   "posted": "2026-11-29",
-   "salary": "$16.40 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50834642",
-   "city": "Brandon",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Cook",
-   "company": "THE CHILLI CHUTNEY",
-   "location": "Brandon (MB)",
-   "posted": "2026-11-29",
-   "salary": "$16.40 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50834641",
-   "city": "Brandon",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Cashier",
-   "company": "DAILY FOOD ORIENTAL SUPERMARKET",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-11-29",
-   "salary": "$16.50 hourly",
-   "category": "Retail & services",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50833714",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
   },
@@ -7951,17 +7786,6 @@
    "salary": "$150,000.00 annually",
    "category": "Retail & services",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50928687",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Bartender",
-   "company": "Garrick Hotel",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-11-24",
-   "salary": "$16.40 to $30.00 hourly (to be negotiated)",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50798998",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
   },
@@ -9341,17 +9165,6 @@
    "source": "Canada Job Bank"
   },
   {
-   "title": "Long haul truck driver",
-   "company": "JKHS Transport",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-11-13",
-   "salary": "$31.40 hourly",
-   "category": "Transportation",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50723970",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
    "title": "Night clerk supervisor - hotel",
    "company": "Super 8 Brandon",
    "location": "Brandon (MB)",
@@ -10650,6 +10463,17 @@
    "source": "Canada Job Bank"
   },
   {
+   "title": "Bookkeeper",
+   "company": "Lee's Buffet",
+   "location": "Brandon (MB)",
+   "posted": "2026-10-29",
+   "salary": "$28.00 to $30.00 hourly (to be negotiated)",
+   "category": "Insurance & finance",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50606816",
+   "city": "Brandon",
+   "source": "Canada Job Bank"
+  },
+  {
    "title": "Food service supervisor",
    "company": "MARY BROWNS CHICKEN",
    "location": "Brandon (MB)",
@@ -11013,17 +10837,6 @@
    "source": "Canada Job Bank"
   },
   {
-   "title": "Store manager - retail",
-   "company": "Red Swan Pizza",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-10-21",
-   "salary": "$30.50 hourly",
-   "category": "Retail & services",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50552360",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
    "title": "Food counter attendant",
    "company": "Taco Time Canada",
    "location": "Winnipeg (MB)",
@@ -11087,17 +10900,6 @@
    "category": "Hospitality",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50548976",
    "city": "Brandon",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Truck driver",
-   "company": "Sachtek Global Logistics Inc.",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-10-21",
-   "salary": "$30.50 hourly",
-   "category": "Transportation",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50548653",
-   "city": "Winnipeg",
    "source": "Canada Job Bank"
   },
   {
@@ -11662,17 +11464,6 @@
    "source": "Canada Job Bank"
   },
   {
-   "title": "Chef",
-   "company": "Mirchi Masala Restaurant & Sweets Ltd.",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-10-12",
-   "salary": "$31.50 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50479691",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
    "title": "Framer helper - construction",
    "company": "J5 CONSTRUCTION LTD.",
    "location": "Winnipeg (MB)",
@@ -11680,6 +11471,17 @@
    "salary": "$22.00 hourly",
    "category": "Trades & construction",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50479690",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Chef",
+   "company": "Mirchi Masala Restaurant & Sweets Ltd.",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-10-12",
+   "salary": "$31.50 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50479691",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
   },
@@ -12428,17 +12230,6 @@
    "salary": "$31.50 hourly",
    "category": "Other employers",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50382747",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Drywall installer",
-   "company": "Gahir Homes & Construction Ltd.",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-09-28",
-   "salary": "$30.50 hourly",
-   "category": "Trades & construction",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50382745",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
   },
@@ -14478,17 +14269,6 @@
    "source": "Canada Job Bank"
   },
   {
-   "title": "Truck driver",
-   "company": "A&A Trucking Ltd.",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-08-21",
-   "salary": "$32.00 hourly",
-   "category": "Transportation",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50129024",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
    "title": "Financial compliance officer",
    "company": "CARE INC.",
    "location": "Winnipeg (MB)",
@@ -14604,20 +14384,6 @@
    "closing": "2027-01-06",
    "salary": "XO4 $77,090.00 - $99,331.00 per year",
    "url": "http://jobsearch.gov.mb.ca/jow/advancedResult.action?postingType=0&category=0&jobType=0&lang=0&department=0&region=0&sort=postedDate&curPageNum=1&ID=130580#position",
-   "city": "Winnipeg",
-   "source": "Province of Manitoba"
-  },
-  {
-   "company": "Province of Manitoba",
-   "category": "Government",
-   "title": "Team Commander",
-   "location": "Winnipeg MB",
-   "department": "Manitoba Justice",
-   "type": "Regular/full-time",
-   "posted": "2026-12-10",
-   "closing": "2026-12-20",
-   "salary": "P10 $98,310.00 - $124,694.00 per year",
-   "url": "http://jobsearch.gov.mb.ca/jow/advancedResult.action?postingType=0&category=0&jobType=0&lang=0&department=0&region=0&sort=postedDate&curPageNum=1&ID=130554#position",
    "city": "Winnipeg",
    "source": "Province of Manitoba"
   },
@@ -14792,34 +14558,6 @@
   {
    "company": "Province of Manitoba",
    "category": "Government",
-   "title": "Highway Construction Technician",
-   "location": "Birtle MB, Boissevain MB, Portage la Prairie MB, Brandon MB",
-   "department": "Department of Transportation and Infrastructure",
-   "type": "Regular/full-time",
-   "posted": "2026-11-26",
-   "closing": "2026-12-20",
-   "salary": "EA4 $60,814.00 - $74,400.00 per year Plus Remoteness Allowance, if applicable.",
-   "url": "http://jobsearch.gov.mb.ca/jow/advancedResult.action?postingType=0&category=0&jobType=0&lang=0&department=0&region=0&sort=postedDate&curPageNum=1&ID=130504#position",
-   "city": "Brandon",
-   "source": "Province of Manitoba"
-  },
-  {
-   "company": "Province of Manitoba",
-   "category": "Government",
-   "title": "Highway Construction Technician",
-   "location": "Steinbach MB, Winnipeg MB, Carman MB",
-   "department": "Department of Transportation and Infrastructure",
-   "type": "Regular/full-time",
-   "posted": "2026-11-30",
-   "closing": "2026-12-20",
-   "salary": "EA4 $60,814.00 - $74,400.00 per year Plus Remoteness Allowance, if applicable.",
-   "url": "http://jobsearch.gov.mb.ca/jow/advancedResult.action?postingType=0&category=0&jobType=0&lang=0&department=0&region=0&sort=postedDate&curPageNum=1&ID=130505#position",
-   "city": "Winnipeg",
-   "source": "Province of Manitoba"
-  },
-  {
-   "company": "Province of Manitoba",
-   "category": "Government",
    "title": "Assistant Deputy Minister",
    "location": "Winnipeg MB",
    "department": "Department of Transportation and Infrastructure",
@@ -14898,34 +14636,6 @@
    "closing": "2027-01-10",
    "salary": "EG3 $88,116.00 - $115,275.00 per year",
    "url": "http://jobsearch.gov.mb.ca/jow/advancedResult.action?postingType=0&category=0&jobType=0&lang=0&department=0&region=0&sort=postedDate&curPageNum=1&ID=130507#position",
-   "city": "Winnipeg",
-   "source": "Province of Manitoba"
-  },
-  {
-   "company": "Province of Manitoba",
-   "category": "Government",
-   "title": "Manager, Learning & Development",
-   "location": "Winnipeg MB",
-   "department": "Manitoba Public Service Commission",
-   "type": "Regular/full-time",
-   "posted": "2026-11-30",
-   "closing": "2026-12-20",
-   "salary": "P9 $90,726.00 - $114,386.00 per year",
-   "url": "http://jobsearch.gov.mb.ca/jow/advancedResult.action?postingType=0&category=0&jobType=0&lang=0&department=0&region=0&sort=postedDate&curPageNum=1&ID=130516#position",
-   "city": "Winnipeg",
-   "source": "Province of Manitoba"
-  },
-  {
-   "company": "Province of Manitoba",
-   "category": "Government",
-   "title": "Recruiter",
-   "location": "Winnipeg MB",
-   "department": "Manitoba Public Service Commission",
-   "type": "Regular/full-time",
-   "posted": "2026-12-10",
-   "closing": "2026-12-20",
-   "salary": "P3 $71,019.00 - $87,851.00 per year",
-   "url": "http://jobsearch.gov.mb.ca/jow/advancedResult.action?postingType=0&category=0&jobType=0&lang=0&department=0&region=0&sort=postedDate&curPageNum=1&ID=130564#position",
    "city": "Winnipeg",
    "source": "Province of Manitoba"
   },
@@ -15011,20 +14721,6 @@
    "salary": "MM3 $72,981.00 - $88,633.00 per year",
    "url": "http://jobsearch.gov.mb.ca/jow/advancedResult.action?postingType=0&category=0&jobType=0&lang=0&department=0&region=0&sort=postedDate&curPageNum=1&ID=129753#position",
    "city": "Brandon",
-   "source": "Province of Manitoba"
-  },
-  {
-   "company": "Province of Manitoba",
-   "category": "Government",
-   "title": "Legal Counsel",
-   "location": "Winnipeg MB",
-   "department": "Public Service Delivery",
-   "type": "Regular/full-time",
-   "posted": "2026-11-25",
-   "closing": "2026-12-20",
-   "salary": "LF1-3 $97,800.00 - $196,242.00 per year",
-   "url": "http://jobsearch.gov.mb.ca/jow/advancedResult.action?postingType=0&category=0&jobType=0&lang=0&department=0&region=0&sort=postedDate&curPageNum=1&ID=130497#position",
-   "city": "Winnipeg",
    "source": "Province of Manitoba"
   },
   {
@@ -15142,20 +14838,6 @@
   {
    "company": "Province of Manitoba",
    "category": "Government",
-   "title": "Trades Instructor",
-   "location": "Winnipeg MB",
-   "department": "Manitoba Justice",
-   "type": "Term/part-time",
-   "posted": "2026-12-02",
-   "closing": "2026-12-20",
-   "salary": "TI1 $77,593.00 - $94,414.00 per year",
-   "url": "http://jobsearch.gov.mb.ca/jow/advancedResult.action?postingType=0&category=0&jobType=0&lang=0&department=0&region=0&sort=postedDate&curPageNum=1&ID=130096#position",
-   "city": "Winnipeg",
-   "source": "Province of Manitoba"
-  },
-  {
-   "company": "Province of Manitoba",
-   "category": "Government",
    "title": "Seasonal Tax Clerk",
    "location": "Winnipeg MB",
    "department": "Public Service Delivery",
@@ -15224,18 +14906,6 @@
    "type": "Temporary",
    "posted": "2026-12-14",
    "url": "https://careers.wrha.mb.ca/job/Winnipeg-General-Duty-Nurse-%28N2%29-PICU-Child-Health-JL3-Pediatric-ICU-MB/608945517/",
-   "city": "Winnipeg",
-   "source": "Shared Health / WRHA / Prairie Mountain Health"
-  },
-  {
-   "company": "Shared Health / WRHA / Prairie Mountain Health",
-   "category": "Health care",
-   "title": "Licensed Practical Nurse (LPN) - Medicine Relief Pool",
-   "location": "Winnipeg, MB, CA",
-   "department": "Seven Oaks General Hospital",
-   "type": "Permanent",
-   "posted": "2026-12-14",
-   "url": "https://careers.wrha.mb.ca/job/Winnipeg-Licensed-Practical-Nurse-%28LPN%29-Medicine-Relief-Pool-MB/608947017/",
    "city": "Winnipeg",
    "source": "Shared Health / WRHA / Prairie Mountain Health"
   },
@@ -15842,18 +15512,6 @@
   {
    "company": "Shared Health / WRHA / Prairie Mountain Health",
    "category": "Health care",
-   "title": "General Duty Nurse (N2) - Emergency (Designated Indigenous) - Repost",
-   "location": "Winnipeg, MB, CA",
-   "department": "Health Sciences Centre",
-   "type": "Permanent",
-   "posted": "2026-11-22",
-   "url": "https://careers.wrha.mb.ca/job/Winnipeg-General-Duty-Nurse-%28N2%29-Emergency-%28Designated-Indigenous%29-Repost-MB/605609017/",
-   "city": "Winnipeg",
-   "source": "Shared Health / WRHA / Prairie Mountain Health"
-  },
-  {
-   "company": "Shared Health / WRHA / Prairie Mountain Health",
-   "category": "Health care",
    "title": "Advanced Practice Respiratory Therapist",
    "location": "Winnipeg, MB, CA",
    "department": "Shared Health",
@@ -16454,18 +16112,6 @@
   {
    "company": "Shared Health / WRHA / Prairie Mountain Health",
    "category": "Health care",
-   "title": "Registered Dietitian",
-   "location": "Winnipeg, MB, CA",
-   "department": "Health Sciences Centre",
-   "type": "Temporary",
-   "posted": "2026-12-14",
-   "url": "https://careers.wrha.mb.ca/job/Winnipeg-Registered-Dietitian-MB/608940117/",
-   "city": "Winnipeg",
-   "source": "Shared Health / WRHA / Prairie Mountain Health"
-  },
-  {
-   "company": "Shared Health / WRHA / Prairie Mountain Health",
-   "category": "Health care",
    "title": "Registered Psychiatric Nurse (N2)",
    "location": "Winnipeg, MB, CA",
    "department": "Deer Lodge Centre",
@@ -16928,18 +16574,6 @@
    "type": "Permanent",
    "posted": "2026-12-16",
    "url": "https://careers.wrha.mb.ca/job/Winnipeg-Communications-Clerk-Repost-MB/607134317/",
-   "city": "Winnipeg",
-   "source": "Shared Health / WRHA / Prairie Mountain Health"
-  },
-  {
-   "company": "Shared Health / WRHA / Prairie Mountain Health",
-   "category": "Health care",
-   "title": "General Duty Nurse (N2) - Child Health - JL3 Pediatric ICU-Repost",
-   "location": "Winnipeg, MB, CA",
-   "department": "Health Sciences Centre",
-   "type": "Permanent",
-   "posted": "2026-12-16",
-   "url": "https://careers.wrha.mb.ca/job/Winnipeg-General-Duty-Nurse-%28N2%29-Child-Health-JL3-Pediatric-ICU-Repost-MB/606771117/",
    "city": "Winnipeg",
    "source": "Shared Health / WRHA / Prairie Mountain Health"
   },
@@ -17444,18 +17078,6 @@
    "type": "Temporary",
    "posted": "2026-12-15",
    "url": "https://careers.wrha.mb.ca/job/Winnipeg-Diet-Aide-HSC-MB/608981617/",
-   "city": "Winnipeg",
-   "source": "Shared Health / WRHA / Prairie Mountain Health"
-  },
-  {
-   "company": "Shared Health / WRHA / Prairie Mountain Health",
-   "category": "Health care",
-   "title": "Registered Nurse (N2) - Surgery - L2/B2/NFA/PAC - Repost",
-   "location": "Winnipeg, MB, CA",
-   "department": "St. Boniface Hospital",
-   "type": "Temporary",
-   "posted": "2026-11-22",
-   "url": "https://careers.wrha.mb.ca/job/Winnipeg-Registered-Nurse-%28N2%29-Surgery-L2B2NFAPAC-Repost-MB/606494017/",
    "city": "Winnipeg",
    "source": "Shared Health / WRHA / Prairie Mountain Health"
   },
@@ -18476,18 +18098,6 @@
    "type": "Permanent",
    "posted": "2026-12-16",
    "url": "https://careers.wrha.mb.ca/job/Winnipeg-Nursing-Assistant-MB/609044117/",
-   "city": "Winnipeg",
-   "source": "Shared Health / WRHA / Prairie Mountain Health"
-  },
-  {
-   "company": "Shared Health / WRHA / Prairie Mountain Health",
-   "category": "Health care",
-   "title": "Counsellor Post Trauma Program",
-   "location": "Winnipeg, MB, CA",
-   "department": "Klinic Community Health",
-   "type": "Temporary",
-   "posted": "2026-11-22",
-   "url": "https://careers.wrha.mb.ca/job/Winnipeg-Counsellor-Post-Trauma-Program-MB/603961717/",
    "city": "Winnipeg",
    "source": "Shared Health / WRHA / Prairie Mountain Health"
   },
@@ -21098,18 +20708,6 @@
   {
    "company": "Shared Health / WRHA / Prairie Mountain Health",
    "category": "Health care",
-   "title": "Service Worker 2 - SMHC - Repost",
-   "location": "Winnipeg, MB, CA",
-   "department": "Shared Health",
-   "type": "Permanent",
-   "posted": "2026-12-02",
-   "url": "https://careers.wrha.mb.ca/job/Winnipeg-Service-Worker-2-SMHC-Repost-MB/608612717/",
-   "city": "Winnipeg",
-   "source": "Shared Health / WRHA / Prairie Mountain Health"
-  },
-  {
-   "company": "Shared Health / WRHA / Prairie Mountain Health",
-   "category": "Health care",
    "title": "SH - RN/LPN/RPN - Provincial Travel Nurse Team",
    "location": "Winnipeg, MB, CA",
    "department": "Shared Health",
@@ -22418,6 +22016,42 @@
   {
    "company": "Shared Health / WRHA / Prairie Mountain Health",
    "category": "Health care",
+   "title": "General Duty Nurse (N2) - Emergency (Designated Indigenous) - Repost",
+   "location": "Winnipeg, MB, CA",
+   "department": "Health Sciences Centre",
+   "type": "Permanent",
+   "posted": "2026-12-21",
+   "url": "https://careers.wrha.mb.ca/job/Winnipeg-General-Duty-Nurse-%28N2%29-Emergency-%28Designated-Indigenous%29-Repost-MB/605609017/",
+   "city": "Winnipeg",
+   "source": "Shared Health / WRHA / Prairie Mountain Health"
+  },
+  {
+   "company": "Shared Health / WRHA / Prairie Mountain Health",
+   "category": "Health care",
+   "title": "Counsellor Post Trauma Program",
+   "location": "Winnipeg, MB, CA",
+   "department": "Klinic Community Health",
+   "type": "Temporary",
+   "posted": "2026-12-21",
+   "url": "https://careers.wrha.mb.ca/job/Winnipeg-Counsellor-Post-Trauma-Program-MB/603961717/",
+   "city": "Winnipeg",
+   "source": "Shared Health / WRHA / Prairie Mountain Health"
+  },
+  {
+   "company": "Shared Health / WRHA / Prairie Mountain Health",
+   "category": "Health care",
+   "title": "Registered Nurse (N2) - Surgery - L2/B2/NFA/PAC - Repost",
+   "location": "Winnipeg, MB, CA",
+   "department": "St. Boniface Hospital",
+   "type": "Temporary",
+   "posted": "2026-12-21",
+   "url": "https://careers.wrha.mb.ca/job/Winnipeg-Registered-Nurse-%28N2%29-Surgery-L2B2NFAPAC-Repost-MB/606494017/",
+   "city": "Winnipeg",
+   "source": "Shared Health / WRHA / Prairie Mountain Health"
+  },
+  {
+   "company": "Shared Health / WRHA / Prairie Mountain Health",
+   "category": "Health care",
    "title": "Respiratory Therapist",
    "location": "Brandon, CA",
    "department": "Prairie Mountain Health",
@@ -22874,18 +22508,6 @@
   {
    "company": "Shared Health / WRHA / Prairie Mountain Health",
    "category": "Health care",
-   "title": "General Duty Medical Laboratory Technologist",
-   "location": "Brandon, MB, CA",
-   "department": "Shared Health",
-   "type": "Temporary",
-   "posted": "2026-11-22",
-   "url": "https://careers.wrha.mb.ca/job/Brandon-General-Duty-Medical-Laboratory-Technologist-MB/603952517/",
-   "city": "Brandon",
-   "source": "Shared Health / WRHA / Prairie Mountain Health"
-  },
-  {
-   "company": "Shared Health / WRHA / Prairie Mountain Health",
-   "category": "Health care",
    "title": "Home Care Attendant",
    "location": "Brandon, MB, CA",
    "department": "Prairie Mountain Health",
@@ -23306,18 +22928,6 @@
   {
    "company": "Shared Health / WRHA / Prairie Mountain Health",
    "category": "Health care",
-   "title": "Nurse II",
-   "location": "Brandon, MB, CA",
-   "department": "Prairie Mountain Health",
-   "type": "Temporary",
-   "posted": "2026-12-15",
-   "url": "https://careers.wrha.mb.ca/job/Brandon-Nurse-II-MB/608990517/",
-   "city": "Brandon",
-   "source": "Shared Health / WRHA / Prairie Mountain Health"
-  },
-  {
-   "company": "Shared Health / WRHA / Prairie Mountain Health",
-   "category": "Health care",
    "title": "Home Care Attendant",
    "location": "Brandon, MB, CA",
    "department": "Prairie Mountain Health",
@@ -23580,6 +23190,18 @@
    "source": "Shared Health / WRHA / Prairie Mountain Health"
   },
   {
+   "company": "Shared Health / WRHA / Prairie Mountain Health",
+   "category": "Health care",
+   "title": "General Duty Medical Laboratory Technologist",
+   "location": "Brandon, MB, CA",
+   "department": "Shared Health",
+   "type": "Temporary",
+   "posted": "2026-12-21",
+   "url": "https://careers.wrha.mb.ca/job/Brandon-General-Duty-Medical-Laboratory-Technologist-MB/603952517/",
+   "city": "Brandon",
+   "source": "Shared Health / WRHA / Prairie Mountain Health"
+  },
+  {
    "company": "Canada Life",
    "category": "Insurance & finance",
    "title": "Disability Case Manager",
@@ -23804,18 +23426,6 @@
    "type": "",
    "posted": "2026-12-18",
    "url": "https://jobs.canadalife.com/job/London-Product-Manager%2C-Protection-&amp;-Specialty-Products-ON/1459028533/",
-   "city": "Winnipeg",
-   "source": "Canada Life"
-  },
-  {
-   "company": "Canada Life",
-   "category": "Insurance & finance",
-   "title": "Assistant Vice President, Procurement Operations",
-   "location": "Winnipeg + other cities (Toronto, ON, CA, …)",
-   "department": "",
-   "type": "",
-   "posted": "2026-12-14",
-   "url": "https://jobs.canadalife.com/job/Toronto-Assistant-Vice-President%2C-Procurement-Operations-ON/1466088933/",
    "city": "Winnipeg",
    "source": "Canada Life"
   },
@@ -25622,18 +25232,6 @@
   {
    "company": "Magellan Aerospace",
    "category": "Aerospace & manufacturing",
-   "title": "Program Manager",
-   "location": "Winnipeg, MB, CA, R3H 0S5",
-   "department": "",
-   "type": "",
-   "posted": "2026-11-22",
-   "url": "https://careers.magellan.aero/job/Winnipeg-Program-Manager-MB-R3H-0S5/605613017/",
-   "city": "Winnipeg",
-   "source": "Magellan Aerospace"
-  },
-  {
-   "company": "Magellan Aerospace",
-   "category": "Aerospace & manufacturing",
    "title": "Project Leader",
    "location": "Winnipeg, MB, CA, R3H 0S5",
    "department": "",
@@ -25706,18 +25304,6 @@
   {
    "company": "Magellan Aerospace",
    "category": "Aerospace & manufacturing",
-   "title": "Operational Buyer",
-   "location": "Winnipeg, MB, CA, R3H 0S5",
-   "department": "",
-   "type": "",
-   "posted": "2026-11-22",
-   "url": "https://careers.magellan.aero/job/Winnipeg-Operational-Buyer-MB-R3H-0S5/605613717/",
-   "city": "Winnipeg",
-   "source": "Magellan Aerospace"
-  },
-  {
-   "company": "Magellan Aerospace",
-   "category": "Aerospace & manufacturing",
    "title": "Lab Technologist",
    "location": "Winnipeg, MB, CA, R3H 0S5",
    "department": "",
@@ -25736,6 +25322,30 @@
    "type": "",
    "posted": "2026-12-15",
    "url": "https://careers.magellan.aero/job/Winnipeg-Operations-Manager-MB-R3H-0S5/608977217/",
+   "city": "Winnipeg",
+   "source": "Magellan Aerospace"
+  },
+  {
+   "company": "Magellan Aerospace",
+   "category": "Aerospace & manufacturing",
+   "title": "Operational Buyer",
+   "location": "Winnipeg, MB, CA, R3H 0S5",
+   "department": "",
+   "type": "",
+   "posted": "2026-12-21",
+   "url": "https://careers.magellan.aero/job/Winnipeg-Operational-Buyer-MB-R3H-0S5/605613717/",
+   "city": "Winnipeg",
+   "source": "Magellan Aerospace"
+  },
+  {
+   "company": "Magellan Aerospace",
+   "category": "Aerospace & manufacturing",
+   "title": "Program Manager",
+   "location": "Winnipeg, MB, CA, R3H 0S5",
+   "department": "",
+   "type": "",
+   "posted": "2026-12-21",
+   "url": "https://careers.magellan.aero/job/Winnipeg-Program-Manager-MB-R3H-0S5/605613017/",
    "city": "Winnipeg",
    "source": "Magellan Aerospace"
   },
@@ -27170,6 +26780,19 @@
   {
    "company": "City of Winnipeg",
    "category": "Government",
+   "title": "Safety Technician I",
+   "location": "Winnipeg, MB",
+   "department": "WW-Human Resources · WW-HR-Workpl Health/Safety",
+   "type": "",
+   "posted": "2026-12-21",
+   "ref": "127677",
+   "url": "https://www.winnipeg.ca/careers#127677",
+   "city": "Winnipeg",
+   "source": "City of Winnipeg"
+  },
+  {
+   "company": "City of Winnipeg",
+   "category": "Government",
    "title": "Welder",
    "location": "Winnipeg, MB",
    "department": "Winnipeg Fleet Mgmt Agency · FM-Manufacturing Shop",
@@ -28015,19 +27638,6 @@
   {
    "company": "University of Manitoba",
    "category": "Education",
-   "title": "Admin. Secretary, Dept. of Biological Sciences - OA5 (AESES)",
-   "location": "Winnipeg, MB (Fort Garry Campus [011])",
-   "department": "Unionized Support Staff",
-   "type": "Full time - Permanent",
-   "posted": "2026-12-17",
-   "ref": "52438",
-   "url": "https://viprecprod.ad.umanitoba.ca/default#52438",
-   "city": "Winnipeg",
-   "source": "University of Manitoba"
-  },
-  {
-   "company": "University of Manitoba",
-   "category": "Education",
    "title": "TA/Demo/TUR/Sem. Leaders - INDG 1240 (CUPE Students)",
    "location": "Winnipeg, MB (Fort Garry Campus [011])",
    "department": "Students",
@@ -28106,13 +27716,13 @@
   {
    "company": "University of Manitoba",
    "category": "Education",
-   "title": "Sessional Instructor - COMP 1020, A03 (CUPE Sessional)",
+   "title": "Admin. Secretary, Dept. of Biological Sciences - OA5 (AESES)",
    "location": "Winnipeg, MB (Fort Garry Campus [011])",
-   "department": "Sessional / Part Time Teaching",
-   "type": "Part Time - Temporary",
+   "department": "Unionized Support Staff",
+   "type": "Full time - Permanent",
    "posted": "2026-12-17",
-   "ref": "52430",
-   "url": "https://viprecprod.ad.umanitoba.ca/default#52430",
+   "ref": "52438",
+   "url": "https://viprecprod.ad.umanitoba.ca/default#52438",
    "city": "Winnipeg",
    "source": "University of Manitoba"
   },
@@ -28457,26 +28067,13 @@
   {
    "company": "University of Manitoba",
    "category": "Education",
-   "title": "TA/Demo/TUR/Sem. Leaders - VARIOUS COMP 2 (CUPE Students)",
+   "title": "Grader/Marker - ANSC 2540 (CUPE Students)",
    "location": "Winnipeg, MB (Fort Garry Campus [011])",
    "department": "Students",
    "type": "Part Time - Temporary",
    "posted": "2026-12-10",
-   "ref": "52321",
-   "url": "https://viprecprod.ad.umanitoba.ca/default#52321",
-   "city": "Winnipeg",
-   "source": "University of Manitoba"
-  },
-  {
-   "company": "University of Manitoba",
-   "category": "Education",
-   "title": "Grader/Markers - 4000-Level COMP Courses 2 (CUPE Students)",
-   "location": "Winnipeg, MB (Fort Garry Campus [011])",
-   "department": "Students",
-   "type": "Part Time - Temporary",
-   "posted": "2026-12-10",
-   "ref": "52322",
-   "url": "https://viprecprod.ad.umanitoba.ca/default#52322",
+   "ref": "52330",
+   "url": "https://viprecprod.ad.umanitoba.ca/default#52330",
    "city": "Winnipeg",
    "source": "University of Manitoba"
   },
@@ -28503,19 +28100,6 @@
    "posted": "2026-12-10",
    "ref": "52320",
    "url": "https://viprecprod.ad.umanitoba.ca/default#52320",
-   "city": "Winnipeg",
-   "source": "University of Manitoba"
-  },
-  {
-   "company": "University of Manitoba",
-   "category": "Education",
-   "title": "Grader/Marker - ANSC 2540 (CUPE Students)",
-   "location": "Winnipeg, MB (Fort Garry Campus [011])",
-   "department": "Students",
-   "type": "Part Time - Temporary",
-   "posted": "2026-12-10",
-   "ref": "52330",
-   "url": "https://viprecprod.ad.umanitoba.ca/default#52330",
    "city": "Winnipeg",
    "source": "University of Manitoba"
   },
@@ -28691,45 +28275,6 @@
   {
    "company": "University of Manitoba",
    "category": "Education",
-   "title": "Coach-Study Skills Tutor",
-   "location": "Winnipeg, MB (Fort Garry Campus [011])",
-   "department": "Students",
-   "type": "Part Time - Temporary",
-   "posted": "2026-12-07",
-   "ref": "52244",
-   "url": "https://viprecprod.ad.umanitoba.ca/default#52244",
-   "city": "Winnipeg",
-   "source": "University of Manitoba"
-  },
-  {
-   "company": "University of Manitoba",
-   "category": "Education",
-   "title": "Teaching Assistant - EDUB 3016, A07 and A08",
-   "location": "Winnipeg, MB (Fort Garry Campus [011])",
-   "department": "Students",
-   "type": "Part Time - Temporary",
-   "posted": "2026-12-07",
-   "ref": "52247",
-   "url": "https://viprecprod.ad.umanitoba.ca/default#52247",
-   "city": "Winnipeg",
-   "source": "University of Manitoba"
-  },
-  {
-   "company": "University of Manitoba",
-   "category": "Education",
-   "title": "TA/Demo/TUR/Sem. Leaders - VARIOUS COMP (CUPE Students)",
-   "location": "Winnipeg, MB (Fort Garry Campus [011])",
-   "department": "Students",
-   "type": "Part Time - Temporary",
-   "posted": "2026-12-07",
-   "ref": "52254",
-   "url": "https://viprecprod.ad.umanitoba.ca/default#52254",
-   "city": "Winnipeg",
-   "source": "University of Manitoba"
-  },
-  {
-   "company": "University of Manitoba",
-   "category": "Education",
    "title": "Biological Technician - Tech 2 (AESES)",
    "location": "Winnipeg, MB (Bannatyne Campus [021])",
    "department": "Unionized Support Staff",
@@ -28743,13 +28288,26 @@
   {
    "company": "University of Manitoba",
    "category": "Education",
-   "title": "Grader/Markers - 3000-Level COMP Courses (CUPE Students)",
+   "title": "Sessional Instructor - ENGL 1340 (CUPE Sessional)",
+   "location": "Winnipeg, MB (Fort Garry Campus [011])",
+   "department": "Sessional / Part Time Teaching",
+   "type": "Part Time - Temporary",
+   "posted": "2026-12-07",
+   "ref": "52259",
+   "url": "https://viprecprod.ad.umanitoba.ca/default#52259",
+   "city": "Winnipeg",
+   "source": "University of Manitoba"
+  },
+  {
+   "company": "University of Manitoba",
+   "category": "Education",
+   "title": "Teaching Assistant - EDUB 3016, A07 and A08",
    "location": "Winnipeg, MB (Fort Garry Campus [011])",
    "department": "Students",
    "type": "Part Time - Temporary",
    "posted": "2026-12-07",
-   "ref": "52256",
-   "url": "https://viprecprod.ad.umanitoba.ca/default#52256",
+   "ref": "52247",
+   "url": "https://viprecprod.ad.umanitoba.ca/default#52247",
    "city": "Winnipeg",
    "source": "University of Manitoba"
   },
@@ -28782,19 +28340,6 @@
   {
    "company": "University of Manitoba",
    "category": "Education",
-   "title": "Grader/Markers - 2000-Level COMP Courses (CUPE Students)",
-   "location": "Winnipeg, MB (Fort Garry Campus [011])",
-   "department": "Students",
-   "type": "Part Time - Temporary",
-   "posted": "2026-12-07",
-   "ref": "52257",
-   "url": "https://viprecprod.ad.umanitoba.ca/default#52257",
-   "city": "Winnipeg",
-   "source": "University of Manitoba"
-  },
-  {
-   "company": "University of Manitoba",
-   "category": "Education",
    "title": "CUPE 3909 Unit 2 Sessional Instructor EVDS 1670 W27",
    "location": "Winnipeg, MB (Fort Garry Campus [011])",
    "department": "Sessional / Part Time Teaching",
@@ -28808,13 +28353,13 @@
   {
    "company": "University of Manitoba",
    "category": "Education",
-   "title": "Sessional Instructor - ENGL 1340 (CUPE Sessional)",
+   "title": "Coach-Study Skills Tutor",
    "location": "Winnipeg, MB (Fort Garry Campus [011])",
-   "department": "Sessional / Part Time Teaching",
+   "department": "Students",
    "type": "Part Time - Temporary",
    "posted": "2026-12-07",
-   "ref": "52259",
-   "url": "https://viprecprod.ad.umanitoba.ca/default#52259",
+   "ref": "52244",
+   "url": "https://viprecprod.ad.umanitoba.ca/default#52244",
    "city": "Winnipeg",
    "source": "University of Manitoba"
   },
@@ -28841,19 +28386,6 @@
    "posted": "2026-12-07",
    "ref": "52251",
    "url": "https://viprecprod.ad.umanitoba.ca/default#52251",
-   "city": "Winnipeg",
-   "source": "University of Manitoba"
-  },
-  {
-   "company": "University of Manitoba",
-   "category": "Education",
-   "title": "Grader/Markers - 4000-Level COMP Courses (CUPE Students)",
-   "location": "Winnipeg, MB (Fort Garry Campus [011])",
-   "department": "Students",
-   "type": "Part Time - Temporary",
-   "posted": "2026-12-07",
-   "ref": "52255",
-   "url": "https://viprecprod.ad.umanitoba.ca/default#52255",
    "city": "Winnipeg",
    "source": "University of Manitoba"
   },
@@ -28951,19 +28483,6 @@
   {
    "company": "University of Manitoba",
    "category": "Education",
-   "title": "Assistant, Associate or Full Professor",
-   "location": "Winnipeg, MB (Fort Garry Campus [011])",
-   "department": "Full Time Academics",
-   "type": "Full time - Permanent",
-   "posted": "2026-11-27",
-   "ref": "52020",
-   "url": "https://viprecprod.ad.umanitoba.ca/default#52020",
-   "city": "Winnipeg",
-   "source": "University of Manitoba"
-  },
-  {
-   "company": "University of Manitoba",
-   "category": "Education",
    "title": "Refrigeration/Air Conditioning Mechanic - Unifor",
    "location": "Winnipeg, MB (Fort Garry Campus [011])",
    "department": "Unionized Support Staff",
@@ -28997,6 +28516,19 @@
    "posted": "2026-11-27",
    "ref": "52028",
    "url": "https://viprecprod.ad.umanitoba.ca/default#52028",
+   "city": "Winnipeg",
+   "source": "University of Manitoba"
+  },
+  {
+   "company": "University of Manitoba",
+   "category": "Education",
+   "title": "Assistant, Associate or Full Professor",
+   "location": "Winnipeg, MB (Fort Garry Campus [011])",
+   "department": "Full Time Academics",
+   "type": "Full time - Permanent",
+   "posted": "2026-11-27",
+   "ref": "52020",
+   "url": "https://viprecprod.ad.umanitoba.ca/default#52020",
    "city": "Winnipeg",
    "source": "University of Manitoba"
   },
@@ -29068,19 +28600,6 @@
   {
    "company": "University of Manitoba",
    "category": "Education",
-   "title": "Department Head",
-   "location": "Winnipeg, MB (Fort Garry Campus [011])",
-   "department": "Full Time Academics",
-   "type": "Part Time - Temporary",
-   "posted": "2026-11-20",
-   "ref": "51809",
-   "url": "https://viprecprod.ad.umanitoba.ca/default#51809",
-   "city": "Winnipeg",
-   "source": "University of Manitoba"
-  },
-  {
-   "company": "University of Manitoba",
-   "category": "Education",
    "title": "Clinician Scientist",
    "location": "Winnipeg, MB (Bannatyne Campus [021])",
    "department": "Full Time Academics",
@@ -29146,19 +28665,6 @@
   {
    "company": "University of Manitoba",
    "category": "Education",
-   "title": "Assistant/Associate Professor - Dept. Landscape Architecture",
-   "location": "Winnipeg, MB (Fort Garry Campus [011])",
-   "department": "Full Time Academics",
-   "type": "Full time - Permanent",
-   "posted": "2026-11-05",
-   "ref": "51426",
-   "url": "https://viprecprod.ad.umanitoba.ca/default#51426",
-   "city": "Winnipeg",
-   "source": "University of Manitoba"
-  },
-  {
-   "company": "University of Manitoba",
-   "category": "Education",
    "title": "Assistant/Associate Professor(Canada Impact+Emerging Leader)",
    "location": "Winnipeg, MB (Bannatyne Campus [021])",
    "department": "Full Time Academics",
@@ -29166,6 +28672,19 @@
    "posted": "2026-11-05",
    "ref": "51400",
    "url": "https://viprecprod.ad.umanitoba.ca/default#51400",
+   "city": "Winnipeg",
+   "source": "University of Manitoba"
+  },
+  {
+   "company": "University of Manitoba",
+   "category": "Education",
+   "title": "Assistant/Associate Professor - Dept. Landscape Architecture",
+   "location": "Winnipeg, MB (Fort Garry Campus [011])",
+   "department": "Full Time Academics",
+   "type": "Full time - Permanent",
+   "posted": "2026-11-05",
+   "ref": "51426",
+   "url": "https://viprecprod.ad.umanitoba.ca/default#51426",
    "city": "Winnipeg",
    "source": "University of Manitoba"
   },
@@ -29211,13 +28730,13 @@
   {
    "company": "University of Manitoba",
    "category": "Education",
-   "title": "Caretaker - Nights (UNIFOR)",
+   "title": "Assistant, Associate or Full Professor",
    "location": "Winnipeg, MB (Fort Garry Campus [011])",
-   "department": "Unionized Support Staff",
-   "type": "Full time - Temporary",
+   "department": "Full Time Academics",
+   "type": "Full time - Permanent",
    "posted": "2026-10-19",
-   "ref": "50845",
-   "url": "https://viprecprod.ad.umanitoba.ca/default#50845",
+   "ref": "50832",
+   "url": "https://viprecprod.ad.umanitoba.ca/default#50832",
    "city": "Winnipeg",
    "source": "University of Manitoba"
   },
@@ -29237,13 +28756,13 @@
   {
    "company": "University of Manitoba",
    "category": "Education",
-   "title": "Assistant, Associate or Full Professor",
+   "title": "Caretaker - Nights (UNIFOR)",
    "location": "Winnipeg, MB (Fort Garry Campus [011])",
-   "department": "Full Time Academics",
-   "type": "Full time - Permanent",
+   "department": "Unionized Support Staff",
+   "type": "Full time - Temporary",
    "posted": "2026-10-19",
-   "ref": "50832",
-   "url": "https://viprecprod.ad.umanitoba.ca/default#50832",
+   "ref": "50845",
+   "url": "https://viprecprod.ad.umanitoba.ca/default#50845",
    "city": "Winnipeg",
    "source": "University of Manitoba"
   },
@@ -29328,19 +28847,6 @@
   {
    "company": "University of Manitoba",
    "category": "Education",
-   "title": "Section of Cardiology, Cardiac Sciences Program",
-   "location": "Winnipeg, MB (Bannatyne Campus [021])",
-   "department": "Full Time Academics",
-   "type": "Full time - Temporary",
-   "posted": "2026-09-22",
-   "ref": "50009",
-   "url": "https://viprecprod.ad.umanitoba.ca/default#50009",
-   "city": "Winnipeg",
-   "source": "University of Manitoba"
-  },
-  {
-   "company": "University of Manitoba",
-   "category": "Education",
    "title": "Assistant Professor",
    "location": "Winnipeg, MB (Bannatyne Campus [021])",
    "department": "Full Time Academics",
@@ -29348,6 +28854,19 @@
    "posted": "2026-09-22",
    "ref": "50114",
    "url": "https://viprecprod.ad.umanitoba.ca/default#50114",
+   "city": "Winnipeg",
+   "source": "University of Manitoba"
+  },
+  {
+   "company": "University of Manitoba",
+   "category": "Education",
+   "title": "Section of Cardiology, Cardiac Sciences Program",
+   "location": "Winnipeg, MB (Bannatyne Campus [021])",
+   "department": "Full Time Academics",
+   "type": "Full time - Temporary",
+   "posted": "2026-09-22",
+   "ref": "50009",
+   "url": "https://viprecprod.ad.umanitoba.ca/default#50009",
    "city": "Winnipeg",
    "source": "University of Manitoba"
   },
@@ -29523,19 +29042,6 @@
   {
    "company": "University of Manitoba",
    "category": "Education",
-   "title": "Accounting & Finance Administrative - Casual Pool",
-   "location": "Winnipeg, MB (Fort Garry Campus [011])",
-   "department": "Unionized Support Staff",
-   "type": "Part Time - Temporary",
-   "posted": "2026-07-02",
-   "ref": "47476",
-   "url": "https://viprecprod.ad.umanitoba.ca/default#47476",
-   "city": "Winnipeg",
-   "source": "University of Manitoba"
-  },
-  {
-   "company": "University of Manitoba",
-   "category": "Education",
    "title": "General Administrative - Casual Pool",
    "location": "Winnipeg, MB (Fort Garry Campus [011])",
    "department": "Unionized Support Staff",
@@ -29543,6 +29049,19 @@
    "posted": "2026-07-02",
    "ref": "47475",
    "url": "https://viprecprod.ad.umanitoba.ca/default#47475",
+   "city": "Winnipeg",
+   "source": "University of Manitoba"
+  },
+  {
+   "company": "University of Manitoba",
+   "category": "Education",
+   "title": "Accounting & Finance Administrative - Casual Pool",
+   "location": "Winnipeg, MB (Fort Garry Campus [011])",
+   "department": "Unionized Support Staff",
+   "type": "Part Time - Temporary",
+   "posted": "2026-07-02",
+   "ref": "47476",
+   "url": "https://viprecprod.ad.umanitoba.ca/default#47476",
    "city": "Winnipeg",
    "source": "University of Manitoba"
   },
@@ -29562,19 +29081,6 @@
   {
    "company": "University of Manitoba",
    "category": "Education",
-   "title": "Section Head (UNIFOR)",
-   "location": "Winnipeg, MB (Fort Garry Campus [011])",
-   "department": "Unionized Support Staff",
-   "type": "Part Time - Permanent",
-   "posted": "2026-06-25",
-   "ref": "47194",
-   "url": "https://viprecprod.ad.umanitoba.ca/default#47194",
-   "city": "Winnipeg",
-   "source": "University of Manitoba"
-  },
-  {
-   "company": "University of Manitoba",
-   "category": "Education",
    "title": "Food Services Worker (Unifor)",
    "location": "Winnipeg, MB (Fort Garry Campus [011])",
    "department": "Unionized Support Staff",
@@ -29582,6 +29088,19 @@
    "posted": "2026-06-25",
    "ref": "47189",
    "url": "https://viprecprod.ad.umanitoba.ca/default#47189",
+   "city": "Winnipeg",
+   "source": "University of Manitoba"
+  },
+  {
+   "company": "University of Manitoba",
+   "category": "Education",
+   "title": "Section Head (UNIFOR)",
+   "location": "Winnipeg, MB (Fort Garry Campus [011])",
+   "department": "Unionized Support Staff",
+   "type": "Part Time - Permanent",
+   "posted": "2026-06-25",
+   "ref": "47194",
+   "url": "https://viprecprod.ad.umanitoba.ca/default#47194",
    "city": "Winnipeg",
    "source": "University of Manitoba"
   },
@@ -31770,19 +31289,6 @@
   {
    "company": "Calm Air",
    "category": "Transportation",
-   "title": "Reservation CSA",
-   "location": "958 Ferry Rd, Winnipeg, MB",
-   "department": "",
-   "type": "",
-   "posted": "2026-12-10",
-   "closing": "2026-12-21",
-   "url": "https://jobs.dayforcehcm.com/en-US/calmair/CANDIDATEPORTAL/jobs/6053",
-   "city": "Winnipeg",
-   "source": "Calm Air"
-  },
-  {
-   "company": "Calm Air",
-   "category": "Transportation",
    "title": "Heavy Duty/Automotive Journeyman",
    "location": "958 Ferry Rd, Winnipeg, MB",
    "department": "",
@@ -31790,19 +31296,6 @@
    "posted": "2026-12-08",
    "closing": "2027-01-08",
    "url": "https://jobs.dayforcehcm.com/en-US/calmair/CANDIDATEPORTAL/jobs/6021",
-   "city": "Winnipeg",
-   "source": "Calm Air"
-  },
-  {
-   "company": "Calm Air",
-   "category": "Transportation",
-   "title": "Avionics Manager",
-   "location": "958 Ferry Rd, Winnipeg, MB",
-   "department": "",
-   "type": "",
-   "posted": "2026-11-19",
-   "closing": "2026-12-21",
-   "url": "https://jobs.dayforcehcm.com/en-US/calmair/CANDIDATEPORTAL/jobs/5977",
    "city": "Winnipeg",
    "source": "Calm Air"
   },
@@ -31846,22 +31339,22 @@
  "sources": [
   {
    "company": "Canada Job Bank",
-   "count": 1324,
+   "count": 1304,
    "error": null
   },
   {
    "company": "Province of Manitoba",
-   "count": 43,
+   "count": 36,
    "error": null
   },
   {
    "company": "Shared Health / WRHA / Prairie Mountain Health",
-   "count": 701,
+   "count": 696,
    "error": null
   },
   {
    "company": "Canada Life",
-   "count": 40,
+   "count": 39,
    "error": null
   },
   {
@@ -31926,12 +31419,12 @@
   },
   {
    "company": "City of Winnipeg",
-   "count": 28,
+   "count": 29,
    "error": null
   },
   {
    "company": "University of Manitoba",
-   "count": 177,
+   "count": 169,
    "error": null
   },
   {
@@ -31986,7 +31479,7 @@
   },
   {
    "company": "Calm Air",
-   "count": 7,
+   "count": 5,
    "error": null
   },
   {

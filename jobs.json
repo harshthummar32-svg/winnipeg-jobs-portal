@@ -1,6 +1,83 @@
 {
- "updated": "2026-12-24T18:50:11+00:00",
+ "updated": "2026-12-24T23:35:06+00:00",
  "jobs": [
+  {
+   "title": "Child care provider - private home",
+   "company": "Harminder Singh",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-24",
+   "salary": "$18.00 hourly",
+   "category": "Education",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50988242",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Housekeeping room attendant",
+   "company": "Clarion Hotel & Suites Brandon",
+   "location": "Brandon (MB)",
+   "posted": "2026-12-24",
+   "salary": "$17.60 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50988231",
+   "city": "Brandon",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Food service supervisor",
+   "company": "Smitty's Restaurant and Lounge - Meadowood",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-24",
+   "salary": "$18.00 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50988060",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Restaurant manager",
+   "company": "Underdogs",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-24",
+   "salary": "$31.33 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50988031",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Head chef",
+   "company": "Amritsari Kulcha Point",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-24",
+   "salary": "$30.25 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50988016",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Truck driver",
+   "company": "New West Transport Ltd",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-24",
+   "salary": "$32.00 hourly",
+   "category": "Transportation",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50987837",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Carpenter",
+   "company": "Professional Millwork Ltd.",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-24",
+   "salary": "$31.50 hourly",
+   "category": "Trades & construction",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50987649",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
   {
    "title": "Siding installer",
    "company": "Element Contracting Ltd",
@@ -871,6 +948,17 @@
    "source": "Canada Job Bank"
   },
   {
+   "title": "Guard, security",
+   "company": "Lions Housing Centres",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-21",
+   "salary": "$19.00 hourly",
+   "category": "Retail & services",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50972588",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
    "title": "Radiation oncologist",
    "company": "CancerCare Manitoba",
    "location": "Winnipeg (MB)",
@@ -1069,17 +1157,6 @@
    "source": "Canada Job Bank"
   },
   {
-   "title": "Kitchen helper",
-   "company": "East India Company",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-20",
-   "salary": "$16.50 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50967445",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
    "title": "Bus boy/girl",
    "company": "East India Company",
    "location": "Winnipeg (MB)",
@@ -1087,6 +1164,17 @@
    "salary": "$16.40 hourly",
    "category": "Transportation",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50967444",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Kitchen helper",
+   "company": "East India Company",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-20",
+   "salary": "$16.50 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50967445",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
   },
@@ -2312,17 +2400,6 @@
    "source": "Canada Job Bank"
   },
   {
-   "title": "Dietitian, registered",
-   "company": "Holy Family Home",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-16",
-   "salary": "$33.55 to $49.00 hourly",
-   "category": "Health care",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50936962",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
    "title": "Asbestos worker",
    "company": "River City Environmental",
    "location": "Winnipeg (MB)",
@@ -2330,6 +2407,17 @@
    "salary": "$22.00 to $28.00 hourly",
    "category": "Other employers",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50936902",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Dietitian, registered",
+   "company": "Holy Family Home",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-16",
+   "salary": "$33.55 to $49.00 hourly",
+   "category": "Health care",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50936962",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
   },
@@ -3170,17 +3258,6 @@
    "source": "Canada Job Bank"
   },
   {
-   "title": "Installer, gas meters",
-   "company": "LeafHome",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-14",
-   "salary": "$22.00 to $45.00 hourly",
-   "category": "Trades & construction",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50966134",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
    "title": "Heavy-duty equipment mechanic",
    "company": "GFL Environmental",
    "location": "Winnipeg (MB)",
@@ -3247,17 +3324,6 @@
    "source": "Canada Job Bank"
   },
   {
-   "title": "Nurse",
-   "company": "Prosperity Workforce Solutions",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-13",
-   "salary": "$83,000.00 to $88,750.00 annually",
-   "category": "Health care",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50974139",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
    "title": "Advanced care paramedic",
    "company": "Backline Outsourcing",
    "location": "Winnipeg (MB)",
@@ -3276,6 +3342,17 @@
    "salary": "$98,000.00 to $123,500.00 annually",
    "category": "Health care",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50973880",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Nurse",
+   "company": "Prosperity Workforce Solutions",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-13",
+   "salary": "$83,000.00 to $88,750.00 annually",
+   "category": "Health care",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50974139",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
   },
@@ -3577,17 +3654,6 @@
    "source": "Canada Job Bank"
   },
   {
-   "title": "Tractor-excavator operator",
-   "company": "SKI Construction Ltd",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-11",
-   "salary": "$23.00 hourly",
-   "category": "Trades & construction",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50902450",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
    "title": "Cook",
    "company": "The Farmer's Cuisine Ltd",
    "location": "Winnipeg (MB)",
@@ -3599,13 +3665,13 @@
    "source": "Canada Job Bank"
   },
   {
-   "title": "Long haul truck driver",
-   "company": "Aus-Canada Trucking Company Inc",
+   "title": "Tractor-excavator operator",
+   "company": "SKI Construction Ltd",
    "location": "Winnipeg (MB)",
    "posted": "2026-12-11",
-   "salary": "$33.00 hourly",
-   "category": "Transportation",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50902449",
+   "salary": "$23.00 hourly",
+   "category": "Trades & construction",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50902450",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
   },
@@ -3617,6 +3683,17 @@
    "salary": "$18.00 hourly",
    "category": "Hospitality",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50902448",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Long haul truck driver",
+   "company": "Aus-Canada Trucking Company Inc",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-11",
+   "salary": "$33.00 hourly",
+   "category": "Transportation",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50902449",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
   },
@@ -5051,39 +5128,6 @@
    "source": "Canada Job Bank"
   },
   {
-   "title": "Customer service clerk",
-   "company": "Dollar Tree",
-   "location": "Brandon (MB)",
-   "posted": "2026-12-06",
-   "salary": "$16.40 to $31.00 hourly",
-   "category": "Retail & services",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50878139",
-   "city": "Brandon",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Customer service clerk",
-   "company": "Dollar Tree",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-06",
-   "salary": "$16.40 to $31.00 hourly",
-   "category": "Retail & services",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50878192",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Food service counter attendant",
-   "company": "Wendy's",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-06",
-   "salary": "$16.40 to $20.00 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50876605",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
    "title": "Cook",
    "company": "Popeyes",
    "location": "Winnipeg (MB)",
@@ -5157,6 +5201,39 @@
    "salary": "$16.40 to $20.00 hourly",
    "category": "Hospitality",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50875396",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Customer service clerk",
+   "company": "Dollar Tree",
+   "location": "Brandon (MB)",
+   "posted": "2026-12-06",
+   "salary": "$16.40 to $31.00 hourly",
+   "category": "Retail & services",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50878139",
+   "city": "Brandon",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Customer service clerk",
+   "company": "Dollar Tree",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-06",
+   "salary": "$16.40 to $31.00 hourly",
+   "category": "Retail & services",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50878192",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Food service counter attendant",
+   "company": "Wendy's",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-06",
+   "salary": "$16.40 to $20.00 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50876605",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
   },
@@ -5877,6 +5954,193 @@
   },
   {
    "title": "Cook",
+   "company": "NoN SUCH WINNIPEG",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$16.40 to $25.00 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940585",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Event coordinator",
+   "company": "NoN SUCH WINNIPEG",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$18.53 to $46.15 hourly",
+   "category": "Office & professional",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940596",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Bartender",
+   "company": "Moxies",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$16.40 to $30.00 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940260",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Line cook",
+   "company": "Moxies",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$16.40 to $25.00 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940351",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Dishwasher",
+   "company": "Moxies",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$16.40 to $22.00 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940403",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Kitchen supervisor",
+   "company": "Moxies",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$16.50 to $29.00 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940490",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Sous-chef",
+   "company": "Moxies",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$16.55 to $34.62 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940495",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Bartender",
+   "company": "Moxies",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$16.40 to $30.00 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940551",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Assistant manager, restaurant",
+   "company": "Moxies",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$18.50 to $45.67 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940573",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Dining establishment managing supervisor",
+   "company": "Moxies",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$18.50 to $45.67 hourly",
+   "category": "Office & professional",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940608",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Assistant manager, restaurant",
+   "company": "Moxies",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$18.50 to $45.67 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940612",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Line cook",
+   "company": "Moxies",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$16.40 to $25.00 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940614",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Kitchen supervisor",
+   "company": "Moxies",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$16.50 to $29.00 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940617",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Dishwasher",
+   "company": "Moxies",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$16.40 to $22.00 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940625",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Supervisor, food services",
+   "company": "Moxies",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$16.50 to $29.00 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940626",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Sous-chef",
+   "company": "Moxies",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$16.55 to $34.62 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940635",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Line cook",
+   "company": "Moxies",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$16.40 to $25.00 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940641",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Cook",
    "company": "Boston Pizza Winnipeg",
    "location": "Winnipeg (MB)",
    "posted": "2026-12-03",
@@ -6019,134 +6283,101 @@
    "source": "Canada Job Bank"
   },
   {
-   "title": "Housekeeping room attendant",
+   "title": "Manager, food and beverage service",
    "company": "Canad Inns",
    "location": "Winnipeg (MB)",
    "posted": "2026-12-03",
-   "salary": "$16.40 to $26.00 hourly",
-   "category": "Other employers",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940496",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Supervisor, food services",
-   "company": "Moxies",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$16.50 to $29.00 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940626",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Sous-chef",
-   "company": "Moxies",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$16.55 to $34.62 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940635",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Line cook",
-   "company": "Moxies",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$16.40 to $25.00 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940641",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Special project manager, construction",
-   "company": "Canad Inns",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$31.25 to $86.54 hourly",
-   "category": "Trades & construction",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940511",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Supervisor, food services",
-   "company": "Canad Inns",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$16.50 to $29.00 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940518",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Human resources coordinator",
-   "company": "Canad Inns",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$27.40 to $62.50 hourly",
+   "salary": "$18.50 to $45.67 hourly",
    "category": "Office & professional",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940525",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940621",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
   },
   {
-   "title": "Supervisor, food services",
+   "title": "Guest services agent - hotel",
    "company": "Canad Inns",
    "location": "Winnipeg (MB)",
    "posted": "2026-12-03",
-   "salary": "$16.50 to $29.00 hourly",
+   "salary": "$16.40 to $28.50 hourly",
    "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940559",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940627",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
   },
   {
-   "title": "Room attendant",
-   "company": "Canad Inns",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$16.40 to $26.00 hourly",
-   "category": "Other employers",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940584",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Sous-chef",
+   "title": "Executive chef",
    "company": "Canad Inns",
    "location": "Winnipeg (MB)",
    "posted": "2026-12-03",
    "salary": "$16.55 to $34.62 hourly",
    "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940590",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940628",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
   },
   {
-   "title": "Server - food and beverage services",
+   "title": "Guest services agent - hotel",
+   "company": "Canad Inns",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$16.40 to $28.50 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940630",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Banquet server",
    "company": "Canad Inns",
    "location": "Winnipeg (MB)",
    "posted": "2026-12-03",
    "salary": "$16.40 to $30.00 hourly",
    "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940591",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940638",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Banquet manager",
+   "company": "Canad Inns",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$18.50 to $45.67 hourly",
+   "category": "Office & professional",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940639",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Guest services agent - hotel",
+   "company": "Canad Inns",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$16.40 to $28.50 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940642",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Banquet manager",
+   "company": "Canad Inns",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$18.50 to $45.67 hourly",
+   "category": "Office & professional",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940643",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
   },
   {
    "title": "Restaurant manager",
-   "company": "Canad Inns",
+   "company": "Chop - Winnipeg",
    "location": "Winnipeg (MB)",
    "posted": "2026-12-03",
    "salary": "$16.50 to $29.00 hourly",
    "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940592",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940265",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
   },
@@ -6202,160 +6433,6 @@
    "salary": "$16.50 to $29.00 hourly",
    "category": "Hospitality",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940631",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Bartender",
-   "company": "Moxies",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$16.40 to $30.00 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940260",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Line cook",
-   "company": "Moxies",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$16.40 to $25.00 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940351",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Dishwasher",
-   "company": "Moxies",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$16.40 to $22.00 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940403",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Kitchen supervisor",
-   "company": "Moxies",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$16.50 to $29.00 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940490",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Sous-chef",
-   "company": "Moxies",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$16.55 to $34.62 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940495",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Bartender",
-   "company": "Moxies",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$16.40 to $30.00 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940551",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Assistant manager, restaurant",
-   "company": "Moxies",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$18.50 to $45.67 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940573",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Dining establishment managing supervisor",
-   "company": "Moxies",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$18.50 to $45.67 hourly",
-   "category": "Office & professional",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940608",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Assistant manager, restaurant",
-   "company": "Moxies",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$18.50 to $45.67 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940612",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Line cook",
-   "company": "Moxies",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$16.40 to $25.00 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940614",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Kitchen supervisor",
-   "company": "Moxies",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$16.50 to $29.00 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940617",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Dishwasher",
-   "company": "Moxies",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$16.40 to $22.00 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940625",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Cook",
-   "company": "NoN SUCH WINNIPEG",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$16.40 to $25.00 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940585",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Event coordinator",
-   "company": "NoN SUCH WINNIPEG",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$18.53 to $46.15 hourly",
-   "category": "Office & professional",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940596",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
   },
@@ -6558,17 +6635,6 @@
    "source": "Canada Job Bank"
   },
   {
-   "title": "Auto detailer",
-   "company": "E&Z Optimal Detail & Paintless Dent Repair Inc.",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-02",
-   "salary": "$17.50 hourly",
-   "category": "Trades & construction",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50851228",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
    "title": "Building maintenance worker",
    "company": "Days Inn and Suites Winnipeg Airport",
    "location": "Winnipeg (MB)",
@@ -6576,6 +6642,17 @@
    "salary": "$24.00 hourly",
    "category": "Hospitality",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50851230",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Auto detailer",
+   "company": "E&Z Optimal Detail & Paintless Dent Repair Inc.",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-02",
+   "salary": "$17.50 hourly",
+   "category": "Trades & construction",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50851228",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
   },
@@ -7273,13 +7350,13 @@
    "source": "Canada Job Bank"
   },
   {
-   "title": "Business coordinator",
-   "company": "Motor Coach Industries",
+   "title": "Barber",
+   "company": "Tommy Gun's Original Barbershop",
    "location": "Winnipeg (MB)",
    "posted": "2026-11-28",
-   "salary": "$70,000.00 to $80,000.00 annually",
-   "category": "Office & professional",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50928884",
+   "salary": "$20.00 to $35.00 hourly",
+   "category": "Retail & services",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50975718",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
   },
@@ -7295,13 +7372,13 @@
    "source": "Canada Job Bank"
   },
   {
-   "title": "Barber",
-   "company": "Tommy Gun's Original Barbershop",
+   "title": "Business coordinator",
+   "company": "Motor Coach Industries",
    "location": "Winnipeg (MB)",
    "posted": "2026-11-28",
-   "salary": "$20.00 to $35.00 hourly",
-   "category": "Retail & services",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50975718",
+   "salary": "$70,000.00 to $80,000.00 annually",
+   "category": "Office & professional",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50928884",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
   },
@@ -8076,28 +8153,6 @@
    "source": "Canada Job Bank"
   },
   {
-   "title": "Speech-language pathologist",
-   "company": "Berkowitz TheraPeds",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-11-24",
-   "salary": "$60.00 to $90.00 hourly",
-   "category": "Health care",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50797375",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Journeyman/woman carpenter",
-   "company": "Moore Carpentry Inc.",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-11-24",
-   "salary": "$35.00 to $60.00 hourly",
-   "category": "Trades & construction",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50796596",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
    "title": "Attendant for persons with disabilities - home care",
    "company": "Joseph Lindhorst",
    "location": "Winnipeg (MB)",
@@ -8758,6 +8813,17 @@
    "source": "Canada Job Bank"
   },
   {
+   "title": "Administrative assistant",
+   "company": "HAULSTER TRANSPORT LTD",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-11-18",
+   "salary": "$27.00 hourly",
+   "category": "Office & professional",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50758610",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
    "title": "Line cook",
    "company": "Airport Motor Inn",
    "location": "Winnipeg (MB)",
@@ -9330,6 +9396,17 @@
    "source": "Canada Job Bank"
   },
   {
+   "title": "Construction helper",
+   "company": "Pro Work Builders Inc.",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-11-11",
+   "salary": "$23.35 hourly",
+   "category": "Trades & construction",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50707890",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
    "title": "Assistant cook",
    "company": "DENNY'S RESTAURANTS",
    "location": "Winnipeg (MB)",
@@ -9429,17 +9506,6 @@
    "source": "Canada Job Bank"
   },
   {
-   "title": "Food service supervisor",
-   "company": "Pizza Pizza Franchise",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-11-10",
-   "salary": "$17.00 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50701342",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
    "title": "Personal care aide - medical",
    "company": "Prime Medical Services Inc.",
    "location": "Winnipeg (MB)",
@@ -9447,6 +9513,17 @@
    "salary": "$21.00 hourly",
    "category": "Health care",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50701341",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Food service supervisor",
+   "company": "Pizza Pizza Franchise",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-11-10",
+   "salary": "$17.00 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50701342",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
   },
@@ -17318,18 +17395,6 @@
   {
    "company": "Shared Health / WRHA / Prairie Mountain Health",
    "category": "Health care",
-   "title": "Clerk 3",
-   "location": "Winnipeg, MB, CA",
-   "department": "Shared Health",
-   "type": "Permanent",
-   "posted": "2026-11-26",
-   "url": "https://careers.wrha.mb.ca/job/Winnipeg-Clerk-3-MB/608421217/",
-   "city": "Winnipeg",
-   "source": "Shared Health / WRHA / Prairie Mountain Health"
-  },
-  {
-   "company": "Shared Health / WRHA / Prairie Mountain Health",
-   "category": "Health care",
    "title": "Staff Pharmacist - Repost",
    "location": "Winnipeg, MB, CA",
    "department": "WRHA Corporate",
@@ -19970,18 +20035,6 @@
   {
    "company": "Shared Health / WRHA / Prairie Mountain Health",
    "category": "Health care",
-   "title": "Regional Clinical Engineer (Masters)",
-   "location": "Winnipeg, MB, CA",
-   "department": "Shared Health",
-   "type": "Permanent",
-   "posted": "2026-12-22",
-   "url": "https://careers.wrha.mb.ca/job/Winnipeg-Regional-Clinical-Engineer-%28Masters%29-MB/609214317/",
-   "city": "Winnipeg",
-   "source": "Shared Health / WRHA / Prairie Mountain Health"
-  },
-  {
-   "company": "Shared Health / WRHA / Prairie Mountain Health",
-   "category": "Health care",
    "title": "Unit Assistant",
    "location": "Winnipeg, MB, CA",
    "department": "St. Boniface Hospital",
@@ -20246,12 +20299,120 @@
   {
    "company": "Shared Health / WRHA / Prairie Mountain Health",
    "category": "Health care",
+   "title": "Health Care Aide - Female - Home Care Program - Downtown Team - Repost",
+   "location": "Winnipeg, MB, CA",
+   "department": "WRHA Community Health Services",
+   "type": "Temporary",
+   "posted": "2026-11-03",
+   "url": "https://careers.wrha.mb.ca/job/Winnipeg-Health-Care-Aide-Female-Home-Care-Program-Downtown-Team-Repost-MB/607681617/",
+   "city": "Winnipeg",
+   "source": "Shared Health / WRHA / Prairie Mountain Health"
+  },
+  {
+   "company": "Shared Health / WRHA / Prairie Mountain Health",
+   "category": "Health care",
    "title": "Staff Pharmacist - 2015 - Repost",
    "location": "Winnipeg, MB, CA",
    "department": "WRHA Corporate",
    "type": "Temporary",
    "posted": "2026-12-07",
    "url": "https://careers.wrha.mb.ca/job/Winnipeg-Staff-Pharmacist-2015-Repost-MB/608750317/",
+   "city": "Winnipeg",
+   "source": "Shared Health / WRHA / Prairie Mountain Health"
+  },
+  {
+   "company": "Shared Health / WRHA / Prairie Mountain Health",
+   "category": "Health care",
+   "title": "Strategic Oversight and Policy Lead",
+   "location": "Winnipeg, MB, CA",
+   "department": "Klinic Community Health",
+   "type": "Temporary",
+   "posted": "2026-12-24",
+   "url": "https://careers.wrha.mb.ca/job/Winnipeg-Strategic-Oversight-and-Policy-Lead-MB/609266317/",
+   "city": "Winnipeg",
+   "source": "Shared Health / WRHA / Prairie Mountain Health"
+  },
+  {
+   "company": "Shared Health / WRHA / Prairie Mountain Health",
+   "category": "Health care",
+   "title": "Licensed Practical Nurse (LPN) - Medicine Relief Pool - Repost",
+   "location": "Winnipeg, MB, CA",
+   "department": "Seven Oaks General Hospital",
+   "type": "Permanent",
+   "posted": "2026-11-30",
+   "url": "https://careers.wrha.mb.ca/job/Winnipeg-Licensed-Practical-Nurse-%28LPN%29-Medicine-Relief-Pool-Repost-MB/608496117/",
+   "city": "Winnipeg",
+   "source": "Shared Health / WRHA / Prairie Mountain Health"
+  },
+  {
+   "company": "Shared Health / WRHA / Prairie Mountain Health",
+   "category": "Health care",
+   "title": "Nursing Assistant",
+   "location": "Winnipeg, MB, CA",
+   "department": "CancerCare Manitoba",
+   "type": "Permanent",
+   "posted": "2026-12-24",
+   "url": "https://careers.wrha.mb.ca/job/Winnipeg-Nursing-Assistant-MB/609266417/",
+   "city": "Winnipeg",
+   "source": "Shared Health / WRHA / Prairie Mountain Health"
+  },
+  {
+   "company": "Shared Health / WRHA / Prairie Mountain Health",
+   "category": "Health care",
+   "title": "General Duty Nurse (N2) - Child Health - Med Transitional Care - Repost",
+   "location": "Winnipeg, MB, CA",
+   "department": "Health Sciences Centre",
+   "type": "Temporary",
+   "posted": "2026-11-25",
+   "url": "https://careers.wrha.mb.ca/job/Winnipeg-General-Duty-Nurse-%28N2%29-Child-Health-Med-Transitional-Care-Repost-MB/608386217/",
+   "city": "Winnipeg",
+   "source": "Shared Health / WRHA / Prairie Mountain Health"
+  },
+  {
+   "company": "Shared Health / WRHA / Prairie Mountain Health",
+   "category": "Health care",
+   "title": "Research Officer",
+   "location": "Winnipeg, MB, CA",
+   "department": "CancerCare Manitoba",
+   "type": "Temporary",
+   "posted": "2026-12-24",
+   "url": "https://careers.wrha.mb.ca/job/Winnipeg-Research-Officer-MB/609265617/",
+   "city": "Winnipeg",
+   "source": "Shared Health / WRHA / Prairie Mountain Health"
+  },
+  {
+   "company": "Shared Health / WRHA / Prairie Mountain Health",
+   "category": "Health care",
+   "title": "Floor Medical Assistant",
+   "location": "Winnipeg, MB, CA",
+   "department": "Klinic Community Health",
+   "type": "Temporary",
+   "posted": "2026-12-24",
+   "url": "https://careers.wrha.mb.ca/job/Winnipeg-Floor-Medical-Assistant-MB/609265917/",
+   "city": "Winnipeg",
+   "source": "Shared Health / WRHA / Prairie Mountain Health"
+  },
+  {
+   "company": "Shared Health / WRHA / Prairie Mountain Health",
+   "category": "Health care",
+   "title": "Nurse 2 - Family Medicine",
+   "location": "Winnipeg, MB, CA",
+   "department": "Seven Oaks General Hospital",
+   "type": "Permanent",
+   "posted": "2026-12-24",
+   "url": "https://careers.wrha.mb.ca/job/Winnipeg-Nurse-2-Family-Medicine-MB/609267517/",
+   "city": "Winnipeg",
+   "source": "Shared Health / WRHA / Prairie Mountain Health"
+  },
+  {
+   "company": "Shared Health / WRHA / Prairie Mountain Health",
+   "category": "Health care",
+   "title": "Regional Clinical Engineer (Masters)",
+   "location": "Winnipeg, MB, CA",
+   "department": "Shared Health",
+   "type": "Permanent",
+   "posted": "2026-12-22",
+   "url": "https://careers.wrha.mb.ca/job/Winnipeg-Regional-Clinical-Engineer-%28Masters%29-MB/609214317/",
    "city": "Winnipeg",
    "source": "Shared Health / WRHA / Prairie Mountain Health"
   },
@@ -21362,18 +21523,6 @@
   {
    "company": "Canada Life",
    "category": "Insurance & finance",
-   "title": "Disability Case Manager",
-   "location": "Winnipeg, MB, CA",
-   "department": "",
-   "type": "",
-   "posted": "2026-12-08",
-   "url": "https://jobs.canadalife.com/job/Winnipeg-Disability-Case-Manager-MB/1448241633/",
-   "city": "Winnipeg",
-   "source": "Canada Life"
-  },
-  {
-   "company": "Canada Life",
-   "category": "Insurance & finance",
    "title": "Counsel Corporate",
    "location": "Winnipeg, MB, CA",
    "department": "",
@@ -21386,24 +21535,12 @@
   {
    "company": "Canada Life",
    "category": "Insurance & finance",
-   "title": "Bilingual (Fr/En) Intake Coordinator Group Disability",
+   "title": "Disability Case Manager",
    "location": "Winnipeg, MB, CA",
    "department": "",
    "type": "",
-   "posted": "2026-12-18",
-   "url": "https://jobs.canadalife.com/job/Winnipeg-Bilingual-%28FrEn%29-Intake-Coordinator-Group-Disability-MB/1440240233/",
-   "city": "Winnipeg",
-   "source": "Canada Life"
-  },
-  {
-   "company": "Canada Life",
-   "category": "Insurance & finance",
-   "title": "Bilingual (Fr/En) Intake Coordinator Group Disability - 12-month Contract",
-   "location": "Winnipeg, MB, CA",
-   "department": "",
-   "type": "",
-   "posted": "2026-12-22",
-   "url": "https://jobs.canadalife.com/job/Winnipeg-Bilingual-%28FrEn%29-Intake-Coordinator-Group-Disability-12-month-Contract-MB/1440238733/",
+   "posted": "2026-12-08",
+   "url": "https://jobs.canadalife.com/job/Winnipeg-Disability-Case-Manager-MB/1448241633/",
    "city": "Winnipeg",
    "source": "Canada Life"
   },
@@ -21422,12 +21559,12 @@
   {
    "company": "Canada Life",
    "category": "Insurance & finance",
-   "title": "Associate Specialist Business Development Solutions",
+   "title": "Bilingual (Fr/En) Intake Coordinator Group Disability - 12-month Contract",
    "location": "Winnipeg, MB, CA",
    "department": "",
    "type": "",
-   "posted": "2026-12-14",
-   "url": "https://jobs.canadalife.com/job/Winnipeg-Associate-Specialist-Business-Development-Solutions-MB/1466072133/",
+   "posted": "2026-12-22",
+   "url": "https://jobs.canadalife.com/job/Winnipeg-Bilingual-%28FrEn%29-Intake-Coordinator-Group-Disability-12-month-Contract-MB/1440238733/",
    "city": "Winnipeg",
    "source": "Canada Life"
   },
@@ -21452,6 +21589,30 @@
    "type": "",
    "posted": "2026-12-18",
    "url": "https://jobs.canadalife.com/job/Winnipeg-Non-Insured-Billing-Administrator-MB/1467844333/",
+   "city": "Winnipeg",
+   "source": "Canada Life"
+  },
+  {
+   "company": "Canada Life",
+   "category": "Insurance & finance",
+   "title": "Bilingual (Fr/En) Intake Coordinator Group Disability",
+   "location": "Winnipeg, MB, CA",
+   "department": "",
+   "type": "",
+   "posted": "2026-12-18",
+   "url": "https://jobs.canadalife.com/job/Winnipeg-Bilingual-%28FrEn%29-Intake-Coordinator-Group-Disability-MB/1440240233/",
+   "city": "Winnipeg",
+   "source": "Canada Life"
+  },
+  {
+   "company": "Canada Life",
+   "category": "Insurance & finance",
+   "title": "Associate Specialist Business Development Solutions",
+   "location": "Winnipeg, MB, CA",
+   "department": "",
+   "type": "",
+   "posted": "2026-12-14",
+   "url": "https://jobs.canadalife.com/job/Winnipeg-Associate-Specialist-Business-Development-Solutions-MB/1466072133/",
    "city": "Winnipeg",
    "source": "Canada Life"
   },
@@ -21530,24 +21691,12 @@
   {
    "company": "Canada Life",
    "category": "Insurance & finance",
-   "title": "ServiceNow - Senior Technical Lead",
+   "title": "Quality Engineering Delivery - 1",
    "location": "Winnipeg + other cities (Toronto, ON, CA, …)",
    "department": "",
    "type": "",
-   "posted": "2026-11-26",
-   "url": "https://jobs.canadalife.com/job/Toronto-ServiceNow-Senior-Technical-Lead-ON/1461143533/",
-   "city": "Winnipeg",
-   "source": "Canada Life"
-  },
-  {
-   "company": "Canada Life",
-   "category": "Insurance & finance",
-   "title": "Senior Technical Support Specialist",
-   "location": "Winnipeg + other cities (Toronto, ON, CA, …)",
-   "department": "",
-   "type": "",
-   "posted": "2026-12-17",
-   "url": "https://jobs.canadalife.com/job/Toronto-Senior-Technical-Support-Specialist-ON/1467465633/",
+   "posted": "2026-12-15",
+   "url": "https://jobs.canadalife.com/job/Toronto-Quality-Engineering-Delivery-1-ON/1466380433/",
    "city": "Winnipeg",
    "source": "Canada Life"
   },
@@ -21566,48 +21715,12 @@
   {
    "company": "Canada Life",
    "category": "Insurance & finance",
-   "title": "Director, Digital Infrastructure & DevSecOps",
-   "location": "Winnipeg + other cities (Toronto, ON, CA, …)",
-   "department": "",
-   "type": "",
-   "posted": "2026-12-21",
-   "url": "https://jobs.canadalife.com/job/Toronto-Director%2C-Digital-Infrastructure-&amp;-DevSecOps-ON/1468267433/",
-   "city": "Winnipeg",
-   "source": "Canada Life"
-  },
-  {
-   "company": "Canada Life",
-   "category": "Insurance & finance",
-   "title": "Manager, Experience Insight & Improvement",
-   "location": "Winnipeg + other cities (Toronto, ON, CA, …)",
-   "department": "",
-   "type": "",
-   "posted": "2026-12-18",
-   "url": "https://jobs.canadalife.com/job/Toronto-Manager%2C-Experience-Insight-&amp;-Improvement-ON/1459005433/",
-   "city": "Winnipeg",
-   "source": "Canada Life"
-  },
-  {
-   "company": "Canada Life",
-   "category": "Insurance & finance",
-   "title": "Legal Counsel, Privacy and Insurance",
-   "location": "Winnipeg + other cities (Toronto, ON, CA, …)",
-   "department": "",
-   "type": "",
-   "posted": "2026-12-01",
-   "url": "https://jobs.canadalife.com/job/Toronto-Legal-Counsel%2C-Privacy-and-Insurance-ON/1462350433/",
-   "city": "Winnipeg",
-   "source": "Canada Life"
-  },
-  {
-   "company": "Canada Life",
-   "category": "Insurance & finance",
-   "title": "Product Manager, Protection & Specialty Products",
+   "title": "Bilingual (Fr/En) Quality Engineering - Delivery 2",
    "location": "Winnipeg + other cities (London, ON, CA, …)",
    "department": "",
    "type": "",
-   "posted": "2026-12-18",
-   "url": "https://jobs.canadalife.com/job/London-Product-Manager%2C-Protection-&amp;-Specialty-Products-ON/1459028533/",
+   "posted": "2026-12-01",
+   "url": "https://jobs.canadalife.com/job/London-Bilingual-%28FrEn%29-Quality-Engineering-Delivery-2-ON/1462336733/",
    "city": "Winnipeg",
    "source": "Canada Life"
   },
@@ -21626,48 +21739,12 @@
   {
    "company": "Canada Life",
    "category": "Insurance & finance",
-   "title": "Senior Engineering Specialist (IBM MDM Support & Development)",
-   "location": "Winnipeg + other cities (London, ON, CA, …)",
-   "department": "",
-   "type": "",
-   "posted": "2026-12-02",
-   "url": "https://jobs.canadalife.com/job/London-Senior-Engineering-Specialist-%28IBM-MDM-Support-&amp;-Development%29-ON/1462710533/",
-   "city": "Winnipeg",
-   "source": "Canada Life"
-  },
-  {
-   "company": "Canada Life",
-   "category": "Insurance & finance",
-   "title": "Bilingual (Fr/En) Quality Engineering - Delivery 2",
-   "location": "Winnipeg + other cities (London, ON, CA, …)",
-   "department": "",
-   "type": "",
-   "posted": "2026-12-01",
-   "url": "https://jobs.canadalife.com/job/London-Bilingual-%28FrEn%29-Quality-Engineering-Delivery-2-ON/1462336733/",
-   "city": "Winnipeg",
-   "source": "Canada Life"
-  },
-  {
-   "company": "Canada Life",
-   "category": "Insurance & finance",
-   "title": "Quality Engineering Delivery - 2",
+   "title": "Manager, Experience Insight & Improvement",
    "location": "Winnipeg + other cities (Toronto, ON, CA, …)",
    "department": "",
    "type": "",
-   "posted": "2026-12-15",
-   "url": "https://jobs.canadalife.com/job/Toronto-Quality-Engineering-Delivery-2-ON/1466395233/",
-   "city": "Winnipeg",
-   "source": "Canada Life"
-  },
-  {
-   "company": "Canada Life",
-   "category": "Insurance & finance",
-   "title": "Quality Engineering Delivery - 1",
-   "location": "Winnipeg + other cities (Toronto, ON, CA, …)",
-   "department": "",
-   "type": "",
-   "posted": "2026-12-15",
-   "url": "https://jobs.canadalife.com/job/Toronto-Quality-Engineering-Delivery-1-ON/1466380433/",
+   "posted": "2026-12-18",
+   "url": "https://jobs.canadalife.com/job/Toronto-Manager%2C-Experience-Insight-&amp;-Improvement-ON/1459005433/",
    "city": "Winnipeg",
    "source": "Canada Life"
   },
@@ -21686,12 +21763,12 @@
   {
    "company": "Canada Life",
    "category": "Insurance & finance",
-   "title": "Intelligence Analyst",
-   "location": "Winnipeg + other cities (London, ON, CA, …)",
+   "title": "Legal Counsel, Privacy and Insurance",
+   "location": "Winnipeg + other cities (Toronto, ON, CA, …)",
    "department": "",
    "type": "",
-   "posted": "2026-12-21",
-   "url": "https://jobs.canadalife.com/job/London-Intelligence-Analyst-ON/1468333133/",
+   "posted": "2026-12-01",
+   "url": "https://jobs.canadalife.com/job/Toronto-Legal-Counsel%2C-Privacy-and-Insurance-ON/1462350433/",
    "city": "Winnipeg",
    "source": "Canada Life"
   },
@@ -21710,12 +21787,84 @@
   {
    "company": "Canada Life",
    "category": "Insurance & finance",
-   "title": "Assistant Vice-President, Workplace Retirement & Savings (WRS) Best Practices",
+   "title": "Senior Engineering Specialist (IBM MDM Support & Development)",
    "location": "Winnipeg + other cities (London, ON, CA, …)",
    "department": "",
    "type": "",
+   "posted": "2026-12-02",
+   "url": "https://jobs.canadalife.com/job/London-Senior-Engineering-Specialist-%28IBM-MDM-Support-&amp;-Development%29-ON/1462710533/",
+   "city": "Winnipeg",
+   "source": "Canada Life"
+  },
+  {
+   "company": "Canada Life",
+   "category": "Insurance & finance",
+   "title": "Director, Digital Infrastructure & DevSecOps",
+   "location": "Winnipeg + other cities (Toronto, ON, CA, …)",
+   "department": "",
+   "type": "",
+   "posted": "2026-12-21",
+   "url": "https://jobs.canadalife.com/job/Toronto-Director%2C-Digital-Infrastructure-&amp;-DevSecOps-ON/1468267433/",
+   "city": "Winnipeg",
+   "source": "Canada Life"
+  },
+  {
+   "company": "Canada Life",
+   "category": "Insurance & finance",
+   "title": "Intelligence Analyst",
+   "location": "Winnipeg + other cities (London, ON, CA, …)",
+   "department": "",
+   "type": "",
+   "posted": "2026-12-21",
+   "url": "https://jobs.canadalife.com/job/London-Intelligence-Analyst-ON/1468333133/",
+   "city": "Winnipeg",
+   "source": "Canada Life"
+  },
+  {
+   "company": "Canada Life",
+   "category": "Insurance & finance",
+   "title": "ServiceNow - Senior Technical Lead",
+   "location": "Winnipeg + other cities (Toronto, ON, CA, …)",
+   "department": "",
+   "type": "",
+   "posted": "2026-11-26",
+   "url": "https://jobs.canadalife.com/job/Toronto-ServiceNow-Senior-Technical-Lead-ON/1461143533/",
+   "city": "Winnipeg",
+   "source": "Canada Life"
+  },
+  {
+   "company": "Canada Life",
+   "category": "Insurance & finance",
+   "title": "Product Manager, Protection & Specialty Products",
+   "location": "Winnipeg + other cities (London, ON, CA, …)",
+   "department": "",
+   "type": "",
+   "posted": "2026-12-18",
+   "url": "https://jobs.canadalife.com/job/London-Product-Manager%2C-Protection-&amp;-Specialty-Products-ON/1459028533/",
+   "city": "Winnipeg",
+   "source": "Canada Life"
+  },
+  {
+   "company": "Canada Life",
+   "category": "Insurance & finance",
+   "title": "Senior Technical Support Specialist",
+   "location": "Winnipeg + other cities (Toronto, ON, CA, …)",
+   "department": "",
+   "type": "",
    "posted": "2026-12-17",
-   "url": "https://jobs.canadalife.com/job/London-Assistant-Vice-President%2C-Workplace-Retirement-&amp;-Savings-%28WRS%29-Best-Practices-ON/1467488733/",
+   "url": "https://jobs.canadalife.com/job/Toronto-Senior-Technical-Support-Specialist-ON/1467465633/",
+   "city": "Winnipeg",
+   "source": "Canada Life"
+  },
+  {
+   "company": "Canada Life",
+   "category": "Insurance & finance",
+   "title": "Quality Engineering Delivery - 2",
+   "location": "Winnipeg + other cities (Toronto, ON, CA, …)",
+   "department": "",
+   "type": "",
+   "posted": "2026-12-15",
+   "url": "https://jobs.canadalife.com/job/Toronto-Quality-Engineering-Delivery-2-ON/1466395233/",
    "city": "Winnipeg",
    "source": "Canada Life"
   },
@@ -21728,6 +21877,18 @@
    "type": "",
    "posted": "2026-12-02",
    "url": "https://jobs.canadalife.com/job/Toronto-Senior-Counsel%2C-Individual-Wealth-ON/1380608933/",
+   "city": "Winnipeg",
+   "source": "Canada Life"
+  },
+  {
+   "company": "Canada Life",
+   "category": "Insurance & finance",
+   "title": "Assistant Vice-President, Workplace Retirement & Savings (WRS) Best Practices",
+   "location": "Winnipeg + other cities (London, ON, CA, …)",
+   "department": "",
+   "type": "",
+   "posted": "2026-12-17",
+   "url": "https://jobs.canadalife.com/job/London-Assistant-Vice-President%2C-Workplace-Retirement-&amp;-Savings-%28WRS%29-Best-Practices-ON/1467488733/",
    "city": "Winnipeg",
    "source": "Canada Life"
   },
@@ -21794,30 +21955,6 @@
   {
    "company": "Wawanesa Insurance",
    "category": "Insurance & finance",
-   "title": "Reinsurance Specialist",
-   "location": "Winnipeg, MB (Hybrid), CA +10 more…",
-   "department": "",
-   "type": "",
-   "posted": "2026-12-05",
-   "url": "https://jobs.wawanesa.com/job/Winnipeg%2C-MB-%28Hybrid%29-Reinsurance-Specialist-MB/606841117/",
-   "city": "Winnipeg",
-   "source": "Wawanesa Insurance"
-  },
-  {
-   "company": "Wawanesa Insurance",
-   "category": "Insurance & finance",
-   "title": "Senior Application Developer - Guidewire (D2M)",
-   "location": "Winnipeg, MB (Hybrid), CA +10 more…",
-   "department": "",
-   "type": "",
-   "posted": "2026-11-27",
-   "url": "https://jobs.wawanesa.com/job/Winnipeg%2C-MB-%28Hybrid%29-Senior-Application-Developer-Guidewire-%28D2M%29-MB/608455817/",
-   "city": "Winnipeg",
-   "source": "Wawanesa Insurance"
-  },
-  {
-   "company": "Wawanesa Insurance",
-   "category": "Insurance & finance",
    "title": "Senior Application Developer - Digital Experiences",
    "location": "Winnipeg, MB (Hybrid), CA +10 more…",
    "department": "",
@@ -21836,6 +21973,54 @@
    "type": "",
    "posted": "2026-11-26",
    "url": "https://jobs.wawanesa.com/job/Winnipeg%2C-MB-%28Hybrid%29-Senior-Process-Analyst-MB/608416917/",
+   "city": "Winnipeg",
+   "source": "Wawanesa Insurance"
+  },
+  {
+   "company": "Wawanesa Insurance",
+   "category": "Insurance & finance",
+   "title": "Senior Application Developer - Guidewire (D2M)",
+   "location": "Winnipeg, MB (Hybrid), CA +10 more…",
+   "department": "",
+   "type": "",
+   "posted": "2026-11-27",
+   "url": "https://jobs.wawanesa.com/job/Winnipeg%2C-MB-%28Hybrid%29-Senior-Application-Developer-Guidewire-%28D2M%29-MB/608455817/",
+   "city": "Winnipeg",
+   "source": "Wawanesa Insurance"
+  },
+  {
+   "company": "Wawanesa Insurance",
+   "category": "Insurance & finance",
+   "title": "Reinsurance Specialist",
+   "location": "Winnipeg, MB (Hybrid), CA +10 more…",
+   "department": "",
+   "type": "",
+   "posted": "2026-12-05",
+   "url": "https://jobs.wawanesa.com/job/Winnipeg%2C-MB-%28Hybrid%29-Reinsurance-Specialist-MB/606841117/",
+   "city": "Winnipeg",
+   "source": "Wawanesa Insurance"
+  },
+  {
+   "company": "Wawanesa Insurance",
+   "category": "Insurance & finance",
+   "title": "Manager, Advanced Analytics - Data Science",
+   "location": "Winnipeg, MB (Hybrid), CA +11 more…",
+   "department": "",
+   "type": "",
+   "posted": "2026-12-24",
+   "url": "https://jobs.wawanesa.com/job/Winnipeg%2C-MB-%28Hybrid%29-Manager%2C-Advanced-Analytics-Data-Science-MB/608392817/",
+   "city": "Winnipeg",
+   "source": "Wawanesa Insurance"
+  },
+  {
+   "company": "Wawanesa Insurance",
+   "category": "Insurance & finance",
+   "title": "Senior Application Developer - AI Developer",
+   "location": "Winnipeg, MB (Hybrid), CA +11 more…",
+   "department": "",
+   "type": "",
+   "posted": "2026-12-08",
+   "url": "https://jobs.wawanesa.com/job/Winnipeg%2C-MB-%28Hybrid%29-Senior-Application-Developer-AI-Developer-MB/608780517/",
    "city": "Winnipeg",
    "source": "Wawanesa Insurance"
   },
@@ -21866,30 +22051,6 @@
   {
    "company": "Wawanesa Insurance",
    "category": "Insurance & finance",
-   "title": "Senior Application Developer - AI Developer",
-   "location": "Winnipeg, MB (Hybrid), CA +11 more…",
-   "department": "",
-   "type": "",
-   "posted": "2026-12-08",
-   "url": "https://jobs.wawanesa.com/job/Winnipeg%2C-MB-%28Hybrid%29-Senior-Application-Developer-AI-Developer-MB/608780517/",
-   "city": "Winnipeg",
-   "source": "Wawanesa Insurance"
-  },
-  {
-   "company": "Wawanesa Insurance",
-   "category": "Insurance & finance",
-   "title": "Manager, Advanced Analytics - Data Science",
-   "location": "Winnipeg, MB (Hybrid), CA +11 more…",
-   "department": "",
-   "type": "",
-   "posted": "2026-12-24",
-   "url": "https://jobs.wawanesa.com/job/Winnipeg%2C-MB-%28Hybrid%29-Manager%2C-Advanced-Analytics-Data-Science-MB/608392817/",
-   "city": "Winnipeg",
-   "source": "Wawanesa Insurance"
-  },
-  {
-   "company": "Wawanesa Insurance",
-   "category": "Insurance & finance",
    "title": "Bilingual Claims Adjusters - Farm/Commercial",
    "location": "Winnipeg, MB (Hybrid), CA +12 more…",
    "department": "",
@@ -21914,24 +22075,24 @@
   {
    "company": "Wawanesa Insurance",
    "category": "Insurance & finance",
-   "title": "Senior Risk Engineer, Property - WSI",
-   "location": "Winnipeg + other cities (Toronto, ON (Hybrid), CA, …)",
-   "department": "",
-   "type": "",
-   "posted": "2026-12-16",
-   "url": "https://jobs.wawanesa.com/job/Toronto%2C-ON-%28Hybrid%29-Senior-Risk-Engineer%2C-Property-WSI-ON/608089517/",
-   "city": "Winnipeg",
-   "source": "Wawanesa Insurance"
-  },
-  {
-   "company": "Wawanesa Insurance",
-   "category": "Insurance & finance",
    "title": "Senior Risk Engineer, Energy & Power - WSI",
    "location": "Winnipeg + other cities (Toronto, ON (Hybrid), CA, …)",
    "department": "",
    "type": "",
    "posted": "2026-12-16",
    "url": "https://jobs.wawanesa.com/job/Toronto%2C-ON-%28Hybrid%29-Senior-Risk-Engineer%2C-Energy-&amp;-Power-WSI-ON/608088717/",
+   "city": "Winnipeg",
+   "source": "Wawanesa Insurance"
+  },
+  {
+   "company": "Wawanesa Insurance",
+   "category": "Insurance & finance",
+   "title": "Senior Risk Engineer, Property - WSI",
+   "location": "Winnipeg + other cities (Toronto, ON (Hybrid), CA, …)",
+   "department": "",
+   "type": "",
+   "posted": "2026-12-16",
+   "url": "https://jobs.wawanesa.com/job/Toronto%2C-ON-%28Hybrid%29-Senior-Risk-Engineer%2C-Property-WSI-ON/608089517/",
    "city": "Winnipeg",
    "source": "Wawanesa Insurance"
   },
@@ -21998,12 +22159,12 @@
   {
    "company": "Wawanesa Insurance",
    "category": "Insurance & finance",
-   "title": "Application Developer II - Guidewire (D2M)",
-   "location": "Winnipeg + other cities (Calgary, AB (Hybrid), CA, …)",
+   "title": "Claims Entry Level Opportunities",
+   "location": "Winnipeg + other cities (North York - Toronto, ON (Hybr, CA, …)",
    "department": "",
    "type": "",
-   "posted": "2026-11-27",
-   "url": "https://jobs.wawanesa.com/job/Calgary%2C-AB-%28Hybrid%29-Application-Developer-II-Guidewire-%28D2M%29-AB/608473317/",
+   "posted": "2026-12-17",
+   "url": "https://jobs.wawanesa.com/job/North-York-Toronto%2C-ON-%28Hybr-Claims-Entry-Level-Opportunities-ON/609110617/",
    "city": "Winnipeg",
    "source": "Wawanesa Insurance"
   },
@@ -22022,24 +22183,12 @@
   {
    "company": "Wawanesa Insurance",
    "category": "Insurance & finance",
-   "title": "Claims Entry Level Opportunities",
-   "location": "Winnipeg + other cities (North York - Toronto, ON (Hybr, CA, …)",
+   "title": "Application Developer II - Guidewire (D2M)",
+   "location": "Winnipeg + other cities (Calgary, AB (Hybrid), CA, …)",
    "department": "",
    "type": "",
-   "posted": "2026-12-17",
-   "url": "https://jobs.wawanesa.com/job/North-York-Toronto%2C-ON-%28Hybr-Claims-Entry-Level-Opportunities-ON/609110617/",
-   "city": "Winnipeg",
-   "source": "Wawanesa Insurance"
-  },
-  {
-   "company": "Wawanesa Insurance",
-   "category": "Insurance & finance",
-   "title": "Supervisor, National Catastrophe Response Team",
-   "location": "Winnipeg + other cities (North York - Toronto, ON (Hybr, CA, …)",
-   "department": "",
-   "type": "",
-   "posted": "2026-12-15",
-   "url": "https://jobs.wawanesa.com/job/North-York-Toronto%2C-ON-%28Hybr-Supervisor%2C-National-Catastrophe-Response-Team-ON/609004317/",
+   "posted": "2026-11-27",
+   "url": "https://jobs.wawanesa.com/job/Calgary%2C-AB-%28Hybrid%29-Application-Developer-II-Guidewire-%28D2M%29-AB/608473317/",
    "city": "Winnipeg",
    "source": "Wawanesa Insurance"
   },
@@ -22058,24 +22207,12 @@
   {
    "company": "Wawanesa Insurance",
    "category": "Insurance & finance",
-   "title": "Supervisor, Claims - Special Investigation Unit",
+   "title": "Senior Executive Claims Analyst",
    "location": "Winnipeg + other cities (North York - Toronto, ON (Hybr, CA, …)",
    "department": "",
    "type": "",
    "posted": "2026-12-22",
-   "url": "https://jobs.wawanesa.com/job/North-York-Toronto%2C-ON-%28Hybr-Supervisor%2C-Claims-Special-Investigation-Unit-ON/609208217/",
-   "city": "Winnipeg",
-   "source": "Wawanesa Insurance"
-  },
-  {
-   "company": "Wawanesa Insurance",
-   "category": "Insurance & finance",
-   "title": "Actuarial Consultant",
-   "location": "Winnipeg + other cities (Toronto, ON (Hybrid), CA, …)",
-   "department": "",
-   "type": "",
-   "posted": "2026-12-16",
-   "url": "https://jobs.wawanesa.com/job/Toronto%2C-ON-%28Hybrid%29-Actuarial-Consultant-ON/608089117/",
+   "url": "https://jobs.wawanesa.com/job/North-York-Toronto%2C-ON-%28Hybr-Senior-Executive-Claims-Analyst-ON/609206917/",
    "city": "Winnipeg",
    "source": "Wawanesa Insurance"
   },
@@ -22094,24 +22231,48 @@
   {
    "company": "Wawanesa Insurance",
    "category": "Insurance & finance",
-   "title": "Actuarial Expert - Alberta Auto Pricing",
-   "location": "Winnipeg + other cities (Toronto, ON (Hybrid), CA, …)",
+   "title": "Supervisor, Claims - Special Investigation Unit",
+   "location": "Winnipeg + other cities (North York - Toronto, ON (Hybr, CA, …)",
    "department": "",
    "type": "",
-   "posted": "2026-12-06",
-   "url": "https://jobs.wawanesa.com/job/Toronto%2C-ON-%28Hybrid%29-Actuarial-Expert-Alberta-Auto-Pricing-ON/605968617/",
+   "posted": "2026-12-22",
+   "url": "https://jobs.wawanesa.com/job/North-York-Toronto%2C-ON-%28Hybr-Supervisor%2C-Claims-Special-Investigation-Unit-ON/609208217/",
    "city": "Winnipeg",
    "source": "Wawanesa Insurance"
   },
   {
    "company": "Wawanesa Insurance",
    "category": "Insurance & finance",
-   "title": "Senior Executive Claims Analyst",
+   "title": "Supervisor, National Catastrophe Response Team",
    "location": "Winnipeg + other cities (North York - Toronto, ON (Hybr, CA, …)",
    "department": "",
    "type": "",
-   "posted": "2026-12-22",
-   "url": "https://jobs.wawanesa.com/job/North-York-Toronto%2C-ON-%28Hybr-Senior-Executive-Claims-Analyst-ON/609206917/",
+   "posted": "2026-12-15",
+   "url": "https://jobs.wawanesa.com/job/North-York-Toronto%2C-ON-%28Hybr-Supervisor%2C-National-Catastrophe-Response-Team-ON/609004317/",
+   "city": "Winnipeg",
+   "source": "Wawanesa Insurance"
+  },
+  {
+   "company": "Wawanesa Insurance",
+   "category": "Insurance & finance",
+   "title": "Actuarial Consultant",
+   "location": "Winnipeg + other cities (Toronto, ON (Hybrid), CA, …)",
+   "department": "",
+   "type": "",
+   "posted": "2026-12-16",
+   "url": "https://jobs.wawanesa.com/job/Toronto%2C-ON-%28Hybrid%29-Actuarial-Consultant-ON/608089117/",
+   "city": "Winnipeg",
+   "source": "Wawanesa Insurance"
+  },
+  {
+   "company": "Wawanesa Insurance",
+   "category": "Insurance & finance",
+   "title": "Actuarial Expert - Alberta Auto Pricing",
+   "location": "Winnipeg + other cities (Toronto, ON (Hybrid), CA, …)",
+   "department": "",
+   "type": "",
+   "posted": "2026-12-06",
+   "url": "https://jobs.wawanesa.com/job/Toronto%2C-ON-%28Hybrid%29-Actuarial-Expert-Alberta-Auto-Pricing-ON/605968617/",
    "city": "Winnipeg",
    "source": "Wawanesa Insurance"
   },
@@ -27270,24 +27431,24 @@
   {
    "company": "CN",
    "category": "Transportation",
-   "title": "Train Conductor",
-   "location": "Winnipeg, MB, CAN, R2J 0T8",
-   "department": "",
-   "type": "",
-   "posted": "2026-12-18",
-   "url": "https://careers.cn.ca/job/Train-Conductor/1614-en_US",
-   "city": "Winnipeg",
-   "source": "CN"
-  },
-  {
-   "company": "CN",
-   "category": "Transportation",
    "title": "Manager Mechanical Capital & Long Term Maintenance",
    "location": "Winnipeg, MB, CAN, R2J 0T8",
    "department": "",
    "type": "",
    "posted": "2026-12-22",
    "url": "https://careers.cn.ca/job/Manager-Mechanical-Capital-&amp;-Long-Term-Maintenance/1834-en_US",
+   "city": "Winnipeg",
+   "source": "CN"
+  },
+  {
+   "company": "CN",
+   "category": "Transportation",
+   "title": "Train Conductor",
+   "location": "Winnipeg, MB, CAN, R2J 0T8",
+   "department": "",
+   "type": "",
+   "posted": "2026-12-18",
+   "url": "https://careers.cn.ca/job/Train-Conductor/1614-en_US",
    "city": "Winnipeg",
    "source": "CN"
   },
@@ -28487,18 +28648,6 @@
   {
    "company": "Brandon University",
    "category": "Education",
-   "title": "Systems Librarian – John E. Robbins Library",
-   "location": "Brandon, MB",
-   "department": "",
-   "type": "",
-   "posted": "",
-   "url": "https://www.brandonu.ca/jobs/job/systems-librarian-john-e-robbins-library/",
-   "city": "Brandon",
-   "source": "Brandon University"
-  },
-  {
-   "company": "Brandon University",
-   "category": "Education",
    "title": "Student Assistant II – Department of Applied Disaster & Emergency Studies",
    "location": "Brandon, MB",
    "department": "",
@@ -29150,7 +29299,7 @@
  "sources": [
   {
    "company": "Canada Job Bank",
-   "count": 1290,
+   "count": 1297,
    "error": null
   },
   {
@@ -29160,7 +29309,7 @@
   },
   {
    "company": "Shared Health / WRHA / Prairie Mountain Health",
-   "count": 545,
+   "count": 552,
    "error": null
   },
   {
@@ -29265,7 +29414,7 @@
   },
   {
    "company": "Brandon University",
-   "count": 30,
+   "count": 29,
    "error": null
   },
   {

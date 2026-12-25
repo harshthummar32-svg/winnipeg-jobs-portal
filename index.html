@@ -5,254 +5,227 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Winnipeg and Brandon jobs</title>
 <meta name="description" content="Every open job from Winnipeg and Brandon employers' own career sites in one place. Filter by full time, part time, remote, city, industry and employer.">
-<meta name="claude:search" content="A job board that gathers open positions from Winnipeg and Brandon employers' own career sites and Canada's Job Bank into one searchable list. Search by title, filter by full time, part time, casual, remote or hybrid, city, industry and employer, sort by newest, and open each posting on the employer's site.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231742c7'/%3E%3Cpath d='M7 21l4-10 5 7 4-5 5 8' stroke='%23ffc531' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<meta name="claude:search" content="A job board that gathers open positions from Winnipeg and Brandon employers' own career sites and Canada's Job Bank into one searchable list. Search by title and city, filter by full time, part time, casual, remote or hybrid, date posted, industry and employer, sort by newest, and open each posting on the employer's site.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231f5fd1'/%3E%3Cpath d='M9 12h14v11H9zM13 12V9h6v3' stroke='%23fff' stroke-width='2.4' fill='none' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  color-scheme:light dark;
-  --bg:light-dark(#f5f6f8,#0c0f14);
-  --card:light-dark(#fff,#151a22);
-  --ink:light-dark(#0f1729,#eef1f6);
-  --mute:light-dark(#5b6477,#9aa4b6);
-  --line:light-dark(#e3e6ec,#252c38);
-  --soft:light-dark(#eef1f6,#1b212b);
-  --brand:#1742c7;
-  --brand-ink:light-dark(#1742c7,#8aa8ff);
-  --brand-soft:light-dark(#e8eeff,#18264d);
-  --gold:#ffc531;
-  --hero:#0b1630;
-  --ok:light-dark(#0b7a4b,#4fd69c);  --ok-bg:light-dark(#e3f6ec,#123326);
-  --pt:light-dark(#8a4b00,#ffbe6b);  --pt-bg:light-dark(#fff1dc,#3a2710);
-  --cs:light-dark(#6b2fb3,#c9a2ff);  --cs-bg:light-dark(#f2e9ff,#2b1c45);
-  --rm:light-dark(#0b6b8a,#6fd3f2);  --rm-bg:light-dark(#e0f4fa,#0f2d38);
-  --radius:14px;
-  --shadow:0 1px 2px rgb(15 23 41/.06),0 4px 16px rgb(15 23 41/.05);
+  color-scheme:light;
+  --bg:#f7f8fa;--card:#fff;--ink:#1c2230;--ink2:#424a5c;--mute:#6b7385;--line:#e2e5eb;--line2:#d0d5de;
+  --blue:#1f5fd1;--blue-d:#1749a6;--blue-l:#eef3fd;
+  --green:#147a4a;--green-l:#e6f4ec;--amber:#93560a;--amber-l:#fdf1df;--violet:#6a3bb8;--violet-l:#f1ebfc;--teal:#0c6e86;--teal-l:#e3f3f7;
+  --r:10px;--sh:0 1px 2px rgb(28 34 48/.05),0 2px 8px rgb(28 34 48/.04);--sh2:0 4px 6px -2px rgb(28 34 48/.06),0 12px 28px -6px rgb(28 34 48/.14);
 }
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:84px}
-body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+html{scroll-padding-top:130px}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
 a{color:inherit}
 button,input,select{font:inherit;color:inherit}
-:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:6px}
-.wrap{max-width:1240px;margin:0 auto;padding-inline:max(4vw,16px)}
-h1,h2,h3{font-family:"Bricolage Grotesque",Inter,sans-serif;letter-spacing:-.02em;margin:0}
+:focus-visible{outline:2px solid var(--blue);outline-offset:2px;border-radius:6px}
+.wrap{max-width:1180px;margin:0 auto;padding-inline:max(3.5vw,16px)}
+h1,h2,h3{margin:0;letter-spacing:-.015em}
 
 /* nav */
-.nav{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--hero) 92%,transparent);backdrop-filter:blur(10px);color:#fff;border-bottom:1px solid rgb(255 255 255/.08)}
-.nav .wrap{display:flex;align-items:center;gap:20px;height:64px}
-.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 18px/1 "Bricolage Grotesque",sans-serif;letter-spacing:-.02em}
-.logo svg{flex:none}
-.nav nav{display:flex;gap:4px;margin-left:auto}
-.nav nav a{text-decoration:none;color:#c9d3ea;font-weight:500;padding:8px 12px;border-radius:8px}
-.nav nav a:hover{color:#fff;background:rgb(255 255 255/.08)}
-.live{display:flex;align-items:center;gap:8px;font-size:13px;color:#c9d3ea;white-space:nowrap}
-.dot{width:8px;height:8px;border-radius:50%;background:#3ddc84;box-shadow:0 0 0 0 rgb(61 220 132/.6);animation:pulse 2s infinite}
-@keyframes pulse{70%{box-shadow:0 0 0 8px rgb(61 220 132/0)}100%{box-shadow:0 0 0 0 rgb(61 220 132/0)}}
+.nav{background:var(--card);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:28px;height:62px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;font-size:17px;letter-spacing:-.02em}
+.nav nav{display:flex;gap:2px;height:100%}
+.nav nav a{display:flex;align-items:center;text-decoration:none;color:var(--ink2);font-weight:500;padding:0 12px;border-bottom:2px solid transparent;margin-bottom:-1px}
+.nav nav a:hover{color:var(--blue)}
+.nav nav a.on{color:var(--ink);border-bottom-color:var(--blue)}
+.live{margin-left:auto;display:flex;align-items:center;gap:8px;font-size:13px;color:var(--mute);white-space:nowrap}
+.dot{width:7px;height:7px;border-radius:50%;background:#1fa463}
 
-/* hero */
-.hero{background:radial-gradient(1200px 400px at 85% -10%,#2b5cff55,transparent 60%),radial-gradient(700px 300px at 0% 120%,#ffc53122,transparent 60%),var(--hero);color:#fff;padding:56px 0 88px}
-.hero h1{font-size:clamp(34px,5.4vw,60px);line-height:1.02;font-weight:800;max-width:16ch}
-.hero h1 em{font-style:normal;color:var(--gold)}
-.hero p{color:#b9c4dd;font-size:clamp(15px,1.6vw,18px);max-width:58ch;margin:16px 0 0}
-.search{display:grid;grid-template-columns:minmax(0,1fr) 190px auto;gap:6px;background:#fff;border-radius:16px;padding:6px;margin-top:28px;max-width:880px;box-shadow:0 20px 50px rgb(0 0 0/.3)}
-.search label{display:flex;align-items:center;gap:10px;padding:0 14px;color:#5b6477}
-.search label+label{border-left:1px solid #e3e6ec}
-.search input,.search select{border:0;background:transparent;color:#0f1729;height:50px;width:100%;font-size:16px;outline:none}
-.search select{cursor:pointer}
-.search button{background:var(--brand);color:#fff;border:0;border-radius:12px;padding:0 26px;font-weight:600;font-size:16px;cursor:pointer;height:50px}
-.search button:hover{background:#1236a8}
-.quick{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
-.quick button{background:rgb(255 255 255/.08);color:#e6ebf7;border:1px solid rgb(255 255 255/.16);border-radius:999px;padding:7px 14px;cursor:pointer;font-size:14px;font-weight:500}
-.quick button:hover{background:rgb(255 255 255/.14)}
-.quick button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:#1b1400}
-.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;max-width:880px;margin:-52px auto 0;position:relative}
-.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
-.stat b{display:block;font:800 clamp(24px,3.4vw,34px)/1.05 "Bricolage Grotesque",sans-serif;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
-.stat span{color:var(--mute);font-size:14px}
+/* search */
+.top{background:var(--card);border-bottom:1px solid var(--line);padding:36px 0 28px}
+.top h1{font-size:clamp(24px,3.2vw,32px);font-weight:700}
+.top p{margin:6px 0 0;color:var(--mute);font-size:15.5px}
+.search{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr) auto;margin-top:22px;border:1px solid var(--line2);border-radius:12px;background:var(--card);box-shadow:var(--sh);overflow:hidden;max-width:920px}
+.search:focus-within{border-color:var(--blue);box-shadow:0 0 0 3px var(--blue-l)}
+.field{display:flex;align-items:center;gap:10px;padding:0 16px;color:var(--mute)}
+.field+.field{border-left:1px solid var(--line)}
+.field b{font-weight:600;color:var(--ink);font-size:14px}
+.field input,.field select{border:0;background:transparent;height:54px;width:100%;font-size:15.5px;outline:none;color:var(--ink)}
+.field select{cursor:pointer}
+.search button{margin:6px;border:0;border-radius:8px;background:var(--blue);color:#fff;font-weight:600;padding:0 26px;cursor:pointer}
+.search button:hover{background:var(--blue-d)}
+.popular{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;margin-top:14px;font-size:13.5px;color:var(--mute)}
+.popular button{background:none;border:0;padding:0;color:var(--blue);cursor:pointer;font-size:13.5px}
+.popular button:hover{text-decoration:underline}
 
-/* layout */
-.main{display:grid;grid-template-columns:280px minmax(0,1fr);gap:28px;padding-block:40px 56px}
-aside{position:sticky;top:84px;align-self:start;max-height:calc(100vh - 100px);overflow:auto;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:6px 18px 18px;box-shadow:var(--shadow);scrollbar-width:thin}
-.fhead{display:none}
-fieldset{border:0;border-bottom:1px solid var(--line);margin:0;padding:16px 0}
-fieldset:last-of-type{border-bottom:0}
-legend{font-weight:600;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--mute);padding:0;margin-bottom:8px;float:left;width:100%}
-legend+*{clear:both}
-.opt{display:flex;align-items:center;gap:10px;padding:6px 0;cursor:pointer;font-size:14.5px}
-.opt input{accent-color:var(--brand);width:17px;height:17px;margin:0;flex:none}
+/* filter bar */
+.fbar{position:sticky;top:0;z-index:20;background:var(--card);border-bottom:1px solid var(--line);box-shadow:0 1px 0 rgb(28 34 48/.02)}
+.fbar .wrap{display:flex;align-items:center;gap:8px;padding-block:10px;overflow-x:auto;scrollbar-width:none}
+.fbar .wrap::-webkit-scrollbar{display:none}
+.dd{position:relative;flex:none}
+.dd>summary,.tog{list-style:none;display:flex;align-items:center;gap:6px;height:36px;padding:0 12px;border:1px solid var(--line2);border-radius:8px;background:var(--card);font-weight:500;font-size:14px;cursor:pointer;white-space:nowrap;color:var(--ink2)}
+.dd>summary::-webkit-details-marker{display:none}
+.dd>summary::after{content:"";width:7px;height:7px;border:solid currentColor;border-width:0 1.6px 1.6px 0;transform:rotate(45deg) translateY(-2px);margin-left:4px;opacity:.6}
+.dd>summary:hover,.tog:hover{border-color:var(--ink2)}
+.dd.set>summary,.tog[aria-pressed=true]{background:var(--blue-l);border-color:var(--blue);color:var(--blue-d)}
+.dd>summary em{font-style:normal;background:var(--blue);color:#fff;border-radius:999px;font-size:11.5px;font-weight:600;padding:0 6px;line-height:18px}
+.panel{position:fixed;z-index:40;margin-top:6px;background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:var(--sh2);padding:8px;width:280px;max-height:min(420px,70vh);overflow:auto}
+.panel.wide{width:330px}
+.opt{display:flex;align-items:center;gap:10px;padding:7px 8px;border-radius:6px;cursor:pointer;font-size:14px}
+.opt:hover{background:var(--bg)}
+.opt input{accent-color:var(--blue);width:16px;height:16px;margin:0;flex:none}
 .opt span{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.opt small{color:var(--mute);font-variant-numeric:tabular-nums;font-size:13px}
+.opt small{color:var(--mute);font-variant-numeric:tabular-nums;font-size:12.5px}
 .opt.zero{opacity:.45}
-.empsearch{width:100%;border:1px solid var(--line);background:var(--soft);border-radius:10px;padding:9px 12px;margin-bottom:6px;font-size:14px}
-.emplist{max-height:300px;overflow:auto;scrollbar-width:thin;margin-right:-8px;padding-right:8px}
-.linkbtn{background:none;border:0;color:var(--brand-ink);font-weight:600;cursor:pointer;padding:6px 0;font-size:14px}
+.pfind{width:100%;border:1px solid var(--line2);border-radius:8px;padding:8px 10px;margin-bottom:6px;font-size:14px;outline:none}
+.pfind:focus{border-color:var(--blue)}
+.pmore{display:block;width:100%;background:none;border:0;border-top:1px solid var(--line);margin-top:6px;padding:9px 8px 3px;color:var(--blue);font-weight:600;font-size:13.5px;cursor:pointer;text-align:left}
+.sep{flex:none;width:1px;height:22px;background:var(--line)}
+.clearall{flex:none;background:none;border:0;color:var(--blue);font-weight:600;font-size:14px;cursor:pointer;padding:0 6px;white-space:nowrap}
 
-/* results */
-.rhead{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:12px}
-.rhead h2{font-size:22px}
-.rhead h2 small{font:400 15px Inter,sans-serif;color:var(--mute);margin-left:6px;letter-spacing:0}
-.rtools{display:flex;gap:8px;align-items:center}
-.rtools select,.fbtn{border:1px solid var(--line);background:var(--card);border-radius:10px;height:40px;padding:0 12px;font-size:14px;cursor:pointer}
-.fbtn{display:none;font-weight:600}
-.active{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
-.active:empty{display:none}
-.active button{display:flex;align-items:center;gap:6px;background:var(--brand-soft);color:var(--brand-ink);border:0;border-radius:999px;padding:6px 12px;font-size:13.5px;font-weight:600;cursor:pointer}
-.active button.clear{background:none;color:var(--mute);text-decoration:underline}
+/* body */
+.main{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:28px;padding-block:24px 60px}
+.rhead{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-bottom:12px}
+.rhead h2{font-size:17px;font-weight:600}
+.rhead h2 small{display:block;font-weight:400;font-size:13.5px;color:var(--mute);margin-top:2px}
+.sort{display:flex;align-items:center;gap:6px;font-size:13.5px;color:var(--mute);white-space:nowrap}
+.sort select{border:0;background:none;font-weight:600;color:var(--ink);cursor:pointer;padding:4px}
 .list{display:grid;gap:10px}
-.job{display:grid;grid-template-columns:48px minmax(0,1fr) auto;gap:16px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;transition:border-color .15s,box-shadow .15s,transform .15s}
-.job:hover{border-color:color-mix(in srgb,var(--brand) 45%,var(--line));box-shadow:var(--shadow);transform:translateY(-1px)}
-.av{width:48px;height:48px;border-radius:12px;display:grid;place-items:center;font:800 16px/1 "Bricolage Grotesque",sans-serif;color:#fff;letter-spacing:-.02em}
-.job h3{font:600 16.5px/1.35 Inter,sans-serif;letter-spacing:-.01em}
-.job h3 a{text-decoration:none}
-.job h3 a::after{content:"";position:absolute;inset:0}
-.job{position:relative}
-.job h3 a:hover{color:var(--brand-ink)}
-.co{color:var(--ink);font-weight:500;font-size:14.5px;margin-top:2px}
-.meta{display:flex;flex-wrap:wrap;gap:4px 14px;color:var(--mute);font-size:13.5px;margin-top:6px}
-.meta span{display:inline-flex;align-items:center;gap:5px}
+.job{position:relative;display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px 18px 16px;transition:box-shadow .15s,border-color .15s}
+.job:hover{border-color:var(--line2);box-shadow:var(--sh2)}
+.logo-sq{width:44px;height:44px;border-radius:8px;display:grid;place-items:center;font-weight:700;font-size:15px;border:1px solid}
+.job h3{font-size:16.5px;font-weight:600;line-height:1.35}
+.job h3 a{text-decoration:none;color:var(--ink)}
+.job h3 a::after{content:"";position:absolute;inset:0;border-radius:var(--r)}
+.job:hover h3 a{color:var(--blue);text-decoration:underline;text-underline-offset:2px}
+.co{font-size:14.5px;color:var(--ink2);margin-top:2px}
+.loc{font-size:14px;color:var(--mute)}
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
-.tag{font-size:12.5px;font-weight:600;padding:3px 9px;border-radius:999px;background:var(--soft);color:var(--mute)}
-.tag.ft{background:var(--ok-bg);color:var(--ok)}
-.tag.pt{background:var(--pt-bg);color:var(--pt)}
-.tag.cs{background:var(--cs-bg);color:var(--cs)}
-.tag.rm{background:var(--rm-bg);color:var(--rm)}
-.tag.new{background:var(--gold);color:#1b1400}
-.side{display:flex;flex-direction:column;align-items:flex-end;gap:10px;color:var(--mute);font-size:13px;white-space:nowrap}
-.view{position:relative;z-index:1;border:1px solid var(--line);border-radius:10px;padding:7px 12px;font-weight:600;font-size:13.5px;text-decoration:none;color:var(--ink);background:var(--card)}
-.job:hover .view{background:var(--brand);border-color:var(--brand);color:#fff}
-.more{display:flex;justify-content:center;margin-top:20px}
-.more button{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 22px;font-weight:600;cursor:pointer}
-.more button:hover{border-color:var(--brand);color:var(--brand-ink)}
-.empty{background:var(--card);border:1px dashed var(--line);border-radius:var(--radius);padding:48px 24px;text-align:center;color:var(--mute)}
-.empty b{display:block;color:var(--ink);font-size:17px;margin-bottom:4px}
+.tag{display:inline-flex;align-items:center;gap:5px;font-size:12.5px;font-weight:500;padding:3px 8px;border-radius:6px;background:#f0f2f5;color:var(--ink2)}
+.tag.ft{background:var(--green-l);color:var(--green)}
+.tag.pt{background:var(--amber-l);color:var(--amber)}
+.tag.cs{background:var(--violet-l);color:var(--violet)}
+.tag.rm{background:var(--teal-l);color:var(--teal)}
+.tag.money{background:#f0f2f5;color:var(--ink);font-weight:600}
+.side{display:flex;flex-direction:column;align-items:flex-end;justify-content:space-between;gap:10px;font-size:12.5px;color:var(--mute);white-space:nowrap}
+.new{color:var(--green);font-weight:600}
+.apply{position:relative;z-index:1;font-size:13.5px;font-weight:600;color:var(--blue);text-decoration:none;border:1px solid var(--blue);border-radius:8px;padding:6px 12px}
+.apply:hover{background:var(--blue);color:#fff}
+.more{display:flex;justify-content:center;margin-top:18px}
+.more button{background:var(--card);border:1px solid var(--line2);border-radius:8px;padding:10px 22px;font-weight:600;cursor:pointer;color:var(--ink2)}
+.more button:hover{border-color:var(--blue);color:var(--blue)}
+.empty{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:48px 24px;text-align:center;color:var(--mute)}
+.empty b{display:block;color:var(--ink);font-size:16px;margin-bottom:4px}
+
+/* right column */
+.rail{display:grid;gap:16px;align-content:start;position:sticky;top:76px;align-self:start}
+.box{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px}
+.box h3{font-size:15px;font-weight:600;margin-bottom:12px}
+.kpis{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.kpis b{display:block;font-size:22px;font-weight:700;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.kpis span{font-size:12.5px;color:var(--mute)}
+.ind{list-style:none;margin:0;padding:0}
+.ind button{display:flex;justify-content:space-between;width:100%;background:none;border:0;padding:7px 0;font-size:14px;cursor:pointer;color:var(--ink2);text-align:left;border-bottom:1px solid var(--bg)}
+.ind button:hover{color:var(--blue)}
+.ind button.on{color:var(--blue);font-weight:600}
+.ind small{color:var(--mute);font-variant-numeric:tabular-nums}
+.box p{margin:0;font-size:13.5px;color:var(--mute)}
+.box a.btn{display:inline-block;margin-top:12px;font-weight:600;font-size:14px;color:var(--blue);text-decoration:none}
+.box a.btn:hover{text-decoration:underline}
 
 /* manual */
-.manual{padding:56px 0;border-top:1px solid var(--line);background:var(--card)}
-.manual h2{font-size:clamp(24px,3vw,32px)}
-.manual p{color:var(--mute);max-width:70ch;margin:8px 0 0}
-.mgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin-top:24px}
-.mgrid a{display:block;border:1px solid var(--line);border-radius:12px;padding:14px 16px;text-decoration:none;background:var(--bg);transition:border-color .15s}
-.mgrid a:hover{border-color:var(--brand)}
-.mgrid b{display:block;font-weight:600}
-.mgrid span{color:var(--mute);font-size:13.5px}
-.note{color:var(--mute);font-size:13.5px;margin-top:24px;max-width:90ch}
+.manual{background:var(--card);border-top:1px solid var(--line);padding:48px 0}
+.manual h2{font-size:22px;font-weight:700}
+.manual>.wrap>p{color:var(--mute);max-width:72ch;margin:6px 0 0}
+.mgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px;margin-top:20px}
+.mgrid a{display:block;border:1px solid var(--line);border-radius:var(--r);padding:12px 14px;text-decoration:none}
+.mgrid a:hover{border-color:var(--blue)}
+.mgrid b{display:block;font-weight:600;font-size:14.5px}
+.mgrid a:hover b{color:var(--blue)}
+.mgrid span{color:var(--mute);font-size:13px}
+.note{color:var(--mute);font-size:13px;margin-top:22px;max-width:90ch}
+footer{border-top:1px solid var(--line);padding:22px 0;font-size:13.5px;color:var(--mute);background:var(--bg)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
-footer{background:var(--hero);color:#9fabc6;padding:32px 0;font-size:14px}
-footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-footer b{color:#fff}
-
-.scrim{display:none}
-@media(max-width:960px){
-  .main{grid-template-columns:minmax(0,1fr)}
-  aside{position:fixed;inset:0 auto 0 0;top:0;width:min(340px,88vw);max-height:none;border-radius:0 16px 16px 0;z-index:50;transform:translateX(-105%);transition:transform .25s ease;padding-top:0}
-  aside.open{transform:none}
-  .fhead{display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;background:var(--card);padding:16px 0 10px;z-index:1;border-bottom:1px solid var(--line)}
-  .fhead b{font-size:17px}
-  .fhead button{background:var(--brand);color:#fff;border:0;border-radius:10px;padding:8px 14px;font-weight:600;cursor:pointer}
-  .scrim.open{display:block;position:fixed;inset:0;background:rgb(0 0 0/.45);z-index:40}
-  .fbtn{display:inline-flex;align-items:center}
-  .nav nav{display:none}
-  .live{margin-left:auto}
-}
+@media(max-width:980px){.main{grid-template-columns:minmax(0,1fr)}.rail{display:none}.nav nav{display:none}}
 @media(max-width:640px){
-  .search{grid-template-columns:1fr;padding:8px}
-  .search label+label{border-left:0;border-top:1px solid #e3e6ec}
-  .stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:-44px}
-  .stat{padding:12px}
-  .stat span{font-size:12.5px}
-  .job{grid-template-columns:40px minmax(0,1fr);gap:12px;padding:16px}
-  .av{width:40px;height:40px;font-size:14px;border-radius:10px}
-  .side{grid-column:2;flex-direction:row;align-items:center;justify-content:space-between}
-  .live span:last-child{display:none}
+  .top{padding:24px 0 20px}
+  .search{grid-template-columns:1fr}
+  .field+.field{border-left:0;border-top:1px solid var(--line)}
+  .search button{height:46px}
+  .job{grid-template-columns:38px minmax(0,1fr);gap:12px;padding:16px}
+  .logo-sq{width:38px;height:38px;font-size:13px}
+  .side{grid-column:2;flex-direction:row;align-items:center}
+  .panel,.panel.wide{left:12px!important;right:12px;width:auto}
+  .live span{display:none}
+  .rhead{flex-wrap:wrap}
 }
-@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
 <header class="nav">
  <div class="wrap">
-  <a class="logo" href="#top"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1742c7"/><path d="M7 21l4-10 5 7 4-5 5 8" stroke="#ffc531" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Winnipeg &amp; Brandon Jobs</a>
-  <nav aria-label="Sections"><a href="#jobs">Jobs</a><a href="#check">More employers</a></nav>
-  <div class="live" aria-live="polite"><i class="dot"></i><span id="ago">Loading…</span></div>
+  <a class="logo" href="#"><svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1f5fd1"/><path d="M9 12h14v11H9zM13 12V9h6v3" stroke="#fff" stroke-width="2.4" fill="none" stroke-linejoin="round"/></svg>Winnipeg &amp; Brandon Jobs</a>
+  <nav aria-label="Sections"><a href="#jobs" class="on">Find jobs</a><a href="#check">More employers</a></nav>
+  <div class="live"><i class="dot" aria-hidden="true"></i><span id="ago">Loading…</span></div>
  </div>
 </header>
 
-<section class="hero" id="top">
+<section class="top">
  <div class="wrap">
-  <h1>Every job in <em>Winnipeg</em> &amp; <em>Brandon</em>, in one place.</h1>
-  <p>Pulled straight from employers' own career sites and Canada's Job Bank, and refreshed through the day. Every link opens the real posting, where you apply.</p>
+  <h1>Find your next job in Winnipeg &amp; Brandon</h1>
+  <p id="sub">Open positions from local employers' career sites and Canada's Job Bank.</p>
   <form class="search" id="sform" role="search">
-   <label><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="Job title, keyword or employer" aria-label="Search jobs" autocomplete="off"></label>
-   <label><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><select id="city" aria-label="City"><option value="">Both cities</option><option>Winnipeg</option><option>Brandon</option></select></label>
-   <button type="submit">Search jobs</button>
+   <label class="field"><b>What</b><input id="q" type="search" placeholder="Job title, keyword or company" aria-label="What: job title, keyword or company" autocomplete="off"></label>
+   <label class="field"><b>Where</b><select id="city" aria-label="Where"><option value="">Winnipeg &amp; Brandon</option><option>Winnipeg</option><option>Brandon</option></select></label>
+   <button type="submit">Find jobs</button>
   </form>
-  <div class="quick" role="group" aria-label="Quick filters">
-   <button type="button" data-q="schedule:Full time" aria-pressed="false">Full time</button>
-   <button type="button" data-q="schedule:Part time" aria-pressed="false">Part time</button>
-   <button type="button" data-q="schedule:Casual" aria-pressed="false">Casual</button>
-   <button type="button" data-q="remote" aria-pressed="false">Remote or hybrid</button>
-   <button type="button" data-q="fresh" aria-pressed="false">Posted this week</button>
+  <div class="popular">Popular:
+   <button type="button" data-s="nurse">Nurse</button><button type="button" data-s="driver">Driver</button><button type="button" data-s="cook">Cook</button><button type="button" data-s="administrative">Administrative</button><button type="button" data-s="engineer">Engineer</button><button type="button" data-s="customer service">Customer service</button><button type="button" data-s="warehouse">Warehouse</button>
   </div>
  </div>
 </section>
 
-<div class="wrap">
- <div class="stats">
-  <div class="stat"><b id="sJobs">–</b><span>open jobs</span></div>
-  <div class="stat"><b id="sEmp">–</b><span>employers hiring</span></div>
-  <div class="stat"><b id="sNew">–</b><span>posted this week</span></div>
+<div class="fbar" id="fbar">
+ <div class="wrap">
+  <details class="dd" data-k="sched"><summary>Job type</summary><div class="panel" id="fSchedule"></div></details>
+  <details class="dd" data-k="work"><summary>Remote</summary><div class="panel" id="fWork"></div></details>
+  <details class="dd" data-k="days"><summary>Date posted</summary><div class="panel" id="fDate"></div></details>
+  <details class="dd" data-k="cat"><summary>Industry</summary><div class="panel wide" id="fCat"></div></details>
+  <details class="dd" data-k="emp"><summary>Company</summary><div class="panel wide"><input class="pfind" id="empq" type="search" placeholder="Search companies" aria-label="Search companies"><div id="fEmp"></div><button type="button" class="pmore" id="empAll" hidden></button></div></details>
+  <span class="sep" aria-hidden="true"></span>
+  <button type="button" class="tog" data-t="Part time" aria-pressed="false">Part time</button>
+  <button type="button" class="tog" data-t="remote" aria-pressed="false">Remote or hybrid</button>
+  <button type="button" class="tog" data-t="new" aria-pressed="false">New this week</button>
+  <button type="button" class="clearall" id="clearall" hidden>Clear filters</button>
  </div>
 </div>
 
 <main class="wrap main" id="jobs">
- <div class="scrim" id="scrim"></div>
- <aside id="filters" aria-label="Filters">
-  <div class="fhead"><b>Filters</b><button type="button" id="fclose">Show jobs</button></div>
-  <fieldset><legend>Job type</legend><div id="fSchedule"></div></fieldset>
-  <fieldset><legend>Work location</legend><div id="fWork"></div></fieldset>
-  <fieldset><legend>Posted</legend><div id="fDate"></div></fieldset>
-  <fieldset><legend>Industry</legend><div id="fCat"></div></fieldset>
-  <fieldset><legend>Employer</legend><input class="empsearch" id="empq" type="search" placeholder="Find an employer" aria-label="Find an employer"><div class="emplist" id="fEmp"></div><button type="button" class="linkbtn" id="empAll" hidden></button></fieldset>
- </aside>
-
  <section aria-label="Results">
   <div class="rhead">
    <h2 id="count">Jobs</h2>
-   <div class="rtools">
-    <button type="button" class="fbtn" id="fopen">Filters <span id="fnum"></span></button>
-    <select id="sort" aria-label="Sort">
-     <option value="new">Newest first</option>
-     <option value="title">Title A–Z</option>
-     <option value="company">Employer A–Z</option>
-    </select>
-   </div>
+   <label class="sort">Sort by <select id="sort"><option value="new">Most recent</option><option value="title">Job title</option><option value="company">Company</option></select></label>
   </div>
-  <div class="active" id="active"></div>
   <div class="list" id="list"></div>
-  <div class="empty" id="empty" hidden><b>No jobs match those filters</b>Try a shorter search or clear a filter.</div>
-  <div class="more"><button id="more" type="button" hidden>Show more</button></div>
+  <div class="empty" id="empty" hidden><b>No jobs match your search</b>Try different keywords or remove a filter.</div>
+  <div class="more"><button id="more" type="button" hidden>Show more jobs</button></div>
  </section>
+ <aside class="rail" aria-label="Overview">
+  <div class="box"><h3>Job market today</h3><div class="kpis"><div><b id="kJobs">–</b><span>open jobs</span></div><div><b id="kEmp">–</b><span>companies hiring</span></div><div><b id="kNew">–</b><span>new this week</span></div><div><b id="kPt">–</b><span>part time</span></div></div></div>
+  <div class="box"><h3>Browse by industry</h3><ul class="ind" id="ind"></ul></div>
+  <div class="box"><h3>Can't find a company?</h3><p>Some employers block automated visitors, so their jobs aren't listed here. Check their career sites directly.</p><a class="btn" href="#check">See <span id="mcount2"></span> more employers →</a></div>
+ </aside>
 </main>
 
 <section class="manual" id="check">
  <div class="wrap">
-  <h2>More employers to check yourself <span id="mcount"></span></h2>
-  <p>These employers' career sites block automated visitors or forbid copying their listings, so their jobs aren't in the list above. Open each site directly.</p>
+  <h2>More employers to check directly <span id="mcount"></span></h2>
+  <p>These career sites block automated visitors or forbid copying their listings, so their jobs aren't in the list above.</p>
   <div class="mgrid" id="manual"></div>
   <p class="note" id="srcnote"></p>
  </div>
 </section>
 
-<footer>
- <div class="wrap">
-  <span><b>Winnipeg &amp; Brandon Jobs</b> · Manitoba</span>
-  <span id="fupd"></span>
- </div>
-</footer>
+<footer><div class="wrap"><span>Winnipeg &amp; Brandon Jobs · Manitoba</span><span id="fupd"></span></div></footer>
 
 <script>
 {
@@ -263,145 +236,135 @@ const SCHED = ['Full time', 'Part time', 'Casual', 'Not stated'];
 const WORK = ['Remote', 'Hybrid', 'On site'];
 const DATES = [['', 'Any time'], ['1', 'Last 24 hours'], ['3', 'Last 3 days'], ['7', 'Last 7 days'], ['30', 'Last 30 days']];
 const st = {q: '', city: '', sort: 'new', sched: new Set(), work: new Set(), cat: new Set(), emp: new Set(), days: ''};
-let all = [], view = [], shown = PAGE, manual = [], empAll = false, updated = null;
+let all = [], view = [], shown = PAGE, empAll = false, updated = null;
 
 const today = new Date(); today.setHours(0,0,0,0);
 const ymd = s => { const m = /^(\d{4})-(\d\d)-(\d\d)/.exec(s || ''); return m ? new Date(+m[1], m[2]-1, +m[3]) : null; };
 const age = j => j._d ? Math.round((today - j._d) / 864e5) : 9999;
-const rel = d => { if (!d) return ''; const n = Math.round((today - d) / 864e5); return n <= 0 ? 'Today' : n === 1 ? 'Yesterday' : n < 7 ? `${n} days ago` : d.toLocaleDateString('en-CA', {month: 'short', day: 'numeric', year: d.getFullYear() === today.getFullYear() ? undefined : 'numeric'}); };
+const rel = d => { if (!d) return ''; const n = Math.round((today - d) / 864e5); return n <= 0 ? 'Posted today' : n === 1 ? 'Posted yesterday' : n < 31 ? `Posted ${n} days ago` : 'Posted ' + d.toLocaleDateString('en-CA', {month: 'short', day: 'numeric', year: d.getFullYear() === today.getFullYear() ? undefined : 'numeric'}); };
 const sched = j => j.schedule || 'Not stated';
 const hue = s => { let h = 0; for (const c of s) h = (h * 31 + c.charCodeAt(0)) >>> 0; return h % 360; };
 const initials = s => (s.replace(/\(.*?\)|[^A-Za-z0-9 &/]/g, '').split(/[\s/&]+/).filter(w => w && !/^(of|the|and|inc|ltd)$/i.test(w)).slice(0, 2).map(w => w[0]).join('') || '·').toUpperCase();
 
 try { const s = JSON.parse(localStorage.getItem('wpgjobs2') || '{}'); for (const k of ['q','city','sort','days']) if (s[k]) st[k] = s[k]; for (const k of ['sched','work','cat','emp']) (s[k] || []).forEach(v => st[k].add(v)); } catch {}
-const save = () => { try { localStorage.setItem('wpgjobs2', JSON.stringify({...st, sched: [...st.sched], work: [...st.work], cat: [...st.cat], emp: [...st.emp]})); } catch {} };
+const save = () => { try { localStorage.setItem('wpgjobs2', JSON.stringify({...st, _words: undefined, sched: [...st.sched], work: [...st.work], cat: [...st.cat], emp: [...st.emp]})); } catch {} };
 
-// a job passes every filter except the one named in `skip` (so each filter's counts show what picking it would give)
+// a job passes every filter except the one named in `skip`, so each filter's counts show what picking it would give
 function pass(j, skip) {
-  const w = st._words;
   return (!st.city || (j.city || '').includes(st.city))
     && (skip === 'sched' || !st.sched.size || st.sched.has(sched(j)))
     && (skip === 'work' || !st.work.size || st.work.has(j.workplace))
     && (skip === 'cat' || !st.cat.size || st.cat.has(j.category))
     && (skip === 'emp' || !st.emp.size || st.emp.has(j.company))
     && (skip === 'days' || !st.days || age(j) <= +st.days)
-    && w.every(x => j._t.includes(x));
+    && st._words.every(x => j._t.includes(x));
 }
 
 function apply(keepShown) {
   st._words = st.q.toLowerCase().split(/\s+/).filter(Boolean);
   view = all.filter(j => pass(j));
-  const by = {new: (a,b) => (b.posted||'').localeCompare(a.posted||'') || a.title.localeCompare(b.title),
-              title: (a,b) => a.title.localeCompare(b.title),
-              company: (a,b) => a.company.localeCompare(b.company) || (b.posted||'').localeCompare(a.posted||'')}[st.sort];
-  view.sort(by);
+  view.sort({new: (a,b) => (b.posted||'').localeCompare(a.posted||'') || a.title.localeCompare(b.title),
+             title: (a,b) => a.title.localeCompare(b.title),
+             company: (a,b) => a.company.localeCompare(b.company) || (b.posted||'').localeCompare(a.posted||'')}[st.sort]);
   if (!keepShown) shown = PAGE;
-  draw(); facets(); chips(); sync(); save();
+  draw(); facets(); $('q').value = st.q; $('city').value = st.city; $('sort').value = st.sort; save();
 }
 
 function draw() {
   $('list').innerHTML = view.slice(0, shown).map(j => {
     const tags = [];
-    if (age(j) <= 3) tags.push('<span class="tag new">New</span>');
+    if (j.salary) tags.push(`<span class="tag money">${esc(j.salary)}</span>`);
     if (j.schedule) tags.push(`<span class="tag ${{'Full time':'ft','Part time':'pt','Casual':'cs'}[j.schedule]}">${esc(j.schedule)}</span>`);
     if (j.workplace === 'Remote' || j.workplace === 'Hybrid') tags.push(`<span class="tag rm">${esc(j.workplace)}</span>`);
-    if (j.salary) tags.push(`<span class="tag">${esc(j.salary)}</span>`);
     if (j.type && !/^(full|part)[- ]?time$/i.test(j.type) && j.type !== j.schedule) tags.push(`<span class="tag">${esc(j.type)}</span>`);
-    const h = hue(j.company);
+    if (j.department) tags.push(`<span class="tag">${esc(j.department)}</span>`);
+    const h = hue(j.company), a = age(j);
     return `<article class="job">
-      <div class="av" style="background:linear-gradient(135deg,hsl(${h} 62% 46%),hsl(${(h+40)%360} 62% 36%))" aria-hidden="true">${esc(initials(j.company))}</div>
+      <div class="logo-sq" style="background:hsl(${h} 70% 96%);color:hsl(${h} 55% 34%);border-color:hsl(${h} 50% 88%)" aria-hidden="true">${esc(initials(j.company))}</div>
       <div>
         <h3><a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a></h3>
         <div class="co">${esc(j.company)}</div>
-        <div class="meta">
-          <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>${esc(j.location || j.city)}</span>
-          ${j.department ? `<span>${esc(j.department)}</span>` : ''}
-          ${j.closing ? `<span>Closes ${esc(rel(ymd(j.closing)) || j.closing)}</span>` : ''}
-        </div>
+        <div class="loc">${esc(j.location || j.city)}</div>
         ${tags.length ? `<div class="tags">${tags.join('')}</div>` : ''}
       </div>
-      <div class="side"><span>${esc(rel(j._d))}</span><a class="view" href="${esc(j.url)}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">View job ↗</a></div>
+      <div class="side"><span>${a <= 3 ? '<span class="new">New · </span>' : ''}${esc(rel(j._d))}${j.closing ? `<br>Closes ${esc(j.closing)}` : ''}</span><a class="apply" href="${esc(j.url)}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">Apply ↗</a></div>
     </article>`;
   }).join('');
-  $('count').innerHTML = `${view.length.toLocaleString()} jobs <small>${st.city ? 'in ' + esc(st.city) : 'in Winnipeg &amp; Brandon'}</small>`;
+  const where = st.city || 'Winnipeg & Brandon';
+  $('count').innerHTML = `${esc(st.q ? `“${st.q}” jobs` : 'Jobs')} in ${esc(where)}<small>${view.length.toLocaleString()} jobs found</small>`;
   $('more').hidden = shown >= view.length;
-  $('more').textContent = `Show ${Math.min(PAGE, view.length - shown)} more jobs`;
   $('empty').hidden = view.length > 0;
 }
 
 function opts(el, key, values, counts, type = 'checkbox') {
   el.innerHTML = values.map(([v, label]) => {
     const n = counts[v] || 0, on = type === 'radio' ? st[key] === v : st[key].has(v);
-    return `<label class="opt${n || on ? '' : ' zero'}"><input type="${type}" name="${key}" value="${esc(v)}" ${on ? 'checked' : ''}><span>${esc(label)}</span>${counts[v] != null ? `<small>${n.toLocaleString()}</small>` : ''}</label>`;
+    return `<label class="opt${n || on ? '' : ' zero'}"><input type="${type}" name="${key}" value="${esc(v)}" ${on ? 'checked' : ''}><span>${esc(label)}</span><small>${n.toLocaleString()}</small></label>`;
   }).join('');
 }
 
 function facets() {
-  const count = (skip, f) => { const n = {}; for (const j of all) if (pass(j, skip)) { const k = f(j); if (k != null) n[k] = (n[k] || 0) + 1; } return n; };
+  const count = (skip, f) => { const n = {}; for (const j of all) if (pass(j, skip)) { const k = f(j); if (k) n[k] = (n[k] || 0) + 1; } return n; };
   opts($('fSchedule'), 'sched', SCHED.map(s => [s, s]), count('sched', sched));
-  opts($('fWork'), 'work', WORK.map(s => [s, s]), count('work', j => j.workplace || null));
+  opts($('fWork'), 'work', WORK.map(s => [s, s]), count('work', j => j.workplace));
   const dn = {}; for (const j of all) if (pass(j, 'days')) { const a = age(j); for (const [d] of DATES) if (!d || a <= +d) dn[d] = (dn[d] || 0) + 1; }
   opts($('fDate'), 'days', DATES, dn, 'radio');
-  const cn = count('cat', j => j.category);
-  opts($('fCat'), 'cat', Object.keys(cn).concat([...st.cat].filter(c => !cn[c])).sort().map(c => [c, c]), cn);
+  const cn = count('cat', j => j.category), cats = Object.keys(cn).concat([...st.cat].filter(c => !cn[c])).sort();
+  opts($('fCat'), 'cat', cats.map(c => [c, c]), cn);
+  $('ind').innerHTML = Object.keys(cn).sort((a,b) => cn[b] - cn[a]).slice(0, 10).map(c => `<li><button type="button" data-c="${esc(c)}" class="${st.cat.has(c) ? 'on' : ''}">${esc(c)}<small>${cn[c].toLocaleString()}</small></button></li>`).join('');
   const en = count('emp', j => j.company), eq = $('empq').value.toLowerCase();
-  let names = Object.keys(en).concat([...st.emp].filter(c => !en[c])).filter(c => !eq || c.toLowerCase().includes(eq)).sort((a,b) => (en[b]||0) - (en[a]||0) || a.localeCompare(b));
-  const total = names.length, cap = empAll || eq ? total : 15;
-  opts($('fEmp'), 'emp', names.slice(0, cap).map(c => [c, c]), en);
-  $('empAll').hidden = total <= 15 || !!eq;
-  $('empAll').textContent = empAll ? 'Show fewer' : `Show all ${total.toLocaleString()} employers`;
-  for (const b of document.querySelectorAll('.quick button')) {
-    const q = b.dataset.q;
-    b.setAttribute('aria-pressed', q.startsWith('schedule:') ? st.sched.has(q.slice(9)) : q === 'remote' ? (st.work.has('Remote') && st.work.has('Hybrid')) : st.days === '7');
+  const names = Object.keys(en).concat([...st.emp].filter(c => !en[c])).filter(c => !eq || c.toLowerCase().includes(eq)).sort((a,b) => (en[b]||0) - (en[a]||0) || a.localeCompare(b));
+  opts($('fEmp'), 'emp', names.slice(0, empAll || eq ? names.length : 20).map(c => [c, c]), en);
+  $('empAll').hidden = names.length <= 20 || !!eq;
+  $('empAll').textContent = empAll ? 'Show fewer' : `Show all ${names.length.toLocaleString()} companies`;
+  // filter-bar labels show how many are picked
+  let any = !!st.city || !!st.q;
+  for (const d of document.querySelectorAll('.dd')) {
+    const k = d.dataset.k, n = k === 'days' ? (st.days ? 1 : 0) : st[k].size, s = d.querySelector('summary');
+    any ||= n > 0;
+    d.classList.toggle('set', n > 0);
+    const base = {sched: 'Job type', work: 'Remote', days: 'Date posted', cat: 'Industry', emp: 'Company'}[k];
+    s.innerHTML = k === 'days' && st.days ? esc(DATES.find(x => x[0] === st.days)[1]) : n === 1 ? esc([...st[k]][0]) : n ? `${base} <em>${n}</em>` : base;
   }
+  for (const b of document.querySelectorAll('.tog')) {
+    const t = b.dataset.t;
+    b.setAttribute('aria-pressed', t === 'remote' ? (st.work.has('Remote') && st.work.has('Hybrid')) : t === 'new' ? st.days === '7' : st.sched.has(t));
+  }
+  $('clearall').hidden = !any;
 }
 
-function chips() {
-  const c = [];
-  if (st.q) c.push(['q', '', `“${st.q}”`]);
-  if (st.city) c.push(['city', '', st.city]);
-  for (const k of ['sched','work','cat','emp']) for (const v of st[k]) c.push([k, v, v]);
-  if (st.days) c.push(['days', '', DATES.find(d => d[0] === st.days)[1]]);
-  $('active').innerHTML = c.map(([k, v, l]) => `<button type="button" data-k="${k}" data-v="${esc(v)}" aria-label="Remove filter ${esc(l)}">${esc(l)} <span aria-hidden="true">×</span></button>`).join('') + (c.length ? '<button type="button" class="clear" data-k="all">Clear all</button>' : '');
-  const n = c.length - (st.q ? 1 : 0) - (st.city ? 1 : 0);
-  $('fnum').textContent = n ? `(${n})` : '';
-}
+// dropdowns: one open at a time, placed under their button, closed by outside click or Escape
+const dds = [...document.querySelectorAll('.dd')];
+const place = d => { const r = d.querySelector('summary').getBoundingClientRect(), p = d.querySelector('.panel'); p.style.top = r.bottom + 'px'; p.style.left = Math.min(r.left, innerWidth - p.offsetWidth - 12) + 'px'; };
+dds.forEach(d => d.addEventListener('toggle', () => { if (d.open) { dds.forEach(o => o !== d && (o.open = false)); place(d); } }));
+document.addEventListener('click', e => { if (!e.target.closest('.dd')) dds.forEach(d => d.open = false); });
+addEventListener('keydown', e => { if (e.key === 'Escape') dds.forEach(d => d.open = false); });
+addEventListener('resize', () => dds.forEach(d => d.open && place(d)));
+addEventListener('scroll', () => dds.forEach(d => d.open && place(d)), {passive: true});
+$('fbar').querySelector('.wrap').addEventListener('scroll', () => dds.forEach(d => d.open = false));
 
-function sync() { $('q').value = st.q; $('city').value = st.city; $('sort').value = st.sort; }
-
-$('filters').addEventListener('change', e => {
-  const i = e.target; if (!i.name || i.id === 'empq') return;
-  if (i.type === 'radio') st[i.name] = i.value; else i.checked ? st[i.name].add(i.value) : st[i.name].delete(i.value);
+$('fbar').addEventListener('change', e => {
+  const i = e.target; if (!i.name) return;
+  if (i.type === 'radio') { st[i.name] = i.value; i.closest('details').open = false; } else i.checked ? st[i.name].add(i.value) : st[i.name].delete(i.value);
   apply();
 });
 let et; $('empq').addEventListener('input', () => { clearTimeout(et); et = setTimeout(facets, 100); });
 $('empAll').addEventListener('click', () => { empAll = !empAll; facets(); });
-$('active').addEventListener('click', e => {
-  const b = e.target.closest('button'); if (!b) return;
-  const k = b.dataset.k, v = b.dataset.v;
-  if (k === 'all') { st.q = ''; st.city = ''; st.days = ''; ['sched','work','cat','emp'].forEach(x => st[x].clear()); }
-  else if (k === 'q' || k === 'city' || k === 'days') st[k] = '';
-  else st[k].delete(v);
+document.querySelectorAll('.tog').forEach(b => b.addEventListener('click', () => {
+  const t = b.dataset.t, on = b.getAttribute('aria-pressed') === 'true';
+  if (t === 'remote') { ['Remote', 'Hybrid'].forEach(w => on ? st.work.delete(w) : st.work.add(w)); }
+  else if (t === 'new') st.days = on ? '' : '7';
+  else on ? st.sched.delete(t) : st.sched.add(t);
   apply();
-});
-document.querySelector('.quick').addEventListener('click', e => {
-  const b = e.target.closest('button'); if (!b) return;
-  const q = b.dataset.q, on = b.getAttribute('aria-pressed') === 'true';
-  if (q.startsWith('schedule:')) on ? st.sched.delete(q.slice(9)) : st.sched.add(q.slice(9));
-  else if (q === 'remote') { if (on) { st.work.delete('Remote'); st.work.delete('Hybrid'); } else { st.work.add('Remote'); st.work.add('Hybrid'); } }
-  else st.days = on ? '' : '7';
-  apply();
-});
+}));
+$('clearall').addEventListener('click', () => { st.q = ''; st.city = ''; st.days = ''; ['sched','work','cat','emp'].forEach(x => st[x].clear()); apply(); });
+$('ind').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; const c = b.dataset.c; st.cat.has(c) ? st.cat.delete(c) : (st.cat.clear(), st.cat.add(c)); apply(); });
+document.querySelector('.popular').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; st.q = b.dataset.s; apply(); });
 let t; $('q').addEventListener('input', () => { clearTimeout(t); t = setTimeout(() => { st.q = $('q').value.trim(); apply(); }, 150); });
 $('sform').addEventListener('submit', e => { e.preventDefault(); st.q = $('q').value.trim(); apply(); $('jobs').scrollIntoView({behavior: 'smooth'}); });
 $('city').addEventListener('change', () => { st.city = $('city').value; apply(); });
 $('sort').addEventListener('change', () => { st.sort = $('sort').value; apply(); });
 $('more').addEventListener('click', () => { shown += PAGE; draw(); });
-const drawer = open => { $('filters').classList.toggle('open', open); $('scrim').classList.toggle('open', open); document.body.style.overflow = open ? 'hidden' : ''; };
-$('fopen').addEventListener('click', () => drawer(true));
-$('fclose').addEventListener('click', () => drawer(false));
-$('scrim').addEventListener('click', () => drawer(false));
-addEventListener('keydown', e => { if (e.key === 'Escape') drawer(false); });
 
 addEventListener('claude:export', e => e.detail.setRows('#list', view.map(j => ({Position: j.title, Employer: j.company, City: j.city || '', Location: j.location, 'Job type': j.schedule || '', 'Work location': j.workplace || '', Salary: j.salary || '', Industry: j.category, Posted: j.posted || '', Closes: j.closing || '', Link: j.url}))));
 
@@ -416,14 +379,16 @@ let last = '';
 function load(d) {
   last = d.updated; updated = new Date(d.updated); ago();
   all = d.jobs.map(j => ({...j, _d: ymd(j.posted), _t: [j.title, j.company, j.department, j.location, j.type, j.category, j.schedule, j.workplace].join(' ').toLowerCase()}));
-  $('sJobs').textContent = all.length.toLocaleString();
-  $('sEmp').textContent = new Set(all.map(j => j.company)).size.toLocaleString();
-  $('sNew').textContent = all.filter(j => age(j) <= 7).length.toLocaleString();
+  const emps = new Set(all.map(j => j.company)).size;
+  $('kJobs').textContent = all.length.toLocaleString();
+  $('kEmp').textContent = emps.toLocaleString();
+  $('kNew').textContent = all.filter(j => age(j) <= 7).length.toLocaleString();
+  $('kPt').textContent = all.filter(j => j.schedule === 'Part time').length.toLocaleString();
+  $('sub').textContent = `${all.length.toLocaleString()} open positions from ${emps.toLocaleString()} local employers, pulled from their career sites and Canada's Job Bank.`;
   $('fupd').textContent = `Last checked ${updated.toLocaleString('en-CA', {month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit'})}`;
   const bad = d.sources.filter(s => s.error && !s.count), none = d.sources.filter(s => !s.error && !s.count);
-  manual = d.manual;
   const blocked = [...d.manual, ...bad.map(s => ({company: s.company, reason: 'Site did not answer on the last check', url: ''}))];
-  $('mcount').textContent = `(${blocked.length})`;
+  $('mcount').textContent = `(${blocked.length})`; $('mcount2').textContent = blocked.length;
   $('manual').innerHTML = blocked.map(m => `<a href="${esc(m.url || '#')}" target="_blank" rel="noopener"><b>${esc(m.company)} ↗</b><span>${esc(m.reason || m.category)}</span></a>`).join('');
   $('srcnote').textContent = `Pulled automatically from ${d.sources.length} sources, including Canada's Job Bank.` + (none.length ? ` Checked, with no Winnipeg or Brandon openings right now: ${none.map(s => s.company).join(', ')}.` : '') + ' "Not stated" means the posting doesn\'t say whether the job is full or part time.';
   apply(true);

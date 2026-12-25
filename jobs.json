@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T16:22:23+00:00",
+ "updated": "2026-12-25T19:50:28+00:00",
  "jobs": [
   {
    "title": "Human resources generalist",
@@ -31514,12 +31514,12 @@
   {
    "company": "CN",
    "category": "Transportation",
-   "title": "Train Conductor",
+   "title": "Intern-Stage Mechanical Car",
    "location": "Winnipeg, MB, CAN, R2J 0T8",
    "department": "",
    "type": "",
-   "posted": "2026-12-18",
-   "url": "https://careers.cn.ca/job/Train-Conductor/1614-en_US",
+   "posted": "2026-12-11",
+   "url": "https://careers.cn.ca/job/Intern-Stage-Mechanical-Car/1587-en_US",
    "city": "Winnipeg",
    "source": "CN",
    "schedule": "",
@@ -31528,12 +31528,12 @@
   {
    "company": "CN",
    "category": "Transportation",
-   "title": "Intern-Stage Mechanical Car",
+   "title": "Train Conductor",
    "location": "Winnipeg, MB, CAN, R2J 0T8",
    "department": "",
    "type": "",
-   "posted": "2026-12-11",
-   "url": "https://careers.cn.ca/job/Intern-Stage-Mechanical-Car/1587-en_US",
+   "posted": "2026-12-18",
+   "url": "https://careers.cn.ca/job/Train-Conductor/1614-en_US",
    "city": "Winnipeg",
    "source": "CN",
    "schedule": "",
@@ -31570,20 +31570,6 @@
   {
    "company": "CN",
    "category": "Transportation",
-   "title": "S&C Apprentice (Prairie West)",
-   "location": "Brandon - MB, Winnipeg - MB",
-   "department": "",
-   "type": "",
-   "posted": "2026-12-21",
-   "url": "https://careers.cn.ca/job/S&amp;C-Apprentice-%28Prairie-West%29/968-en_US",
-   "city": "Winnipeg & Brandon",
-   "source": "CN",
-   "schedule": "",
-   "workplace": ""
-  },
-  {
-   "company": "CN",
-   "category": "Transportation",
    "title": "Intern-Stage Liability Data Management - Gestion des données sur la responsabilité civile",
    "location": "Toronto - ON, Winnipeg - MB",
    "department": "",
@@ -31591,6 +31577,20 @@
    "posted": "2026-12-11",
    "url": "https://careers.cn.ca/job/Intern-Stage-Liability-Data-Management-Gestion-des-donn%C3%A9es-sur-la-responsabilit%C3%A9-civile/1591-en_US",
    "city": "Winnipeg",
+   "source": "CN",
+   "schedule": "",
+   "workplace": ""
+  },
+  {
+   "company": "CN",
+   "category": "Transportation",
+   "title": "S&C Apprentice (Prairie West)",
+   "location": "Brandon - MB, Winnipeg - MB",
+   "department": "",
+   "type": "",
+   "posted": "2026-12-21",
+   "url": "https://careers.cn.ca/job/S&amp;C-Apprentice-%28Prairie-West%29/968-en_US",
+   "city": "Winnipeg & Brandon",
    "source": "CN",
    "schedule": "",
    "workplace": ""
@@ -33677,7 +33677,7 @@
   {
    "company": "Canada Job Bank",
    "count": 1272,
-   "error": null
+   "error": "<urlopen error timed out> — showing jobs from the last successful check"
   },
   {
    "company": "Province of Manitoba",
@@ -33692,7 +33692,7 @@
   {
    "company": "Canada Life",
    "count": 36,
-   "error": null
+   "error": "<urlopen error timed out> — showing jobs from the last successful check"
   },
   {
    "company": "Wawanesa Insurance",

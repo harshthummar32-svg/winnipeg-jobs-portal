@@ -567,11 +567,56 @@ def jobbank():
                 posted = datetime.strptime(f("date"), "%B %d, %Y").strftime("%Y-%m-%d")
             except ValueError:
                 posted = ""
+            tw = re.search(r'<span class="telework">(.*?)</span>', a, re.S)
             jobs.append({"title": f("noctitle", "span")[:1].upper() + f("noctitle", "span")[1:], "company": f("business") or "Employer on Job Bank",
+                         "workplace": clean(tw.group(1)) if tw else "", "_jbid": jid,
                          "location": loc, "posted": posted, "salary": f("salary").replace("Salary ", ""),
                          "category": guess_industry(f("noctitle", "span"), f("business")), "url": f"https://www.jobbank.gc.ca/jobsearch/jobposting/{jid}"})
         time.sleep(5)
+    # Job Bank's card doesn't say full or part time, but its search can filter by it:
+    # one short extra pass collects the part-time postings, the rest are full time.
+    part = set()
+    try:
+        for page in range(1, 40):
+            time.sleep(5)
+            body = get("https://www.jobbank.gc.ca/jobsearch/jobsearch?fprov=MB&fper=L&fper=P&sort=D&page=" + str(page), timeout=90)
+            ids = set(re.findall(r'<article id="article-(\d+)"', body)) - part
+            if not ids:
+                break
+            part |= ids
+        for j in jobs:
+            j["schedule"] = "Part time" if j["_jbid"] in part else "Full time"
+    except Exception as e:
+        print(f"  Job Bank part-time pass failed: {e}", file=sys.stderr)
+    for j in jobs:
+        j.pop("_jbid", None)
     return jobs
+
+
+def schedule_of(j):
+    """Full time / Part time / Casual from what the employer's posting says, else ''."""
+    if j.get("schedule"):
+        return j["schedule"]
+    t = " ".join([j.get("type") or "", j.get("title") or ""]).lower()
+    if re.search(r"part[- ]?time|\bpt\b", t):
+        return "Part time"
+    if re.search(r"casual|on[- ]call|seasonal|relief", t):
+        return "Casual"
+    if re.search(r"full[- ]?time|\bfull\b|\bft\b|regular/full", t):
+        return "Full time"
+    return ""
+
+
+def workplace_of(j):
+    """Remote / Hybrid / On site when the posting says so, else ''."""
+    t = " ".join([j.get("workplace") or "", j.get("type") or "", j.get("title") or "", j.get("location") or ""]).lower()
+    if re.search(r"hybrid", t):
+        return "Hybrid"
+    if re.search(r"remote|work from home|telework|virtual", t):
+        return "Remote"
+    if re.search(r"on[- ]?site|in[- ]office", t):
+        return "On site"
+    return ""
 
 
 SOURCES = [
@@ -675,6 +720,8 @@ def main():
             seen.add(key)
             j["city"] = city_of(j["location"])
             j["source"] = name
+            j["schedule"] = schedule_of(j)
+            j["workplace"] = workplace_of(j)
             jobs.append(j)
         status.append({"company": name, "count": len(seen), "error": err})
     out = {

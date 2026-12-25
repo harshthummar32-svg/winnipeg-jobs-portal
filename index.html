@@ -4,189 +4,432 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Winnipeg and Brandon jobs</title>
-<meta name="claude:search" content="A job board that gathers open positions from major Winnipeg and Brandon employers' own career sites into one searchable list. Search by title, filter by city, employer or industry, sort by newest, and open each posting on the employer's site. Black and white timetable style with red accents, like a departures board for jobs.">
+<meta name="description" content="Every open job from Winnipeg and Brandon employers' own career sites in one place. Filter by full time, part time, remote, city, industry and employer.">
+<meta name="claude:search" content="A job board that gathers open positions from Winnipeg and Brandon employers' own career sites and Canada's Job Bank into one searchable list. Search by title, filter by full time, part time, casual, remote or hybrid, city, industry and employer, sort by newest, and open each posting on the employer's site.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231742c7'/%3E%3Cpath d='M7 21l4-10 5 7 4-5 5 8' stroke='%23ffc531' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,800;100,400;100,600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0e0e0e);--ink:light-dark(#111,#f2f2f2);--mute:light-dark(#5c5c5c,#a8a8a8);--line:light-dark(#d9d9d9,#2c2c2c);--red:#e4002b;--chip:light-dark(#f1f1f1,#1c1c1c)}
+:root{
+  color-scheme:light dark;
+  --bg:light-dark(#f5f6f8,#0c0f14);
+  --card:light-dark(#fff,#151a22);
+  --ink:light-dark(#0f1729,#eef1f6);
+  --mute:light-dark(#5b6477,#9aa4b6);
+  --line:light-dark(#e3e6ec,#252c38);
+  --soft:light-dark(#eef1f6,#1b212b);
+  --brand:#1742c7;
+  --brand-ink:light-dark(#1742c7,#8aa8ff);
+  --brand-soft:light-dark(#e8eeff,#18264d);
+  --gold:#ffc531;
+  --hero:#0b1630;
+  --ok:light-dark(#0b7a4b,#4fd69c);  --ok-bg:light-dark(#e3f6ec,#123326);
+  --pt:light-dark(#8a4b00,#ffbe6b);  --pt-bg:light-dark(#fff1dc,#3a2710);
+  --cs:light-dark(#6b2fb3,#c9a2ff);  --cs-bg:light-dark(#f2e9ff,#2b1c45);
+  --rm:light-dark(#0b6b8a,#6fd3f2);  --rm-bg:light-dark(#e0f4fa,#0f2d38);
+  --radius:14px;
+  --shadow:0 1px 2px rgb(15 23 41/.06),0 4px 16px rgb(15 23 41/.05);
+}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
-.band{padding-block:clamp(24px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
-.wrap{max-width:1240px;margin:0 auto}
-header{border-top:10px solid var(--ink)}
-h1{font-stretch:112%;font-weight:800;font-size:clamp(34px,6vw,52px);line-height:1.05;margin:0 0 8px}
-h2{font-stretch:112%;font-weight:800;font-size:clamp(24px,3.4vw,32px);line-height:1.1;margin:0 0 6px}
-.lede{color:var(--mute);margin:0;max-width:62ch}
-.top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end}
-.big{font-stretch:112%;font-weight:800;font-size:clamp(56px,11vw,120px);line-height:.9;color:var(--red);text-align:right}
-.big small{display:block;font:600 15px/1.3 Archivo,sans-serif;color:var(--mute);margin-top:8px}
-.tools{display:grid;grid-template-columns:minmax(0,2fr) repeat(3,minmax(0,1fr));gap:10px;margin-top:28px}
-input,select,button{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:2px solid var(--ink);border-radius:0;min-height:48px;padding:8px 12px}
-input:focus-visible,select:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:2px}
-button{cursor:pointer;font-weight:600}
-.emp{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
-.emp button{border-width:1px;border-color:var(--line);background:var(--chip);min-height:44px;display:flex;gap:8px;align-items:center}
-.emp button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.emp b{font-weight:800}
-.status{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;margin:22px 0 0;padding-top:10px;border-top:3px solid var(--ink);color:var(--mute);font-size:15px}
-table{width:100%;border-collapse:collapse}
-th{text-align:left;font-size:14px;font-weight:600;color:var(--mute);padding:8px 10px 8px 0;border-bottom:1px solid var(--ink)}
-td{padding:12px 10px 12px 0;border-bottom:1px solid var(--line);vertical-align:top}
-td a{color:var(--ink);font-weight:600;text-decoration:none}
-td a:hover{color:var(--red);text-decoration:underline}
-td .sub{display:block;color:var(--mute);font-size:14px}
-td.date{white-space:nowrap;font-variant-numeric:tabular-nums}
-.new{color:var(--red);font-weight:800;font-size:13px;margin-left:6px}
+html{scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:6px}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(4vw,16px)}
+h1,h2,h3{font-family:"Bricolage Grotesque",Inter,sans-serif;letter-spacing:-.02em;margin:0}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--hero) 92%,transparent);backdrop-filter:blur(10px);color:#fff;border-bottom:1px solid rgb(255 255 255/.08)}
+.nav .wrap{display:flex;align-items:center;gap:20px;height:64px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 18px/1 "Bricolage Grotesque",sans-serif;letter-spacing:-.02em}
+.logo svg{flex:none}
+.nav nav{display:flex;gap:4px;margin-left:auto}
+.nav nav a{text-decoration:none;color:#c9d3ea;font-weight:500;padding:8px 12px;border-radius:8px}
+.nav nav a:hover{color:#fff;background:rgb(255 255 255/.08)}
+.live{display:flex;align-items:center;gap:8px;font-size:13px;color:#c9d3ea;white-space:nowrap}
+.dot{width:8px;height:8px;border-radius:50%;background:#3ddc84;box-shadow:0 0 0 0 rgb(61 220 132/.6);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 8px rgb(61 220 132/0)}100%{box-shadow:0 0 0 0 rgb(61 220 132/0)}}
+
+/* hero */
+.hero{background:radial-gradient(1200px 400px at 85% -10%,#2b5cff55,transparent 60%),radial-gradient(700px 300px at 0% 120%,#ffc53122,transparent 60%),var(--hero);color:#fff;padding:56px 0 88px}
+.hero h1{font-size:clamp(34px,5.4vw,60px);line-height:1.02;font-weight:800;max-width:16ch}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero p{color:#b9c4dd;font-size:clamp(15px,1.6vw,18px);max-width:58ch;margin:16px 0 0}
+.search{display:grid;grid-template-columns:minmax(0,1fr) 190px auto;gap:6px;background:#fff;border-radius:16px;padding:6px;margin-top:28px;max-width:880px;box-shadow:0 20px 50px rgb(0 0 0/.3)}
+.search label{display:flex;align-items:center;gap:10px;padding:0 14px;color:#5b6477}
+.search label+label{border-left:1px solid #e3e6ec}
+.search input,.search select{border:0;background:transparent;color:#0f1729;height:50px;width:100%;font-size:16px;outline:none}
+.search select{cursor:pointer}
+.search button{background:var(--brand);color:#fff;border:0;border-radius:12px;padding:0 26px;font-weight:600;font-size:16px;cursor:pointer;height:50px}
+.search button:hover{background:#1236a8}
+.quick{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.quick button{background:rgb(255 255 255/.08);color:#e6ebf7;border:1px solid rgb(255 255 255/.16);border-radius:999px;padding:7px 14px;cursor:pointer;font-size:14px;font-weight:500}
+.quick button:hover{background:rgb(255 255 255/.14)}
+.quick button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:#1b1400}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;max-width:880px;margin:-52px auto 0;position:relative}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow)}
+.stat b{display:block;font:800 clamp(24px,3.4vw,34px)/1.05 "Bricolage Grotesque",sans-serif;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.stat span{color:var(--mute);font-size:14px}
+
+/* layout */
+.main{display:grid;grid-template-columns:280px minmax(0,1fr);gap:28px;padding-block:40px 56px}
+aside{position:sticky;top:84px;align-self:start;max-height:calc(100vh - 100px);overflow:auto;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:6px 18px 18px;box-shadow:var(--shadow);scrollbar-width:thin}
+.fhead{display:none}
+fieldset{border:0;border-bottom:1px solid var(--line);margin:0;padding:16px 0}
+fieldset:last-of-type{border-bottom:0}
+legend{font-weight:600;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--mute);padding:0;margin-bottom:8px;float:left;width:100%}
+legend+*{clear:both}
+.opt{display:flex;align-items:center;gap:10px;padding:6px 0;cursor:pointer;font-size:14.5px}
+.opt input{accent-color:var(--brand);width:17px;height:17px;margin:0;flex:none}
+.opt span{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.opt small{color:var(--mute);font-variant-numeric:tabular-nums;font-size:13px}
+.opt.zero{opacity:.45}
+.empsearch{width:100%;border:1px solid var(--line);background:var(--soft);border-radius:10px;padding:9px 12px;margin-bottom:6px;font-size:14px}
+.emplist{max-height:300px;overflow:auto;scrollbar-width:thin;margin-right:-8px;padding-right:8px}
+.linkbtn{background:none;border:0;color:var(--brand-ink);font-weight:600;cursor:pointer;padding:6px 0;font-size:14px}
+
+/* results */
+.rhead{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.rhead h2{font-size:22px}
+.rhead h2 small{font:400 15px Inter,sans-serif;color:var(--mute);margin-left:6px;letter-spacing:0}
+.rtools{display:flex;gap:8px;align-items:center}
+.rtools select,.fbtn{border:1px solid var(--line);background:var(--card);border-radius:10px;height:40px;padding:0 12px;font-size:14px;cursor:pointer}
+.fbtn{display:none;font-weight:600}
+.active{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.active:empty{display:none}
+.active button{display:flex;align-items:center;gap:6px;background:var(--brand-soft);color:var(--brand-ink);border:0;border-radius:999px;padding:6px 12px;font-size:13.5px;font-weight:600;cursor:pointer}
+.active button.clear{background:none;color:var(--mute);text-decoration:underline}
+.list{display:grid;gap:10px}
+.job{display:grid;grid-template-columns:48px minmax(0,1fr) auto;gap:16px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;transition:border-color .15s,box-shadow .15s,transform .15s}
+.job:hover{border-color:color-mix(in srgb,var(--brand) 45%,var(--line));box-shadow:var(--shadow);transform:translateY(-1px)}
+.av{width:48px;height:48px;border-radius:12px;display:grid;place-items:center;font:800 16px/1 "Bricolage Grotesque",sans-serif;color:#fff;letter-spacing:-.02em}
+.job h3{font:600 16.5px/1.35 Inter,sans-serif;letter-spacing:-.01em}
+.job h3 a{text-decoration:none}
+.job h3 a::after{content:"";position:absolute;inset:0}
+.job{position:relative}
+.job h3 a:hover{color:var(--brand-ink)}
+.co{color:var(--ink);font-weight:500;font-size:14.5px;margin-top:2px}
+.meta{display:flex;flex-wrap:wrap;gap:4px 14px;color:var(--mute);font-size:13.5px;margin-top:6px}
+.meta span{display:inline-flex;align-items:center;gap:5px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.tag{font-size:12.5px;font-weight:600;padding:3px 9px;border-radius:999px;background:var(--soft);color:var(--mute)}
+.tag.ft{background:var(--ok-bg);color:var(--ok)}
+.tag.pt{background:var(--pt-bg);color:var(--pt)}
+.tag.cs{background:var(--cs-bg);color:var(--cs)}
+.tag.rm{background:var(--rm-bg);color:var(--rm)}
+.tag.new{background:var(--gold);color:#1b1400}
+.side{display:flex;flex-direction:column;align-items:flex-end;gap:10px;color:var(--mute);font-size:13px;white-space:nowrap}
+.view{position:relative;z-index:1;border:1px solid var(--line);border-radius:10px;padding:7px 12px;font-weight:600;font-size:13.5px;text-decoration:none;color:var(--ink);background:var(--card)}
+.job:hover .view{background:var(--brand);border-color:var(--brand);color:#fff}
 .more{display:flex;justify-content:center;margin-top:20px}
-.empty{padding:40px 0;color:var(--mute)}
-.manual{background:var(--chip)}
-#emp .allemp{border-style:dashed}
-#emp a.ext{border:1px dashed var(--line);background:transparent;text-decoration:none;color:inherit;min-height:44px;display:flex;gap:8px;align-items:center;padding:0 14px;font:inherit}
-#emp a.ext b{font-weight:500;opacity:.7}
-.mgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:0 24px;margin-top:18px}
-.mgrid a{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:600}
-.mgrid a span{color:var(--mute);font-weight:400;font-size:14px}
-.mgrid a:hover{color:var(--red)}
-.note{color:var(--mute);font-size:14px;margin-top:20px;max-width:75ch}
-@media(max-width:760px){.top{grid-template-columns:1fr}.big{text-align:left}.tools{grid-template-columns:repeat(3,minmax(0,1fr))}.tools #q{grid-column:1/-1}}
-@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;color:var(--mute);font-size:13px}.stack td:first-child{padding-inline-start:0}.stack td:first-child::before{display:none}.stack td:empty{display:none}}
+.more button{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 22px;font-weight:600;cursor:pointer}
+.more button:hover{border-color:var(--brand);color:var(--brand-ink)}
+.empty{background:var(--card);border:1px dashed var(--line);border-radius:var(--radius);padding:48px 24px;text-align:center;color:var(--mute)}
+.empty b{display:block;color:var(--ink);font-size:17px;margin-bottom:4px}
+
+/* manual */
+.manual{padding:56px 0;border-top:1px solid var(--line);background:var(--card)}
+.manual h2{font-size:clamp(24px,3vw,32px)}
+.manual p{color:var(--mute);max-width:70ch;margin:8px 0 0}
+.mgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin-top:24px}
+.mgrid a{display:block;border:1px solid var(--line);border-radius:12px;padding:14px 16px;text-decoration:none;background:var(--bg);transition:border-color .15s}
+.mgrid a:hover{border-color:var(--brand)}
+.mgrid b{display:block;font-weight:600}
+.mgrid span{color:var(--mute);font-size:13.5px}
+.note{color:var(--mute);font-size:13.5px;margin-top:24px;max-width:90ch}
+
+footer{background:var(--hero);color:#9fabc6;padding:32px 0;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer b{color:#fff}
+
+.scrim{display:none}
+@media(max-width:960px){
+  .main{grid-template-columns:minmax(0,1fr)}
+  aside{position:fixed;inset:0 auto 0 0;top:0;width:min(340px,88vw);max-height:none;border-radius:0 16px 16px 0;z-index:50;transform:translateX(-105%);transition:transform .25s ease;padding-top:0}
+  aside.open{transform:none}
+  .fhead{display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;background:var(--card);padding:16px 0 10px;z-index:1;border-bottom:1px solid var(--line)}
+  .fhead b{font-size:17px}
+  .fhead button{background:var(--brand);color:#fff;border:0;border-radius:10px;padding:8px 14px;font-weight:600;cursor:pointer}
+  .scrim.open{display:block;position:fixed;inset:0;background:rgb(0 0 0/.45);z-index:40}
+  .fbtn{display:inline-flex;align-items:center}
+  .nav nav{display:none}
+  .live{margin-left:auto}
+}
+@media(max-width:640px){
+  .search{grid-template-columns:1fr;padding:8px}
+  .search label+label{border-left:0;border-top:1px solid #e3e6ec}
+  .stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:-44px}
+  .stat{padding:12px}
+  .stat span{font-size:12.5px}
+  .job{grid-template-columns:40px minmax(0,1fr);gap:12px;padding:16px}
+  .av{width:40px;height:40px;font-size:14px;border-radius:10px}
+  .side{grid-column:2;flex-direction:row;align-items:center;justify-content:space-between}
+  .live span:last-child{display:none}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
-<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
-<header class="band">
+<header class="nav">
  <div class="wrap">
-  <div class="top">
-   <div>
-    <h1>Winnipeg and Brandon jobs</h1>
-    <p class="lede">Open positions in Winnipeg and Brandon, pulled straight from major employers' own career pages. Every link goes to the posting on the employer's site, where you apply.</p>
-   </div>
-   <div class="big" id="total">…<small id="updated">Loading jobs</small></div>
-  </div>
-  <div class="tools">
-   <input id="q" type="search" placeholder="Search job title, department, place" aria-label="Search jobs" autocomplete="off">
-   <select id="city" aria-label="City"><option value="">Both cities</option><option>Winnipeg</option><option>Brandon</option></select>
-   <select id="cat" aria-label="Industry"><option value="">All industries</option></select>
-   <select id="sort" aria-label="Sort">
-    <option value="new">Newest first</option>
-    <option value="title">Title A–Z</option>
-    <option value="company">Employer A–Z</option>
-   </select>
-  </div>
-  <div class="emp" id="emp" role="group" aria-label="Filter by employer"></div>
-  <div class="status"><span id="shown"></span><button id="reset" type="button" style="min-height:36px;padding:4px 12px;border-width:1px">Clear filters</button></div>
-  <div class="scroll">
-   <table class="stack" id="list">
-    <thead><tr><th>Position</th><th>Employer</th><th>Location</th><th>Posted</th></tr></thead>
-    <tbody id="rows"></tbody>
-   </table>
-  </div>
-  <div class="empty" id="empty" hidden>No jobs match. Try a shorter search or clear the filters.</div>
-  <div class="more"><button id="more" type="button" hidden>Show more</button></div>
+  <a class="logo" href="#top"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1742c7"/><path d="M7 21l4-10 5 7 4-5 5 8" stroke="#ffc531" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Winnipeg &amp; Brandon Jobs</a>
+  <nav aria-label="Sections"><a href="#jobs">Jobs</a><a href="#check">More employers</a></nav>
+  <div class="live" aria-live="polite"><i class="dot"></i><span id="ago">Loading…</span></div>
  </div>
 </header>
 
-<section class="band manual">
+<section class="hero" id="top">
  <div class="wrap">
-  <h2>Couldn't access <span id="mcount"></span>: check these by hand</h2>
-  <p class="lede">These employers' jobs aren't in the list above. Each one shows why: most block automated visitors with a "verify you are human" check or a hard block, and one forbids copying in its terms. Open their career sites directly.</p>
+  <h1>Every job in <em>Winnipeg</em> &amp; <em>Brandon</em>, in one place.</h1>
+  <p>Pulled straight from employers' own career sites and Canada's Job Bank, and refreshed through the day. Every link opens the real posting, where you apply.</p>
+  <form class="search" id="sform" role="search">
+   <label><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="Job title, keyword or employer" aria-label="Search jobs" autocomplete="off"></label>
+   <label><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><select id="city" aria-label="City"><option value="">Both cities</option><option>Winnipeg</option><option>Brandon</option></select></label>
+   <button type="submit">Search jobs</button>
+  </form>
+  <div class="quick" role="group" aria-label="Quick filters">
+   <button type="button" data-q="schedule:Full time" aria-pressed="false">Full time</button>
+   <button type="button" data-q="schedule:Part time" aria-pressed="false">Part time</button>
+   <button type="button" data-q="schedule:Casual" aria-pressed="false">Casual</button>
+   <button type="button" data-q="remote" aria-pressed="false">Remote or hybrid</button>
+   <button type="button" data-q="fresh" aria-pressed="false">Posted this week</button>
+  </div>
+ </div>
+</section>
+
+<div class="wrap">
+ <div class="stats">
+  <div class="stat"><b id="sJobs">–</b><span>open jobs</span></div>
+  <div class="stat"><b id="sEmp">–</b><span>employers hiring</span></div>
+  <div class="stat"><b id="sNew">–</b><span>posted this week</span></div>
+ </div>
+</div>
+
+<main class="wrap main" id="jobs">
+ <div class="scrim" id="scrim"></div>
+ <aside id="filters" aria-label="Filters">
+  <div class="fhead"><b>Filters</b><button type="button" id="fclose">Show jobs</button></div>
+  <fieldset><legend>Job type</legend><div id="fSchedule"></div></fieldset>
+  <fieldset><legend>Work location</legend><div id="fWork"></div></fieldset>
+  <fieldset><legend>Posted</legend><div id="fDate"></div></fieldset>
+  <fieldset><legend>Industry</legend><div id="fCat"></div></fieldset>
+  <fieldset><legend>Employer</legend><input class="empsearch" id="empq" type="search" placeholder="Find an employer" aria-label="Find an employer"><div class="emplist" id="fEmp"></div><button type="button" class="linkbtn" id="empAll" hidden></button></fieldset>
+ </aside>
+
+ <section aria-label="Results">
+  <div class="rhead">
+   <h2 id="count">Jobs</h2>
+   <div class="rtools">
+    <button type="button" class="fbtn" id="fopen">Filters <span id="fnum"></span></button>
+    <select id="sort" aria-label="Sort">
+     <option value="new">Newest first</option>
+     <option value="title">Title A–Z</option>
+     <option value="company">Employer A–Z</option>
+    </select>
+   </div>
+  </div>
+  <div class="active" id="active"></div>
+  <div class="list" id="list"></div>
+  <div class="empty" id="empty" hidden><b>No jobs match those filters</b>Try a shorter search or clear a filter.</div>
+  <div class="more"><button id="more" type="button" hidden>Show more</button></div>
+ </section>
+</main>
+
+<section class="manual" id="check">
+ <div class="wrap">
+  <h2>More employers to check yourself <span id="mcount"></span></h2>
+  <p>These employers' career sites block automated visitors or forbid copying their listings, so their jobs aren't in the list above. Open each site directly.</p>
   <div class="mgrid" id="manual"></div>
   <p class="note" id="srcnote"></p>
  </div>
 </section>
 
+<footer>
+ <div class="wrap">
+  <span><b>Winnipeg &amp; Brandon Jobs</b> · Manitoba</span>
+  <span id="fupd"></span>
+ </div>
+</footer>
+
 <script>
 {
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const PAGE = 60;
-let all = [], view = [], shown = PAGE, picked = new Set(), allEmp = false, manual = [];
+const PAGE = 40;
+const SCHED = ['Full time', 'Part time', 'Casual', 'Not stated'];
+const WORK = ['Remote', 'Hybrid', 'On site'];
+const DATES = [['', 'Any time'], ['1', 'Last 24 hours'], ['3', 'Last 3 days'], ['7', 'Last 7 days'], ['30', 'Last 30 days']];
+const st = {q: '', city: '', sort: 'new', sched: new Set(), work: new Set(), cat: new Set(), emp: new Set(), days: ''};
+let all = [], view = [], shown = PAGE, manual = [], empAll = false, updated = null;
 
 const today = new Date(); today.setHours(0,0,0,0);
 const ymd = s => { const m = /^(\d{4})-(\d\d)-(\d\d)/.exec(s || ''); return m ? new Date(+m[1], m[2]-1, +m[3]) : null; };
-const fmt = d => d ? d.toLocaleDateString('en-CA', {month:'short', day:'numeric', year: d.getFullYear() === today.getFullYear() ? undefined : 'numeric'}) : '';
+const age = j => j._d ? Math.round((today - j._d) / 864e5) : 9999;
+const rel = d => { if (!d) return ''; const n = Math.round((today - d) / 864e5); return n <= 0 ? 'Today' : n === 1 ? 'Yesterday' : n < 7 ? `${n} days ago` : d.toLocaleDateString('en-CA', {month: 'short', day: 'numeric', year: d.getFullYear() === today.getFullYear() ? undefined : 'numeric'}); };
+const sched = j => j.schedule || 'Not stated';
+const hue = s => { let h = 0; for (const c of s) h = (h * 31 + c.charCodeAt(0)) >>> 0; return h % 360; };
+const initials = s => (s.replace(/\(.*?\)|[^A-Za-z0-9 &/]/g, '').split(/[\s/&]+/).filter(w => w && !/^(of|the|and|inc|ltd)$/i.test(w)).slice(0, 2).map(w => w[0]).join('') || '·').toUpperCase();
 
-let saved = {};
-try { saved = JSON.parse(localStorage.getItem('wpgjobs') || '{}'); } catch {}
-const save = () => { try { localStorage.setItem('wpgjobs', JSON.stringify({q: $('q').value, city: $('city').value, cat: $('cat').value, sort: $('sort').value, picked: [...picked]})); } catch {} };
+try { const s = JSON.parse(localStorage.getItem('wpgjobs2') || '{}'); for (const k of ['q','city','sort','days']) if (s[k]) st[k] = s[k]; for (const k of ['sched','work','cat','emp']) (s[k] || []).forEach(v => st[k].add(v)); } catch {}
+const save = () => { try { localStorage.setItem('wpgjobs2', JSON.stringify({...st, sched: [...st.sched], work: [...st.work], cat: [...st.cat], emp: [...st.emp]})); } catch {} };
 
-function apply() {
-  const words = $('q').value.toLowerCase().split(/\s+/).filter(Boolean);
-  const cat = $('cat').value, sort = $('sort').value, city = $('city').value;
-  view = all.filter(j => (!city || (j.city || '').includes(city)) && (!cat || j.category === cat) && (!picked.size || picked.has(j.company)) && words.every(w => j._t.includes(w)));
+// a job passes every filter except the one named in `skip` (so each filter's counts show what picking it would give)
+function pass(j, skip) {
+  const w = st._words;
+  return (!st.city || (j.city || '').includes(st.city))
+    && (skip === 'sched' || !st.sched.size || st.sched.has(sched(j)))
+    && (skip === 'work' || !st.work.size || st.work.has(j.workplace))
+    && (skip === 'cat' || !st.cat.size || st.cat.has(j.category))
+    && (skip === 'emp' || !st.emp.size || st.emp.has(j.company))
+    && (skip === 'days' || !st.days || age(j) <= +st.days)
+    && w.every(x => j._t.includes(x));
+}
+
+function apply(keepShown) {
+  st._words = st.q.toLowerCase().split(/\s+/).filter(Boolean);
+  view = all.filter(j => pass(j));
   const by = {new: (a,b) => (b.posted||'').localeCompare(a.posted||'') || a.title.localeCompare(b.title),
               title: (a,b) => a.title.localeCompare(b.title),
-              company: (a,b) => a.company.localeCompare(b.company) || (b.posted||'').localeCompare(a.posted||'')}[sort];
+              company: (a,b) => a.company.localeCompare(b.company) || (b.posted||'').localeCompare(a.posted||'')}[st.sort];
   view.sort(by);
-  shown = PAGE; draw(); chips(); save();
+  if (!keepShown) shown = PAGE;
+  draw(); facets(); chips(); sync(); save();
 }
 
 function draw() {
-  $('rows').innerHTML = view.slice(0, shown).map(j => {
-    const d = ymd(j.posted), fresh = d && (today - d) / 864e5 <= 3;
-    const sub = [j.department, j.type, j.salary].filter(Boolean).join(' · ');
-    return `<tr><td><a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a>${fresh ? '<span class="new">New</span>' : ''}${sub ? `<span class="sub">${esc(sub)}</span>` : ''}${j.closing ? `<span class="sub">Closes ${esc(fmt(ymd(j.closing)))}</span>` : ''}</td><td>${esc(j.company)}</td><td>${esc(j.location)}</td><td class="date">${esc(fmt(d))}</td></tr>`;
+  $('list').innerHTML = view.slice(0, shown).map(j => {
+    const tags = [];
+    if (age(j) <= 3) tags.push('<span class="tag new">New</span>');
+    if (j.schedule) tags.push(`<span class="tag ${{'Full time':'ft','Part time':'pt','Casual':'cs'}[j.schedule]}">${esc(j.schedule)}</span>`);
+    if (j.workplace === 'Remote' || j.workplace === 'Hybrid') tags.push(`<span class="tag rm">${esc(j.workplace)}</span>`);
+    if (j.salary) tags.push(`<span class="tag">${esc(j.salary)}</span>`);
+    if (j.type && !/^(full|part)[- ]?time$/i.test(j.type) && j.type !== j.schedule) tags.push(`<span class="tag">${esc(j.type)}</span>`);
+    const h = hue(j.company);
+    return `<article class="job">
+      <div class="av" style="background:linear-gradient(135deg,hsl(${h} 62% 46%),hsl(${(h+40)%360} 62% 36%))" aria-hidden="true">${esc(initials(j.company))}</div>
+      <div>
+        <h3><a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a></h3>
+        <div class="co">${esc(j.company)}</div>
+        <div class="meta">
+          <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>${esc(j.location || j.city)}</span>
+          ${j.department ? `<span>${esc(j.department)}</span>` : ''}
+          ${j.closing ? `<span>Closes ${esc(rel(ymd(j.closing)) || j.closing)}</span>` : ''}
+        </div>
+        ${tags.length ? `<div class="tags">${tags.join('')}</div>` : ''}
+      </div>
+      <div class="side"><span>${esc(rel(j._d))}</span><a class="view" href="${esc(j.url)}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">View job ↗</a></div>
+    </article>`;
   }).join('');
-  $('shown').textContent = `Showing ${Math.min(shown, view.length).toLocaleString()} of ${view.length.toLocaleString()} jobs`;
+  $('count').innerHTML = `${view.length.toLocaleString()} jobs <small>${st.city ? 'in ' + esc(st.city) : 'in Winnipeg &amp; Brandon'}</small>`;
   $('more').hidden = shown >= view.length;
-  $('more').textContent = `Show ${Math.min(PAGE, view.length - shown)} more`;
+  $('more').textContent = `Show ${Math.min(PAGE, view.length - shown)} more jobs`;
   $('empty').hidden = view.length > 0;
 }
 
-function chips() {
-  const words = $('q').value.toLowerCase().split(/\s+/).filter(Boolean), cat = $('cat').value, city = $('city').value;
-  const n = {};
-  all.forEach(j => { if ((!city || (j.city || '').includes(city)) && (!cat || j.category === cat) && words.every(w => j._t.includes(w))) n[j.company] = (n[j.company] || 0) + 1; });
-  // only employers with open jobs under the current search, city and industry (plus any already picked)
-  const names = [...new Set(all.map(j => j.company))].filter(c => n[c] || picked.has(c)).sort((a,b) => (n[b]||0) - (n[a]||0) || a.localeCompare(b));
-  const cap = (allEmp || cat || words.length) ? names.length : 40;  // an industry or search shows every employer
-  $('emp').innerHTML = names.slice(0, cap).map(c => `<button type="button" data-c="${esc(c)}" aria-pressed="${picked.has(c)}">${esc(c)} <b>${n[c] || 0}</b></button>`).join('')
-    + (names.length > 40 && !cat && !words.length ? `<button type="button" class="allemp" data-all="1">${allEmp ? 'Show fewer employers' : `Show all ${names.length} employers`}</button>` : '')
-    // employers in this industry whose jobs we can't read: link straight to their careers page
-    + (cat ? manual.filter(m => m.category === cat && m.url).map(m => `<a class="ext" href="${esc(m.url)}" target="_blank" rel="noopener" title="${esc(m.reason || '')}">${esc(m.company)} <b>apply on their site ↗</b></a>`).join('') : '');
+function opts(el, key, values, counts, type = 'checkbox') {
+  el.innerHTML = values.map(([v, label]) => {
+    const n = counts[v] || 0, on = type === 'radio' ? st[key] === v : st[key].has(v);
+    return `<label class="opt${n || on ? '' : ' zero'}"><input type="${type}" name="${key}" value="${esc(v)}" ${on ? 'checked' : ''}><span>${esc(label)}</span>${counts[v] != null ? `<small>${n.toLocaleString()}</small>` : ''}</label>`;
+  }).join('');
 }
 
-$('emp').addEventListener('click', e => {
-  const b = e.target.closest('button'); if (!b) return;
-  if (b.dataset.all) { allEmp = !allEmp; chips(); return; }
-  const c = b.dataset.c; picked.has(c) ? picked.delete(c) : picked.add(c); apply();
+function facets() {
+  const count = (skip, f) => { const n = {}; for (const j of all) if (pass(j, skip)) { const k = f(j); if (k != null) n[k] = (n[k] || 0) + 1; } return n; };
+  opts($('fSchedule'), 'sched', SCHED.map(s => [s, s]), count('sched', sched));
+  opts($('fWork'), 'work', WORK.map(s => [s, s]), count('work', j => j.workplace || null));
+  const dn = {}; for (const j of all) if (pass(j, 'days')) { const a = age(j); for (const [d] of DATES) if (!d || a <= +d) dn[d] = (dn[d] || 0) + 1; }
+  opts($('fDate'), 'days', DATES, dn, 'radio');
+  const cn = count('cat', j => j.category);
+  opts($('fCat'), 'cat', Object.keys(cn).concat([...st.cat].filter(c => !cn[c])).sort().map(c => [c, c]), cn);
+  const en = count('emp', j => j.company), eq = $('empq').value.toLowerCase();
+  let names = Object.keys(en).concat([...st.emp].filter(c => !en[c])).filter(c => !eq || c.toLowerCase().includes(eq)).sort((a,b) => (en[b]||0) - (en[a]||0) || a.localeCompare(b));
+  const total = names.length, cap = empAll || eq ? total : 15;
+  opts($('fEmp'), 'emp', names.slice(0, cap).map(c => [c, c]), en);
+  $('empAll').hidden = total <= 15 || !!eq;
+  $('empAll').textContent = empAll ? 'Show fewer' : `Show all ${total.toLocaleString()} employers`;
+  for (const b of document.querySelectorAll('.quick button')) {
+    const q = b.dataset.q;
+    b.setAttribute('aria-pressed', q.startsWith('schedule:') ? st.sched.has(q.slice(9)) : q === 'remote' ? (st.work.has('Remote') && st.work.has('Hybrid')) : st.days === '7');
+  }
+}
+
+function chips() {
+  const c = [];
+  if (st.q) c.push(['q', '', `“${st.q}”`]);
+  if (st.city) c.push(['city', '', st.city]);
+  for (const k of ['sched','work','cat','emp']) for (const v of st[k]) c.push([k, v, v]);
+  if (st.days) c.push(['days', '', DATES.find(d => d[0] === st.days)[1]]);
+  $('active').innerHTML = c.map(([k, v, l]) => `<button type="button" data-k="${k}" data-v="${esc(v)}" aria-label="Remove filter ${esc(l)}">${esc(l)} <span aria-hidden="true">×</span></button>`).join('') + (c.length ? '<button type="button" class="clear" data-k="all">Clear all</button>' : '');
+  const n = c.length - (st.q ? 1 : 0) - (st.city ? 1 : 0);
+  $('fnum').textContent = n ? `(${n})` : '';
+}
+
+function sync() { $('q').value = st.q; $('city').value = st.city; $('sort').value = st.sort; }
+
+$('filters').addEventListener('change', e => {
+  const i = e.target; if (!i.name || i.id === 'empq') return;
+  if (i.type === 'radio') st[i.name] = i.value; else i.checked ? st[i.name].add(i.value) : st[i.name].delete(i.value);
+  apply();
 });
-let t; $('q').addEventListener('input', () => { clearTimeout(t); t = setTimeout(apply, 120); });
-$('cat').addEventListener('change', apply);
-$('city').addEventListener('change', apply);
-$('sort').addEventListener('change', apply);
+let et; $('empq').addEventListener('input', () => { clearTimeout(et); et = setTimeout(facets, 100); });
+$('empAll').addEventListener('click', () => { empAll = !empAll; facets(); });
+$('active').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  const k = b.dataset.k, v = b.dataset.v;
+  if (k === 'all') { st.q = ''; st.city = ''; st.days = ''; ['sched','work','cat','emp'].forEach(x => st[x].clear()); }
+  else if (k === 'q' || k === 'city' || k === 'days') st[k] = '';
+  else st[k].delete(v);
+  apply();
+});
+document.querySelector('.quick').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  const q = b.dataset.q, on = b.getAttribute('aria-pressed') === 'true';
+  if (q.startsWith('schedule:')) on ? st.sched.delete(q.slice(9)) : st.sched.add(q.slice(9));
+  else if (q === 'remote') { if (on) { st.work.delete('Remote'); st.work.delete('Hybrid'); } else { st.work.add('Remote'); st.work.add('Hybrid'); } }
+  else st.days = on ? '' : '7';
+  apply();
+});
+let t; $('q').addEventListener('input', () => { clearTimeout(t); t = setTimeout(() => { st.q = $('q').value.trim(); apply(); }, 150); });
+$('sform').addEventListener('submit', e => { e.preventDefault(); st.q = $('q').value.trim(); apply(); $('jobs').scrollIntoView({behavior: 'smooth'}); });
+$('city').addEventListener('change', () => { st.city = $('city').value; apply(); });
+$('sort').addEventListener('change', () => { st.sort = $('sort').value; apply(); });
 $('more').addEventListener('click', () => { shown += PAGE; draw(); });
-$('reset').addEventListener('click', () => { $('q').value = ''; $('cat').value = ''; $('city').value = ''; picked.clear(); apply(); });
+const drawer = open => { $('filters').classList.toggle('open', open); $('scrim').classList.toggle('open', open); document.body.style.overflow = open ? 'hidden' : ''; };
+$('fopen').addEventListener('click', () => drawer(true));
+$('fclose').addEventListener('click', () => drawer(false));
+$('scrim').addEventListener('click', () => drawer(false));
+addEventListener('keydown', e => { if (e.key === 'Escape') drawer(false); });
 
-addEventListener('claude:export', e => e.detail.setRows('#list', view.map(j => ({Position: j.title, Employer: j.company, City: j.city || '', Location: j.location, Department: j.department || '', Type: j.type || '', Posted: j.posted || '', Closes: j.closing || '', Link: j.url}))));
+addEventListener('claude:export', e => e.detail.setRows('#list', view.map(j => ({Position: j.title, Employer: j.company, City: j.city || '', Location: j.location, 'Job type': j.schedule || '', 'Work location': j.workplace || '', Salary: j.salary || '', Industry: j.category, Posted: j.posted || '', Closes: j.closing || '', Link: j.url}))));
 
-let last = '', first = true;
+function ago() {
+  if (!updated) return;
+  const m = Math.max(0, Math.round((Date.now() - updated) / 6e4));
+  $('ago').textContent = m < 1 ? 'Updated just now' : m < 60 ? `Updated ${m} min ago` : m < 1440 ? `Updated ${Math.round(m / 60)} h ago` : `Updated ${updated.toLocaleDateString('en-CA', {month: 'short', day: 'numeric'})}`;
+}
+setInterval(ago, 30000);
+
+let last = '';
 function load(d) {
-  last = d.updated;
-  all = d.jobs.map(j => ({...j, _t: [j.title, j.company, j.department, j.location, j.type, j.category].join(' ').toLowerCase()}));
-  const up = new Date(d.updated);
-  $('total').firstChild.textContent = all.length.toLocaleString();
-  $('updated').textContent = `open positions · checked ${up.toLocaleDateString('en-CA', {month:'short', day:'numeric'})}, ${up.toLocaleTimeString('en-CA', {hour:'numeric', minute:'2-digit'})} · updates on its own`;
-  const cats = [...new Set(all.map(j => j.category))].sort(), curCat = $('cat').value;
-  $('cat').innerHTML = '<option value="">All industries</option>' + cats.map(c => `<option>${esc(c)}</option>`).join('');
+  last = d.updated; updated = new Date(d.updated); ago();
+  all = d.jobs.map(j => ({...j, _d: ymd(j.posted), _t: [j.title, j.company, j.department, j.location, j.type, j.category, j.schedule, j.workplace].join(' ').toLowerCase()}));
+  $('sJobs').textContent = all.length.toLocaleString();
+  $('sEmp').textContent = new Set(all.map(j => j.company)).size.toLocaleString();
+  $('sNew').textContent = all.filter(j => age(j) <= 7).length.toLocaleString();
+  $('fupd').textContent = `Last checked ${updated.toLocaleString('en-CA', {month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit'})}`;
   const bad = d.sources.filter(s => s.error && !s.count), none = d.sources.filter(s => !s.error && !s.count);
   manual = d.manual;
-  const blocked = [...d.manual, ...bad.map(s => ({company: s.company, category: 'Not reached this time', reason: 'Site did not answer on the last check', url: ''}))];
-  $('mcount').textContent = '(' + blocked.length + ')';
-  $('manual').innerHTML = blocked.map(m => `<a href="${esc(m.url || '#')}" target="_blank" rel="noopener">${esc(m.company)}<span>${esc(m.reason || m.category)}</span></a>`).join('');
-  $('srcnote').textContent = `Pulled automatically from ${d.sources.length} employers' career sites.` + (none.length ? ` Checked, no Winnipeg or Brandon openings right now: ${none.map(s => s.company).join(', ')}.` : '') + ' Postings with several cities are included when Winnipeg or Brandon is one of them.';
-  if (first) {
-    first = false;
-    $('q').value = saved.q || ''; if (cats.includes(saved.cat)) $('cat').value = saved.cat; if (saved.sort) $('sort').value = saved.sort; if (['Winnipeg','Brandon'].includes(saved.city)) $('city').value = saved.city;
-    (saved.picked || []).forEach(c => picked.add(c));
-  } else if (cats.includes(curCat)) $('cat').value = curCat;
-  const keep = shown; apply(); if (keep > shown) { shown = keep; draw(); }
+  const blocked = [...d.manual, ...bad.map(s => ({company: s.company, reason: 'Site did not answer on the last check', url: ''}))];
+  $('mcount').textContent = `(${blocked.length})`;
+  $('manual').innerHTML = blocked.map(m => `<a href="${esc(m.url || '#')}" target="_blank" rel="noopener"><b>${esc(m.company)} ↗</b><span>${esc(m.reason || m.category)}</span></a>`).join('');
+  $('srcnote').textContent = `Pulled automatically from ${d.sources.length} sources, including Canada's Job Bank.` + (none.length ? ` Checked, with no Winnipeg or Brandon openings right now: ${none.map(s => s.company).join(', ')}.` : '') + ' "Not stated" means the posting doesn\'t say whether the job is full or part time.';
+  apply(true);
 }
 const get = () => fetch('jobs.json?t=' + Date.now(), {cache: 'no-store'}).then(r => r.json());
-get().then(load).catch(() => { $('updated').textContent = 'Could not load jobs.json'; });
-// check for fresh data every minute; redraw only when the list has changed
+get().then(load).catch(() => { $('ago').textContent = 'Could not load jobs'; });
 setInterval(() => { if (!document.hidden) get().then(d => { if (d.updated !== last) load(d); }).catch(() => {}); }, 60000);
 }
 </script>

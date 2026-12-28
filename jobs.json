@@ -1,6 +1,97 @@
 {
- "updated": "2026-12-28T08:08:24+00:00",
+ "updated": "2026-12-28T19:13:19+00:00",
  "jobs": [
+  {
+   "title": "Line cook",
+   "company": "A & W",
+   "workplace": "On site",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-28",
+   "salary": "$17.00 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/51009086",
+   "schedule": "Full time",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Pizza delivery driver",
+   "company": "Domino's Pizza",
+   "workplace": "",
+   "location": "Brandon (MB)",
+   "posted": "2026-12-28",
+   "salary": "$16.40 hourly",
+   "category": "Transportation",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/51008890",
+   "schedule": "Part time",
+   "city": "Brandon",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Personal support worker - home support",
+   "company": "Alternative Hand Care Services Ltd.",
+   "workplace": "On site",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-28",
+   "salary": "$18.00 hourly",
+   "category": "Health care",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/51008875",
+   "schedule": "Full time",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Duct installer",
+   "company": "Aircare Heating and Cooling Inc",
+   "workplace": "On site",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-28",
+   "salary": "$31.35 hourly",
+   "category": "Trades & construction",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/51008848",
+   "schedule": "Full time",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Line cook",
+   "company": "Smitty's Restaurant & Lounge St. James",
+   "workplace": "",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-28",
+   "salary": "$17.00 to $18.00 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/51008470",
+   "schedule": "Full time",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Medical office assistant",
+   "company": "Munroe Medical Clinic",
+   "workplace": "",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-28",
+   "salary": "$18.00 hourly",
+   "category": "Health care",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/51008267",
+   "schedule": "Full time",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Customer service representative - call centre",
+   "company": "Telesolutions",
+   "workplace": "On site",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-28",
+   "salary": "$16.40 to $18.00 hourly (to be negotiated)",
+   "category": "Retail & services",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/51004499",
+   "schedule": "Full time",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
   {
    "title": "Cook",
    "company": "SizzlingWok",
@@ -1887,19 +1978,6 @@
    "source": "Canada Job Bank"
   },
   {
-   "title": "Kitchen helper",
-   "company": "East India Company",
-   "workplace": "On site",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-20",
-   "salary": "$16.50 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50967445",
-   "schedule": "Part time",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
    "title": "Bus boy/girl",
    "company": "East India Company",
    "workplace": "On site",
@@ -1908,6 +1986,19 @@
    "salary": "$16.40 hourly",
    "category": "Transportation",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50967444",
+   "schedule": "Part time",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Kitchen helper",
+   "company": "East India Company",
+   "workplace": "On site",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-20",
+   "salary": "$16.50 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50967445",
    "schedule": "Part time",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
@@ -3031,6 +3122,19 @@
    "source": "Canada Job Bank"
   },
   {
+   "title": "Information technology (IT) analyst",
+   "company": "Motor Coach Industries",
+   "workplace": "",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-17",
+   "salary": "$65,000.00 to $67,000.00 annually",
+   "category": "Tech",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/51001426",
+   "schedule": "Full time",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
    "title": "Human resources specialist",
    "company": "Capital K Distillery",
    "workplace": "On site",
@@ -3434,19 +3538,6 @@
    "source": "Canada Job Bank"
   },
   {
-   "title": "Nail care technician",
-   "company": "Nail House - Bridgwater",
-   "workplace": "On site",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-16",
-   "salary": "$18.00 to $20.00 hourly (to be negotiated)",
-   "category": "Trades & construction",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50936113",
-   "schedule": "Full time",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
    "title": "Cook",
    "company": "Santa Lucia Pizza",
    "workplace": "On site",
@@ -3455,6 +3546,19 @@
    "salary": "$16.50 to $17.25 hourly (to be negotiated)",
    "category": "Hospitality",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50936117",
+   "schedule": "Full time",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Nail care technician",
+   "company": "Nail House - Bridgwater",
+   "workplace": "On site",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-16",
+   "salary": "$18.00 to $20.00 hourly (to be negotiated)",
+   "category": "Trades & construction",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50936113",
    "schedule": "Full time",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
@@ -3967,6 +4071,19 @@
    "source": "Canada Job Bank"
   },
   {
+   "title": "Logistics planner",
+   "company": "Canadian Prairie Transport Inc",
+   "workplace": "",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-15",
+   "salary": "$50,000.00 to $60,000.00 annually",
+   "category": "Transportation",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/51008886",
+   "schedule": "Full time",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
    "title": "Waiter/waitress",
    "company": "A+ sushi restaurant",
    "workplace": "On site",
@@ -4344,19 +4461,6 @@
    "source": "Canada Job Bank"
   },
   {
-   "title": "Installer, gas meters",
-   "company": "LeafHome",
-   "workplace": "",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-14",
-   "salary": "$22.00 to $45.00 hourly",
-   "category": "Trades & construction",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50966134",
-   "schedule": "Full time",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
    "title": "Heavy-duty equipment mechanic",
    "company": "GFL Environmental",
    "workplace": "",
@@ -4365,6 +4469,19 @@
    "salary": "$21.00 to $50.00 hourly",
    "category": "Trades & construction",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50932666",
+   "schedule": "Full time",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Installer, gas meters",
+   "company": "LeafHome",
+   "workplace": "",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-14",
+   "salary": "$22.00 to $45.00 hourly",
+   "category": "Trades & construction",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50966134",
    "schedule": "Full time",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
@@ -4419,19 +4536,6 @@
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918721",
    "schedule": "Full time",
    "city": "Brandon",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Beauty salon attendant",
-   "company": "J’ADORE Body Sugaring",
-   "workplace": "On site",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-13",
-   "salary": "$17.00 to $20.00 hourly (to be negotiated)",
-   "category": "Retail & services",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918714",
-   "schedule": "Part time",
-   "city": "Winnipeg",
    "source": "Canada Job Bank"
   },
   {
@@ -4560,6 +4664,19 @@
    "salary": "$24.04 to $80.00 hourly",
    "category": "Other employers",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50914262",
+   "schedule": "Full time",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Information technology (IT) analyst",
+   "company": "Orion Digital",
+   "workplace": "",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-12",
+   "salary": "$17.00 hourly",
+   "category": "Tech",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/51002144",
    "schedule": "Full time",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
@@ -5059,19 +5176,6 @@
    "source": "Canada Job Bank"
   },
   {
-   "title": "School bus driver",
-   "company": "Gymkyds Gymnastics Centre",
-   "workplace": "",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-10",
-   "salary": "$19.00 to $22.00 hourly",
-   "category": "Transportation",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50898602",
-   "schedule": "Part time",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
    "title": "Daycare worker",
    "company": "SHAPES FITNESS CENTRES",
    "workplace": "",
@@ -5267,19 +5371,6 @@
    "source": "Canada Job Bank"
   },
   {
-   "title": "Interior designer",
-   "company": "PHS Renovations",
-   "workplace": "",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-10",
-   "salary": "$20.00 to $25.00 hourly",
-   "category": "Trades & construction",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50978155",
-   "schedule": "Part time",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
    "title": "Sales advisor - retail",
    "company": "H&M Group",
    "workplace": "",
@@ -5436,19 +5527,6 @@
    "source": "Canada Job Bank"
   },
   {
-   "title": "Aircraft mechanic",
-   "company": "Brandon Flight Centre",
-   "workplace": "On site",
-   "location": "Brandon (MB)",
-   "posted": "2026-12-09",
-   "salary": "$46.00 to $53.00 hourly (to be negotiated)",
-   "category": "Trades & construction",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50891724",
-   "schedule": "Full time",
-   "city": "Brandon",
-   "source": "Canada Job Bank"
-  },
-  {
    "title": "Food service supervisor",
    "company": "Shake n Rolls INC.",
    "workplace": "On site",
@@ -5459,6 +5537,19 @@
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50891723",
    "schedule": "Full time",
    "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Aircraft mechanic",
+   "company": "Brandon Flight Centre",
+   "workplace": "On site",
+   "location": "Brandon (MB)",
+   "posted": "2026-12-09",
+   "salary": "$46.00 to $53.00 hourly (to be negotiated)",
+   "category": "Trades & construction",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50891724",
+   "schedule": "Full time",
+   "city": "Brandon",
    "source": "Canada Job Bank"
   },
   {
@@ -6034,19 +6125,6 @@
    "source": "Canada Job Bank"
   },
   {
-   "title": "Sanitation worker",
-   "company": "Smith's Quality Meats",
-   "workplace": "",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-08",
-   "salary": "$17.00 to $18.50 hourly",
-   "category": "Agriculture & food",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50925947",
-   "schedule": "Full time",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
    "title": "Accounts payable manager",
    "company": "NFI Group Inc.",
    "workplace": "",
@@ -6411,19 +6489,6 @@
    "source": "Canada Job Bank"
   },
   {
-   "title": "Food service counter attendant",
-   "company": "Wendy's",
-   "workplace": "",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-06",
-   "salary": "$16.40 to $20.00 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50876605",
-   "schedule": "Full time",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
    "title": "Customer service clerk",
    "company": "Dollar Tree",
    "workplace": "",
@@ -6536,6 +6601,19 @@
    "salary": "$16.40 to $20.00 hourly",
    "category": "Hospitality",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50875490",
+   "schedule": "Full time",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Food service counter attendant",
+   "company": "Wendy's",
+   "workplace": "",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-06",
+   "salary": "$16.40 to $20.00 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50876605",
    "schedule": "Full time",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
@@ -6996,6 +7074,19 @@
    "source": "Canada Job Bank"
   },
   {
+   "title": "Administrative manager",
+   "company": "Whiteland Real Estate ULC",
+   "workplace": "On site",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$31.50 hourly",
+   "category": "Office & professional",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50857364",
+   "schedule": "Full time",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
    "title": "Food service supervisor",
    "company": "McDonald's Restaurant",
    "workplace": "On site",
@@ -7127,104 +7218,104 @@
   },
   {
    "title": "Cook",
-   "company": "Boston Pizza Winnipeg",
+   "company": "NoN SUCH WINNIPEG",
    "workplace": "",
    "location": "Winnipeg (MB)",
    "posted": "2026-12-03",
    "salary": "$16.40 to $25.00 hourly",
    "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940264",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940585",
    "schedule": "Full time",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
   },
   {
-   "title": "Cook",
-   "company": "Boston Pizza Winnipeg",
+   "title": "Event coordinator",
+   "company": "NoN SUCH WINNIPEG",
    "workplace": "",
    "location": "Winnipeg (MB)",
    "posted": "2026-12-03",
-   "salary": "$16.40 to $25.00 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940586",
+   "salary": "$18.53 to $46.15 hourly",
+   "category": "Office & professional",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940596",
    "schedule": "Full time",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
   },
   {
-   "title": "Cook",
-   "company": "Boston Pizza Winnipeg",
-   "workplace": "",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$16.40 to $25.00 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940610",
-   "schedule": "Full time",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Delivery driver",
-   "company": "Boston Pizza Winnipeg",
-   "workplace": "",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$16.40 to $31.25 hourly",
-   "category": "Transportation",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940633",
-   "schedule": "Full time",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Manager, restaurant",
-   "company": "Canad Inns",
-   "workplace": "",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$16.50 to $29.00 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940261",
-   "schedule": "Full time",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Server - food and beverage services",
-   "company": "Canad Inns",
+   "title": "Bartender",
+   "company": "Moxies",
    "workplace": "",
    "location": "Winnipeg (MB)",
    "posted": "2026-12-03",
    "salary": "$16.40 to $30.00 hourly",
    "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940262",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940260",
    "schedule": "Full time",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
   },
   {
-   "title": "Night auditor - hotel",
-   "company": "Canad Inns",
+   "title": "Line cook",
+   "company": "Moxies",
    "workplace": "",
    "location": "Winnipeg (MB)",
    "posted": "2026-12-03",
-   "salary": "$16.40 to $28.50 hourly",
+   "salary": "$16.40 to $25.00 hourly",
    "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940266",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940351",
+   "schedule": "Part time",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Dishwasher",
+   "company": "Moxies",
+   "workplace": "",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$16.40 to $22.00 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940403",
    "schedule": "Full time",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
   },
   {
-   "title": "Liquor store sales clerk",
-   "company": "Canad Inns",
+   "title": "Kitchen supervisor",
+   "company": "Moxies",
    "workplace": "",
    "location": "Winnipeg (MB)",
    "posted": "2026-12-03",
-   "salary": "$16.40 to $29.00 hourly",
-   "category": "Retail & services",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940268",
+   "salary": "$16.50 to $29.00 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940490",
+   "schedule": "Full time",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Sous-chef",
+   "company": "Moxies",
+   "workplace": "",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$16.55 to $34.62 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940495",
+   "schedule": "Full time",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Bartender",
+   "company": "Moxies",
+   "workplace": "",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$16.40 to $30.00 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940551",
    "schedule": "Full time",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
@@ -7698,6 +7789,123 @@
    "source": "Canada Job Bank"
   },
   {
+   "title": "Assistant manager, restaurant",
+   "company": "Moxies",
+   "workplace": "",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$18.50 to $45.67 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940573",
+   "schedule": "Full time",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Dining establishment managing supervisor",
+   "company": "Moxies",
+   "workplace": "",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$18.50 to $45.67 hourly",
+   "category": "Office & professional",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940608",
+   "schedule": "Full time",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Assistant manager, restaurant",
+   "company": "Moxies",
+   "workplace": "",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$18.50 to $45.67 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940612",
+   "schedule": "Full time",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Line cook",
+   "company": "Moxies",
+   "workplace": "",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$16.40 to $25.00 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940614",
+   "schedule": "Part time",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Kitchen supervisor",
+   "company": "Moxies",
+   "workplace": "",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$16.50 to $29.00 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940617",
+   "schedule": "Full time",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Dishwasher",
+   "company": "Moxies",
+   "workplace": "",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$16.40 to $22.00 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940625",
+   "schedule": "Full time",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Supervisor, food services",
+   "company": "Moxies",
+   "workplace": "",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$16.50 to $29.00 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940626",
+   "schedule": "Full time",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Sous-chef",
+   "company": "Moxies",
+   "workplace": "",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$16.55 to $34.62 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940635",
+   "schedule": "Full time",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Line cook",
+   "company": "Moxies",
+   "workplace": "",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$16.40 to $25.00 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940641",
+   "schedule": "Full time",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
    "title": "Food service counter attendant",
    "company": "Popeyes",
    "workplace": "",
@@ -7828,19 +8036,6 @@
    "source": "Canada Job Bank"
   },
   {
-   "title": "Driver, truck",
-   "company": "Simpson's Transfer & Feed Ltd",
-   "workplace": "",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-02",
-   "salary": "$18.00 to $22.00 hourly",
-   "category": "Transportation",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50852824",
-   "schedule": "Full time",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
    "title": "Reporter",
    "company": "Winnipeg Free Press",
    "workplace": "",
@@ -7932,19 +8127,6 @@
    "source": "Canada Job Bank"
   },
   {
-   "title": "Auto detailer",
-   "company": "E&Z Optimal Detail & Paintless Dent Repair Inc.",
-   "workplace": "On site",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-02",
-   "salary": "$17.50 hourly",
-   "category": "Trades & construction",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50851228",
-   "schedule": "Full time",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
    "title": "Building maintenance worker",
    "company": "Days Inn and Suites Winnipeg Airport",
    "workplace": "On site",
@@ -7953,6 +8135,19 @@
    "salary": "$24.00 hourly",
    "category": "Hospitality",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50851230",
+   "schedule": "Full time",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Auto detailer",
+   "company": "E&Z Optimal Detail & Paintless Dent Repair Inc.",
+   "workplace": "On site",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-02",
+   "salary": "$17.50 hourly",
+   "category": "Trades & construction",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50851228",
    "schedule": "Full time",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
@@ -8694,19 +8889,6 @@
    "salary": "$38.46 hourly",
    "category": "Retail & services",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50832383",
-   "schedule": "Full time",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Guard, security",
-   "company": "Tacit Investigations & Security",
-   "workplace": "",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-11-28",
-   "salary": "$17.00 to $20.00 hourly",
-   "category": "Retail & services",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50828570",
    "schedule": "Full time",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
@@ -11624,19 +11806,6 @@
    "source": "Canada Job Bank"
   },
   {
-   "title": "Concrete finisher",
-   "company": "BRIGHTVIEW CONCREATE PUMPING LIMITED",
-   "workplace": "On site",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-11-02",
-   "salary": "$31.50 hourly",
-   "category": "Trades & construction",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50635496",
-   "schedule": "Full time",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
    "title": "Car leasing branch manager",
    "company": "Town Car Rental Ltd.",
    "workplace": "On site",
@@ -13119,19 +13288,6 @@
    "source": "Canada Job Bank"
   },
   {
-   "title": "Framer helper - construction",
-   "company": "J5 CONSTRUCTION LTD.",
-   "workplace": "On site",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-10-12",
-   "salary": "$22.00 hourly",
-   "category": "Trades & construction",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50479690",
-   "schedule": "Full time",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
    "title": "Chef",
    "company": "Mirchi Masala Restaurant & Sweets Ltd.",
    "workplace": "On site",
@@ -13140,6 +13296,19 @@
    "salary": "$31.50 hourly",
    "category": "Hospitality",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50479691",
+   "schedule": "Full time",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Framer helper - construction",
+   "company": "J5 CONSTRUCTION LTD.",
+   "workplace": "On site",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-10-12",
+   "salary": "$22.00 hourly",
+   "category": "Trades & construction",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50479690",
    "schedule": "Full time",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
@@ -13601,19 +13770,6 @@
   },
   {
    "title": "Restaurant assistant manager",
-   "company": "Freshslice pizza",
-   "workplace": "On site",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-10-05",
-   "salary": "$31.50 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50429167",
-   "schedule": "Full time",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Restaurant assistant manager",
    "company": "Chicken Delight",
    "workplace": "On site",
    "location": "Winnipeg (MB)",
@@ -13946,19 +14102,6 @@
    "salary": "$16.40 hourly",
    "category": "Retail & services",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50387273",
-   "schedule": "Full time",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Renovation manager",
-   "company": "A+ Value Cabinetry & Countertops",
-   "workplace": "On site",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-09-28",
-   "salary": "$32.00 hourly",
-   "category": "Trades & construction",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50385543",
    "schedule": "Full time",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
@@ -14375,19 +14518,6 @@
    "salary": "$23.00 hourly",
    "category": "Office & professional",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50347249",
-   "schedule": "Full time",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Line cook",
-   "company": "Sushi One",
-   "workplace": "On site",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-09-22",
-   "salary": "$16.50 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50346447",
    "schedule": "Full time",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
@@ -16005,19 +16135,6 @@
    "source": "Canada Job Bank"
   },
   {
-   "title": "Framer-carpenter",
-   "company": "Moonstar Construction Ltd.",
-   "workplace": "On site",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-08-27",
-   "salary": "$31.50 hourly",
-   "category": "Trades & construction",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50171041",
-   "schedule": "Full time",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
    "title": "Cook",
    "company": "My Village Indian & Hakka Cuisine",
    "workplace": "On site",
@@ -16091,6 +16208,19 @@
    "salary": "$31.33 hourly",
    "category": "Insurance & finance",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/49947986",
+   "schedule": "Full time",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Parts shipping manager",
+   "company": "Eagle Heavy Duty Parts Inc.",
+   "workplace": "On site",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-07-17",
+   "salary": "$32.00 hourly",
+   "category": "Transportation",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/49921065",
    "schedule": "Full time",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
@@ -23811,6 +23941,20 @@
   {
    "company": "Canada Life",
    "category": "Insurance & finance",
+   "title": "Initiatives Specialist Bus Development",
+   "location": "Winnipeg + other cities (London, ON, CA, …)",
+   "department": "",
+   "type": "",
+   "posted": "2026-12-28",
+   "url": "https://jobs.canadalife.com/job/London-Initiatives-Specialist-Bus-Development-ON/1469496233/",
+   "city": "Winnipeg",
+   "source": "Canada Life",
+   "schedule": "",
+   "workplace": ""
+  },
+  {
+   "company": "Canada Life",
+   "category": "Insurance & finance",
    "title": "Content Manager, New Business and Best Practices",
    "location": "Winnipeg + other cities (London, ON, CA, …)",
    "department": "",
@@ -23999,6 +24143,20 @@
    "type": "",
    "posted": "2026-12-24",
    "url": "https://jobs.wawanesa.com/job/Winnipeg%2C-MB-%28Hybrid%29-Manager%2C-Advanced-Analytics-Data-Science-MB/608392817/",
+   "city": "Winnipeg",
+   "source": "Wawanesa Insurance",
+   "schedule": "",
+   "workplace": "Hybrid"
+  },
+  {
+   "company": "Wawanesa Insurance",
+   "category": "Insurance & finance",
+   "title": "Actuarial Expert - Direct-to-Member (D2M)",
+   "location": "Winnipeg, MB (Hybrid), CA +12 more…",
+   "department": "",
+   "type": "",
+   "posted": "2026-12-24",
+   "url": "https://jobs.wawanesa.com/job/Winnipeg%2C-MB-%28Hybrid%29-Actuarial-Expert-Direct-to-Member-%28D2M%29-MB/609263517/",
    "city": "Winnipeg",
    "source": "Wawanesa Insurance",
    "schedule": "",
@@ -29980,6 +30138,20 @@
   {
    "company": "CN",
    "category": "Transportation",
+   "title": "Train Conductor",
+   "location": "Winnipeg, MB, CAN, R2J 0T8",
+   "department": "",
+   "type": "",
+   "posted": "2026-12-18",
+   "url": "https://careers.cn.ca/job/Train-Conductor/1614-en_US",
+   "city": "Winnipeg",
+   "source": "CN",
+   "schedule": "",
+   "workplace": ""
+  },
+  {
+   "company": "CN",
+   "category": "Transportation",
    "title": "Intern-Stage Mechanical Car",
    "location": "Winnipeg, MB, CAN, R2J 0T8",
    "department": "",
@@ -30008,40 +30180,12 @@
   {
    "company": "CN",
    "category": "Transportation",
-   "title": "Train Conductor",
-   "location": "Winnipeg, MB, CAN, R2J 0T8",
-   "department": "",
-   "type": "",
-   "posted": "2026-12-18",
-   "url": "https://careers.cn.ca/job/Train-Conductor/1614-en_US",
-   "city": "Winnipeg",
-   "source": "CN",
-   "schedule": "",
-   "workplace": ""
-  },
-  {
-   "company": "CN",
-   "category": "Transportation",
    "title": "Supervisor Track Production-CA",
    "location": "Winnipeg, MB, CAN, R2J 0T8",
    "department": "",
    "type": "",
    "posted": "2026-12-23",
    "url": "https://careers.cn.ca/job/Supervisor-Track-Production-CA/1440-en_US",
-   "city": "Winnipeg",
-   "source": "CN",
-   "schedule": "",
-   "workplace": ""
-  },
-  {
-   "company": "CN",
-   "category": "Transportation",
-   "title": "Intern-Stage Liability Data Management - Gestion des données sur la responsabilité civile",
-   "location": "Toronto - ON, Winnipeg - MB",
-   "department": "",
-   "type": "",
-   "posted": "2026-12-11",
-   "url": "https://careers.cn.ca/job/Intern-Stage-Liability-Data-Management-Gestion-des-donn%C3%A9es-sur-la-responsabilit%C3%A9-civile/1591-en_US",
    "city": "Winnipeg",
    "source": "CN",
    "schedule": "",
@@ -30057,6 +30201,20 @@
    "posted": "2026-12-21",
    "url": "https://careers.cn.ca/job/S&amp;C-Apprentice-%28Prairie-West%29/968-en_US",
    "city": "Winnipeg & Brandon",
+   "source": "CN",
+   "schedule": "",
+   "workplace": ""
+  },
+  {
+   "company": "CN",
+   "category": "Transportation",
+   "title": "Intern-Stage Liability Data Management - Gestion des données sur la responsabilité civile",
+   "location": "Toronto - ON, Winnipeg - MB",
+   "department": "",
+   "type": "",
+   "posted": "2026-12-11",
+   "url": "https://careers.cn.ca/job/Intern-Stage-Liability-Data-Management-Gestion-des-donn%C3%A9es-sur-la-responsabilit%C3%A9-civile/1591-en_US",
+   "city": "Winnipeg",
    "source": "CN",
    "schedule": "",
    "workplace": ""
@@ -32054,7 +32212,7 @@
  "sources": [
   {
    "company": "Canada Job Bank",
-   "count": 1241,
+   "count": 1251,
    "error": null
   },
   {
@@ -32065,16 +32223,16 @@
   {
    "company": "Shared Health / WRHA / Prairie Mountain Health",
    "count": 471,
-   "error": null
+   "error": "<urlopen error [Errno 104] Connection reset by peer> — showing jobs from the last successful check"
   },
   {
    "company": "Canada Life",
-   "count": 34,
+   "count": 35,
    "error": null
   },
   {
    "company": "Wawanesa Insurance",
-   "count": 29,
+   "count": 30,
    "error": null
   },
   {
@@ -32115,7 +32273,7 @@
   {
    "company": "Boeing Canada",
    "count": 0,
-   "error": "IncompleteRead(1175538 bytes read)"
+   "error": null
   },
   {
    "company": "Cargill",

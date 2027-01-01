@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T16:48:13+00:00",
+ "updated": "2027-01-01T22:50:06+00:00",
  "jobs": [
   {
    "title": "Heavy equipment operator",
@@ -295,7 +295,7 @@
    "posted": "2026-12-30",
    "salary": "$17.00 hourly",
    "category": "Retail & services",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/51015717",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/51015718",
    "schedule": "Full time",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
@@ -308,7 +308,7 @@
    "posted": "2026-12-30",
    "salary": "$17.00 hourly",
    "category": "Retail & services",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/51015718",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/51015717",
    "schedule": "Full time",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
@@ -6359,19 +6359,6 @@
    "source": "Canada Job Bank"
   },
   {
-   "title": "Truck mechanic",
-   "company": "Moving Wheels Freight Inc.",
-   "workplace": "On site",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-09",
-   "salary": "$31.50 hourly",
-   "category": "Transportation",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50890335",
-   "schedule": "Full time",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
    "title": "Long haul truck driver",
    "company": "Moving Wheels Freight Inc.",
    "workplace": "On site",
@@ -6380,6 +6367,19 @@
    "salary": "$31.50 hourly",
    "category": "Transportation",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50890333",
+   "schedule": "Full time",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Truck mechanic",
+   "company": "Moving Wheels Freight Inc.",
+   "workplace": "On site",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-09",
+   "salary": "$31.50 hourly",
+   "category": "Transportation",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50890335",
    "schedule": "Full time",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
@@ -6918,45 +6918,6 @@
    "source": "Canada Job Bank"
   },
   {
-   "title": "Customer service clerk",
-   "company": "Dollar Tree",
-   "workplace": "",
-   "location": "Brandon (MB)",
-   "posted": "2026-12-06",
-   "salary": "$16.40 to $31.00 hourly",
-   "category": "Retail & services",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50878139",
-   "schedule": "Part time",
-   "city": "Brandon",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Customer service clerk",
-   "company": "Dollar Tree",
-   "workplace": "",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-06",
-   "salary": "$16.40 to $31.00 hourly",
-   "category": "Retail & services",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50878192",
-   "schedule": "Part time",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Food service counter attendant",
-   "company": "Wendy's",
-   "workplace": "",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-06",
-   "salary": "$16.40 to $20.00 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50876605",
-   "schedule": "Full time",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
    "title": "Cook",
    "company": "Popeyes",
    "workplace": "",
@@ -7029,8 +6990,60 @@
    "posted": "2026-12-06",
    "salary": "$16.40 to $20.00 hourly",
    "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50875396",
+   "schedule": "Full time",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Food service counter attendant",
+   "company": "Popeyes",
+   "workplace": "",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-06",
+   "salary": "$16.40 to $20.00 hourly",
+   "category": "Hospitality",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50875490",
    "schedule": "Full time",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Food service counter attendant",
+   "company": "Wendy's",
+   "workplace": "",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-06",
+   "salary": "$16.40 to $20.00 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50876605",
+   "schedule": "Full time",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Customer service clerk",
+   "company": "Dollar Tree",
+   "workplace": "",
+   "location": "Brandon (MB)",
+   "posted": "2026-12-06",
+   "salary": "$16.40 to $31.00 hourly",
+   "category": "Retail & services",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50878139",
+   "schedule": "Part time",
+   "city": "Brandon",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Customer service clerk",
+   "company": "Dollar Tree",
+   "workplace": "",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-06",
+   "salary": "$16.40 to $31.00 hourly",
+   "category": "Retail & services",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50878192",
+   "schedule": "Part time",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
   },
@@ -7282,79 +7295,14 @@
    "source": "Canada Job Bank"
   },
   {
-   "title": "Cashier",
-   "company": "A&W Canada",
-   "workplace": "",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-04",
-   "salary": "$16.40 to $18.00 hourly",
-   "category": "Retail & services",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/51018178",
-   "schedule": "Full time",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
    "title": "Assistant manager, restaurant",
    "company": "A&W Canada",
    "workplace": "",
    "location": "Winnipeg (MB)",
    "posted": "2026-12-04",
-   "salary": "$18.00 to $19.50 hourly",
+   "salary": "$16.40 to $44.00 hourly",
    "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/51018190",
-   "schedule": "Full time",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Retail store supervisor",
-   "company": "A&W Canada",
-   "workplace": "",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-04",
-   "salary": "$16.80 to $17.50 hourly",
-   "category": "Retail & services",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/51018192",
-   "schedule": "Full time",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Retail store supervisor",
-   "company": "A&W Canada",
-   "workplace": "",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-04",
-   "salary": "$16.40 to $34.00 hourly",
-   "category": "Retail & services",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/51018194",
-   "schedule": "Full time",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Cashier",
-   "company": "A&W Canada",
-   "workplace": "",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-04",
-   "salary": "$16.40 to $16.50 hourly",
-   "category": "Retail & services",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/51018197",
-   "schedule": "Full time",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Cook",
-   "company": "A&W Canada",
-   "workplace": "",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-04",
-   "salary": "$16.40 to $16.50 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/51018198",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/51018191",
    "schedule": "Full time",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
@@ -7381,6 +7329,58 @@
    "salary": "$16.40 to $20.00 hourly",
    "category": "Hospitality",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50868287",
+   "schedule": "Full time",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Assistant manager - retail",
+   "company": "Popeyes",
+   "workplace": "",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-04",
+   "salary": "$20.00 to $77.00 hourly",
+   "category": "Retail & services",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50868331",
+   "schedule": "Full time",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Restaurant manager",
+   "company": "Popeyes",
+   "workplace": "",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-04",
+   "salary": "$16.40 to $25.00 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50868338",
+   "schedule": "Full time",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Cook",
+   "company": "Popeyes",
+   "workplace": "",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-04",
+   "salary": "$16.40 to $23.00 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50868437",
+   "schedule": "Full time",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Cashier",
+   "company": "A&W Canada",
+   "workplace": "",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-04",
+   "salary": "$16.40 to $18.00 hourly",
+   "category": "Retail & services",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/51018178",
    "schedule": "Full time",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
@@ -8400,53 +8400,53 @@
    "source": "Canada Job Bank"
   },
   {
-   "title": "Cook",
-   "company": "A&W Canada",
+   "title": "Supervisor, food services",
+   "company": "Chop - Winnipeg",
    "workplace": "",
    "location": "Winnipeg (MB)",
    "posted": "2026-12-03",
-   "salary": "$16.40 to $23.00 hourly",
+   "salary": "$16.50 to $29.00 hourly",
    "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/51018176",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940484",
    "schedule": "Full time",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
   },
   {
-   "title": "Food service counter attendant",
-   "company": "Popeyes",
-   "workplace": "",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$16.40 to $16.40 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50864195",
-   "schedule": "Full time",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Cook",
-   "company": "Popeyes",
-   "workplace": "",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-03",
-   "salary": "$16.40 to $23.00 hourly",
-   "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50864205",
-   "schedule": "Full time",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Restaurant manager",
-   "company": "A&W Canada",
+   "title": "Line cook",
+   "company": "Chop - Winnipeg",
    "workplace": "",
    "location": "Winnipeg (MB)",
    "posted": "2026-12-03",
    "salary": "$16.40 to $25.00 hourly",
    "category": "Hospitality",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/51018183",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940589",
+   "schedule": "Full time",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Bartender",
+   "company": "Chop - Winnipeg",
+   "workplace": "",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$16.40 to $30.00 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940599",
+   "schedule": "Full time",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Supervisor, food services",
+   "company": "Chop - Winnipeg",
+   "workplace": "",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-12-03",
+   "salary": "$16.50 to $29.00 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940631",
    "schedule": "Full time",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
@@ -8551,32 +8551,6 @@
    "salary": "$18.00 hourly",
    "category": "Retail & services",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50853902",
-   "schedule": "Full time",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Reporter",
-   "company": "Winnipeg Free Press",
-   "workplace": "",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-02",
-   "salary": "$985.34 to $1,367.11 weekly",
-   "category": "Other employers",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50851893",
-   "schedule": "Full time",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
-   "title": "Physician, family",
-   "company": "River West Medical Centre",
-   "workplace": "",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-12-02",
-   "salary": "$195,000.00 to $460,000.00 annually",
-   "category": "Health care",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50851885",
    "schedule": "Full time",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
@@ -9279,6 +9253,32 @@
    "salary": "$24.00 hourly",
    "category": "Trades & construction",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50809511",
+   "schedule": "Full time",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Drywall installer",
+   "company": "Sunview Homes & Construction Inc.",
+   "workplace": "On site",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-11-26",
+   "salary": "$28.00 hourly",
+   "category": "Trades & construction",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50807582",
+   "schedule": "Full time",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Restaurant manager",
+   "company": "Fatburger",
+   "workplace": "On site",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-11-26",
+   "salary": "$33.00 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50807565",
    "schedule": "Full time",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
@@ -10831,6 +10831,19 @@
    "source": "Canada Job Bank"
   },
   {
+   "title": "Food service supervisor",
+   "company": "Underdogs",
+   "workplace": "On site",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-11-12",
+   "salary": "$18.00 hourly",
+   "category": "Hospitality",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50711782",
+   "schedule": "Full time",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
    "title": "Ethnic food cook",
    "company": "Copper Chimney",
    "workplace": "On site",
@@ -11572,6 +11585,19 @@
    "source": "Canada Job Bank"
   },
   {
+   "title": "Construction helper",
+   "company": "7 Wonders Homes & Construction Inc.",
+   "workplace": "On site",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-11-05",
+   "salary": "$25.00 hourly",
+   "category": "Trades & construction",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50668405",
+   "schedule": "Full time",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
    "title": "Purchasing agent",
    "company": "Jacobson & Greiner Ltd.",
    "workplace": "On site",
@@ -11997,6 +12023,19 @@
    "category": "Retail & services",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50611777",
    "schedule": "Part time",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Carpenter",
+   "company": "SUKHWINDER RENOVATION LTD.",
+   "workplace": "On site",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-10-29",
+   "salary": "$32.12 hourly",
+   "category": "Trades & construction",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50611407",
+   "schedule": "Full time",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
   },
@@ -12938,6 +12977,19 @@
   },
   {
    "title": "Drywall installer",
+   "company": "7 Wonders Homes & Construction Inc.",
+   "workplace": "On site",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-10-16",
+   "salary": "$31.33 hourly",
+   "category": "Trades & construction",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50519920",
+   "schedule": "Full time",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Drywall installer",
    "company": "Cosmos Infra Ltd.",
    "workplace": "On site",
    "location": "Winnipeg (MB)",
@@ -13795,6 +13847,19 @@
    "source": "Canada Job Bank"
   },
   {
+   "title": "Painter",
+   "company": "New Generation Painting",
+   "workplace": "On site",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-10-02",
+   "salary": "$31.50 hourly",
+   "category": "Trades & construction",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50412396",
+   "schedule": "Full time",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
    "title": "Butcher - wholesale",
    "company": "LITKE WHOLESALE MEATS LTD.",
    "workplace": "On site",
@@ -14497,19 +14562,6 @@
    "source": "Canada Job Bank"
   },
   {
-   "title": "Optical technician",
-   "company": "Prairie Eye Care",
-   "workplace": "On site",
-   "location": "Winnipeg (MB)",
-   "posted": "2026-09-22",
-   "salary": "$20.50 to $30.00 hourly (to be negotiated)",
-   "category": "Trades & construction",
-   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50341809",
-   "schedule": "Full time",
-   "city": "Winnipeg",
-   "source": "Canada Job Bank"
-  },
-  {
    "title": "Optician",
    "company": "Prairie Eye Care",
    "workplace": "On site",
@@ -14518,6 +14570,19 @@
    "salary": "$20.50 to $34.00 hourly (to be negotiated)",
    "category": "Other employers",
    "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50341766",
+   "schedule": "Full time",
+   "city": "Winnipeg",
+   "source": "Canada Job Bank"
+  },
+  {
+   "title": "Optical technician",
+   "company": "Prairie Eye Care",
+   "workplace": "On site",
+   "location": "Winnipeg (MB)",
+   "posted": "2026-09-22",
+   "salary": "$20.50 to $30.00 hourly (to be negotiated)",
+   "category": "Trades & construction",
+   "url": "https://www.jobbank.gc.ca/jobsearch/jobposting/50341809",
    "schedule": "Full time",
    "city": "Winnipeg",
    "source": "Canada Job Bank"
@@ -31770,7 +31835,7 @@
  "sources": [
   {
    "company": "Canada Job Bank",
-   "count": 1217,
+   "count": 1222,
    "error": null
   },
   {
